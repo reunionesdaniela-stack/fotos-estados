@@ -795,6 +795,14 @@ window.LINEAS = [
     "nombre": "Incorporaciones 🤝",
     "fotos": [
       {
+        "archivo": "fotos/incorporaciones/buscarlos-al-cole.jpg",
+        "texto": "Buscarlos al cole y que tu proyecto siga creciendo. Escribime y te cuento 🌱"
+      },
+      {
+        "archivo": "fotos/incorporaciones/despues-de-ensenar.jpg",
+        "texto": "Después de enseñar tanto, llegó tu momento de empezar algo nuevo. Me encantaría conversar con vos 🌿"
+      },
+      {
         "archivo": "fotos/incorporaciones/tu-forma-de-acompanar.jpg",
         "texto": "Tu forma de acompañar a otras puede ser tu camino. Si algo de esto te identifica, escribime 🌷"
       },

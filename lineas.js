@@ -991,6 +991,18 @@ window.LINEAS = [
       {
         "archivo": "fotos/greenweek/2026-12-01-relampago-biofree.jpg",
         "texto": "Promo relámpago · Repelente Biofree 100 ml · $21.299 (antes $32.799) · hasta el 4/12 a las 14 hs ⚡"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-01-tabla-tangerina-lemongrass.jpg",
+        "texto": "Promo relámpago 35% OFF · Tangerina o Lemongrass 330 ml · $14.499 c/u (antes $22.399) · con tabla de precios por nivel · no incluye gatillo · hasta el 4/12 a las 14 hs ⚡"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-01-tabla-jengibre-te-verde.jpg",
+        "texto": "Promo relámpago 35% OFF · Jengibre, Limón & Rosas o Té Verde & Cedrón 500 ml · $15.699 c/u (antes $24.199) · con tabla de precios por nivel · no incluye gatillo · hasta el 4/12 a las 14 hs ⚡"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-01-tabla-biofree.jpg",
+        "texto": "Promo relámpago 35% OFF · Repelente Biofree 100 ml · $21.299 (antes $32.799) · con tabla de precios por nivel · hasta el 4/12 a las 14 hs ⚡"
       }
     ]
   },

@@ -7,7 +7,7 @@ window.AVISO = {
   etiqueta: "Combos navideños",
   titulo: "¿Ya viste los combos navideños?",
   texto: "Regalos listos para compartir en tu estado 🎁",
-  imagen: "fotos/promos/be-jr4c.jpg",
+  imagen: "fotos/semana/2026-11-26-casa-dulce-navidad-pmj8.jpg",
   cada: "semana",
   boton: {texto: "Ver los combos", ir: "#fotos", abrir: "sec-semana"},
   hasta: ""

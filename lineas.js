@@ -795,6 +795,10 @@ window.LINEAS = [
     "nombre": "Incorporaciones 🤝",
     "fotos": [
       {
+        "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-eovh.jpg",
+        "texto": ""
+      },
+      {
         "archivo": "fotos/incorporaciones/buscarlos-al-cole.jpg",
         "texto": "Buscarlos al cole y que tu proyecto siga creciendo. Escribime y te cuento 🌱"
       },
@@ -888,10 +892,6 @@ window.LINEAS = [
       },
       {
         "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-kkvt.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-eovh.jpg",
         "texto": ""
       }
     ]

@@ -357,6 +357,7 @@ ul.tildes li::before{content:"✓";position:absolute;left:4px;top:0;color:var(--
 @keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.015)}}
 @media (prefers-reduced-motion:reduce){.destacado{animation:none}}
 .destacado[hidden]{display:none}
+video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin:12px auto;border-radius:16px;background:#000}
 .destacado.oferta{background:var(--soft);color:var(--ink);border-color:var(--leaf);box-shadow:0 6px 18px rgba(0,131,62,.28)}
 .destacado.oferta .et{background:var(--leaf);color:#fff}
 .ventana{border:0;padding:0;border-radius:22px;width:min(92vw,440px);max-height:92vh;background:var(--surface);color:var(--ink);overflow:auto}
@@ -521,7 +522,7 @@ ul.tildes li::before{content:"✓";position:absolute;left:4px;top:0;color:var(--
   </div>
 
   <div class="vista" id="v-primeros">
-    <div class="cab"><h1>Primeros pasos</h1><p class="sub">Tu guía para empezar con Biogreen, en 5 pasos simples. Tocá cada paso para abrirlo.</p></div>
+    <div class="cab"><h1>Primeros pasos</h1><p class="sub">Tu guía para empezar con Biogreen, en 6 pasos simples. Tocá cada paso para abrirlo.</p></div>
 
     <section class="checklist" id="checklist">
       <h2>✅ Tu primera semana</h2>
@@ -622,6 +623,15 @@ ul.tildes li::before{content:"✓";position:absolute;left:4px;top:0;color:var(--
           <li><span class="n">🛍️</span><div><b>Entregá y cobrá</b>a cada clienta.</div></li>
           <li><span class="n">💬</span><div><b>Seguí en contacto</b>Preguntá cómo les fue, pedí recomendaciones y planificá el próximo ciclo.</div></li>
         </ol>
+      </div>
+    </details>
+
+    <details class="etapa" id="p6">
+      <summary class="etapa-cab"><span class="big">6</span><div><small>Paso 6</small><h2>Tu primer pedido</h2></div></summary>
+      <div class="etapa-cuerpo">
+        <p>Mirá en 2 minutos cómo armar tu pedido con la <b>Planilla de venta</b> y después cargarlo en <b>Bionet</b>.</p>
+        <video class="tutorial" src="videos/tutorial-primer-pedido.mp4" poster="videos/tutorial-primer-pedido.jpg" controls playsinline preload="none"></video>
+        <a class="boton-grande" href="#pedido">Abrir la Planilla de venta ›</a>
       </div>
     </details>
 

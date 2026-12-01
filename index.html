@@ -357,6 +357,8 @@ ul.tildes li::before{content:"✓";position:absolute;left:4px;top:0;color:var(--
 @keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.015)}}
 @media (prefers-reduced-motion:reduce){.destacado{animation:none}}
 .destacado[hidden]{display:none}
+.destacado.oferta{background:var(--soft);color:var(--ink);border-color:var(--leaf);box-shadow:0 6px 18px rgba(0,131,62,.28)}
+.destacado.oferta .et{background:var(--leaf);color:#fff}
 .ventana{border:0;padding:0;border-radius:22px;width:min(92vw,440px);max-height:92vh;background:var(--surface);color:var(--ink);overflow:auto}
 .ventana::backdrop{background:rgba(8,20,12,.72)}
 .ventana .cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 8px}
@@ -382,6 +384,7 @@ ul.tildes li::before{content:"✓";position:absolute;left:4px;top:0;color:var(--
     </header>
 
     <div class="destacado" id="destacado" hidden></div>
+    <div class="destacado oferta" id="oferta" hidden></div>
 
     <h2 class="titulo-sec">¿Qué necesitás hoy?</h2>
     <p class="sub">Tocá una opción para entrar.</p>
@@ -885,8 +888,9 @@ const fotoHTML = (f, i, total, de) => { const id = nAviso++; return `
     <div class="aviso" id="aviso-${id}" role="status"></div>
   </article>`; };
 
+const slug = t => "linea-" + t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 $("#lineas").innerHTML = L.map(l => `
-  <details class="linea">
+  <details class="linea" id="${slug(l.nombre)}">
     <summary><span>${esc(l.nombre)}</span><span class="cant">${l.fotos.length ? l.fotos.length + (l.fotos.length === 1 ? " foto" : " fotos") : "Pronto"}</span></summary>
     <div class="linea-cuerpo">
       ${l.fotos.length ? `<p class="pista">Tocá <b>COMPARTIR</b>, elegí <b>WhatsApp</b> y después <b>Mi estado</b>.</p>` + l.fotos.map((f, i) => fotoHTML(f, i, l.fotos.length)).join("") : `<p class="pista">Pronto vas a encontrar fotos de esta línea acá.</p>`}
@@ -1365,6 +1369,24 @@ async function compartir(archivos, aviso){
   return false;
 }
 document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick = () => compartir([b.dataset.src], $("#aviso-" + b.dataset.aviso)));
+
+// ofertas de la semana (window.OFERTA en aviso.js): tarjeta verde en el inicio que lleva a una línea de fotos
+{
+  const O = window.OFERTA;
+  const vigente = O && O.mostrar !== false && O.imagen && (!O.hasta || new Date() < new Date(O.hasta));
+  if(vigente){
+    const d = $("#oferta");
+    d.innerHTML = `<img src="${esc(O.imagen)}" alt="${esc(O.titulo || "Ofertas")}">
+      <div><span class="et">🔥 ${esc(O.etiqueta || "Ofertas de la semana")}</span><b>${esc(O.titulo || "")}</b>${O.texto ? `<p>${esc(O.texto)}</p>` : ""}
+        <div class="acc"><button type="button" class="compartir-av ir-av">${esc(O.boton || "Ver ofertas")} ›</button></div></div>`;
+    d.hidden = false;
+    const ir = () => {
+      location.hash = "#fotos";
+      setTimeout(() => { const s = O.linea && document.getElementById(slug(O.linea)); if(s){ s.open = true; s.scrollIntoView({block: "start"}); window.scrollBy(0, -70); } }, 400);
+    };
+    d.querySelector(".ir-av").onclick = ir; d.querySelector("img").onclick = ir;
+  }
+}
 
 // aviso destacado (aviso.js): tarjeta llamativa en el inicio y ventana al abrir, una vez por día (o por semana con cada: "semana")
 {

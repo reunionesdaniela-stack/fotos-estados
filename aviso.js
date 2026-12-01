@@ -12,3 +12,16 @@ window.AVISO = {
   boton: {texto: "Ver los combos", ir: "#fotos", abrir: "sec-semana"},
   hasta: ""
 };
+
+/* Ofertas de la semana: segunda tarjeta en el inicio (verde), sin ventana. Lleva a la línea indicada en «linea», ya abierta.
+   Se oculta sola después de «hasta». Para sacarla antes: mostrar: false. */
+window.OFERTA = {
+  mostrar: true,
+  etiqueta: "Ofertas de la semana",
+  titulo: "Esta semana hay Green Week",
+  texto: "35% OFF en Alma Botánica, Esenciales y Biofree · del 1 al 4/12",
+  imagen: "fotos/greenweek/2026-12-01-gw-tangerina-lemongrass.jpg",
+  boton: "Ver ofertas",
+  linea: "Green Week",
+  hasta: "2026-12-04T23:59"
+};

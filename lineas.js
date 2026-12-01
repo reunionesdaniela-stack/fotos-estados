@@ -966,6 +966,35 @@ window.LINEAS = [
     ]
   },
   {
+    "nombre": "Green Week",
+    "fotos": [
+      {
+        "archivo": "fotos/greenweek/2026-12-01-gw-tangerina-lemongrass.jpg",
+        "texto": "Green Week · Alma Botánica Tangerina o Lemongrass 330 ml · $14.499 c/u (antes $22.399) · 35% OFF · gatillo negro opcional +$899 · del 1 al 4/12 🍊"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-01-gw-jengibre-te-verde.jpg",
+        "texto": "Green Week · Línea Esenciales Jengibre, Limón & Rosas o Té Verde & Cedrón 500 ml · $15.699 c/u (antes $24.199) · 35% OFF · gatillo transparente opcional +$999 · del 1 al 4/12 🌿"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-01-gw-biofree.jpg",
+        "texto": "Green Week · Repelente Biofree 100 ml · $21.299 (antes $32.799) · 35% OFF · del 1 al 4/12 🦟"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-01-relampago-tangerina-lemongrass.jpg",
+        "texto": "Promo relámpago · Tangerina o Lemongrass 330 ml · $14.499 c/u (antes $22.399) · no incluye gatillo · hasta el 4/12 a las 14 hs ⚡"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-01-relampago-jengibre-te-verde.jpg",
+        "texto": "Promo relámpago · Jengibre, Limón & Rosas o Té Verde & Cedrón 500 ml · $15.699 c/u (antes $24.199) · no incluye gatillo · hasta el 4/12 a las 14 hs ⚡"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-01-relampago-biofree.jpg",
+        "texto": "Promo relámpago · Repelente Biofree 100 ml · $21.299 (antes $32.799) · hasta el 4/12 a las 14 hs ⚡"
+      }
+    ]
+  },
+  {
     "nombre": "Green Week Difusores",
     "fotos": [
       {

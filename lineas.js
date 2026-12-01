@@ -881,6 +881,14 @@ window.LINEAS = [
       {
         "archivo": "fotos/incorporaciones/consumo-consciente.jpg",
         "texto": "Tu consumo consciente, convertido en tu emprendimiento 🌿"
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-b9j1.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-kkvt.jpg",
+        "texto": ""
       }
     ]
   },

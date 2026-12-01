@@ -889,6 +889,10 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-kkvt.jpg",
         "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-eovh.jpg",
+        "texto": ""
       }
     ]
   },

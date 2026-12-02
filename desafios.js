@@ -40,7 +40,7 @@ window.DESAFIOS = [
       "Consultá a tu líder cómo va tu área y tu región."
     ],
     unidad: "",
-    imagen: "fotos/desafios/competencias-incorporacion-premio.jpg",
+    imagen: "fotos/desafios/competencias-stand.jpg",
     niveles: [
       {etiqueta: "Por área", premio: "La mejor incorporadora de cada área gana 1 stand (mínimo 8 personales)."},
       {etiqueta: "Por región", premio: "Las regiones ganadoras se llevan 1 stand + kit feria de 35 productos (mínimo 20 en la red)."}

@@ -4,6 +4,7 @@
    Opcionales: unidad (si no son puntos), etiqueta en cada nivel, imagen del premio,
    placa (para compartir) y kit (producto del desafío).
    tipo: "incorporacion" o "ventas" → en qué pestaña aparece (si falta, va en Ventas).
+   pasos: ["...", "..."] → el paso a paso de cómo participar.
    hasta: "2026-12-09T23:59" → después de esa fecha deja de mostrarse solo (vacío = sin fin). */
 window.DESAFIOS = [
   {
@@ -12,9 +13,15 @@ window.DESAFIOS = [
     para: "Todas las que suman gente nueva",
     vigencia: "1 al 9/12",
     hasta: "2026-12-09T23:59",
-    detalle: "Por cada incorporación con primer pedido de 5 puntos o más, te llevás un premio. También cuentan las reincorporaciones BTI. ¡Sin tope!",
+    detalle: "Por cada persona que incorpores, ganás un premio. ¡Sin tope!",
+    pasos: [
+      "Invitá a alguien a sumarse a Biogreen. La incorporación es gratis.",
+      "Acompañala a hacer su primer pedido de 5 puntos o más entre el 1 y el 9 de diciembre.",
+      "Por cada persona que se incorpore así, te llevás el premio. No hay tope: cuantas más sumes, más premios.",
+      "También cuentan las reincorporaciones BTI."
+    ],
     unidad: "incorporación",
-    imagen: "fotos/desafios/semana-incorporacion-premio.jpg",
+    imagen: "fotos/desafios/semana-incorporacion-placa.jpg",
     niveles: [
       {etiqueta: "Cada", premio: "Toque de Sol 500 ml (sin gatillo) + catálogo + plumín AMO.", valor: 27798}
     ]
@@ -26,6 +33,12 @@ window.DESAFIOS = [
     vigencia: "1 al 30/12",
     hasta: "2026-12-30T23:59",
     detalle: "Competencia por las incorporaciones de diciembre.",
+    pasos: [
+      "Sumá incorporaciones personales del 1 al 30 de diciembre.",
+      "Por área: la mejor incorporadora de cada área gana un stand, con un mínimo de 8 incorporaciones personales.",
+      "Por región: las regiones ganadoras se llevan un stand + kit feria de 35 productos, con un mínimo de 20 incorporaciones en la red.",
+      "Consultá a tu líder cómo va tu área y tu región."
+    ],
     unidad: "",
     imagen: "fotos/desafios/competencias-incorporacion-premio.jpg",
     niveles: [
@@ -39,6 +52,12 @@ window.DESAFIOS = [
     para: "Todas las que suman gente nueva a su equipo",
     vigencia: "Ciclos 2, 3 y 4",
     detalle: "Según las incorporaciones que hagas en el triciclo, te llevás kits de verano: cooler + lona playera. También cuentan las reincorporaciones BTI.",
+    pasos: [
+      "Sumá incorporaciones y reincorporaciones BTI durante los ciclos 2, 3 y 4.",
+      "Se cuentan todas juntas en los tres ciclos.",
+      "Con 10 te llevás 1 kit de verano (lona + cooler). Con 15, te llevás 2.",
+      "Para incorporar podés usar el Kit Incorporación Crece Biogreen (lo ves más abajo)."
+    ],
     unidad: "incorporaciones",
     imagen: "fotos/desafios/biogreen-mas-1-kit-verano.jpg",
     niveles: [
@@ -58,10 +77,17 @@ window.DESAFIOS = [
   },
   {
     tipo: "ventas",
-    titulo: "Desafío Venta personal",
+    titulo: "Productividad · acumulado del ciclo",
     para: "Distribuidoras y líderes",
     vigencia: "Ciclos 2, 3 y 4",
-    detalle: "Según tu venta personal del ciclo, ganás productos de regalo. Los vendés a precio de catálogo y es todo ganancia.",
+    detalle: "Sumá los puntos de todos tus pedidos del ciclo y ganás productos de regalo. Los vendés a precio de catálogo y es todo ganancia.",
+    pasos: [
+      "Hacé tus pedidos del ciclo como siempre.",
+      "Se suman los puntos de todos tus pedidos del ciclo.",
+      "Según el total, ganás el premio de tu escalón (lo ves abajo).",
+      "Vendé esos productos a precio de catálogo: lo que cobrás es todo ganancia."
+    ],
+    imagen: "fotos/desafios/productividad-capullos-500.jpg",
     niveles: window.NEGOCIO.premios
   }
 ];

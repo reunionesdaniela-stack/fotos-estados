@@ -284,7 +284,12 @@ a.herra:active{background:var(--soft)}
 .des-tabs button{font:inherit;font-size:16px;font-weight:800;border:0;border-radius:12px;padding:11px 6px;background:transparent;color:var(--leaf-dark);cursor:pointer}
 .des-tabs button[aria-selected="true"]{background:var(--leaf);color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.15)}
 .des-tabs small{font-weight:700;opacity:.85}
-.des-img{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 4px}
+.des-sub{margin:14px 0 6px;font-size:17px;color:var(--leaf-dark)}
+.des-pasos{margin:0;padding:0;list-style:none;counter-reset:paso}
+.des-pasos li{counter-increment:paso;position:relative;padding:8px 0 8px 40px;font-size:16px;line-height:1.35;border-bottom:1px solid var(--line)}
+.des-pasos li:last-child{border-bottom:0}
+.des-pasos li::before{content:counter(paso);position:absolute;left:0;top:7px;width:28px;height:28px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:900;display:grid;place-items:center;font-size:15px}
+.des-img{display:block;width:auto;max-width:100%;max-height:440px;height:auto;border-radius:12px;margin:8px auto 4px}
 .des-kit{border-top:1px solid var(--line);padding:12px 0 4px}
 .des-kit img{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:10px}
 .des-kit h4{margin:0 0 2px;font-size:18px}
@@ -1121,7 +1126,9 @@ pintar();
     <summary><span>🏆 ${esc(d.titulo)}</span><span class="cant">${esc(d.vigencia)}</span></summary>
     <div class="linea-cuerpo">
       <p class="nota" style="margin:0 0 4px"><b>Para:</b> ${esc(d.para)}. ${esc(d.detalle)}</p>
+      ${d.pasos && d.pasos.length ? `<h4 class="des-sub">Cómo participar</h4><ol class="des-pasos">${d.pasos.map(p => `<li>${esc(p)}</li>`).join("")}</ol>` : ""}
       ${d.imagen ? `<img class="des-img" src="${esc(d.imagen)}" alt="Premio del desafío ${esc(d.titulo)}" loading="lazy">` : ""}
+      <h4 class="des-sub">Premios</h4>
       ${nivelesHTML(d.niveles, d.unidad)}
       ${d.kit ? `<div class="des-kit">
         <img src="${esc(d.kit.imagen)}" alt="${esc(d.kit.titulo)}" loading="lazy">

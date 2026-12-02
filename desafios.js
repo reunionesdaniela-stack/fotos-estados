@@ -65,10 +65,3 @@ window.DESAFIOS = [
     niveles: window.NEGOCIO.premios
   }
 ];
-
-/* Placa con todos los desafíos juntos: aparece al final de la sección para compartirla. */
-window.DESAFIOS_PLACA = {
-  titulo: "Todos los desafíos de diciembre",
-  imagen: "fotos/desafios/desafios-diciembre-placa.jpg",
-  hasta: "2026-12-30T23:59"
-};

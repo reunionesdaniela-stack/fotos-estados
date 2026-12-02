@@ -280,6 +280,10 @@ a.herra:active{background:var(--soft)}
 .premios{border:2px solid var(--oro);border-radius:16px;padding:14px;margin:0 0 12px}
 .premios h3{margin:0 0 4px;font-size:20px}
 .premios .vig{display:inline-block;font-size:13px;font-weight:800;background:var(--soft);color:var(--leaf-dark);border-radius:999px;padding:3px 10px;margin:4px 0 8px}
+.des-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--soft);border-radius:16px;padding:5px;margin:0 0 12px}
+.des-tabs button{font:inherit;font-size:16px;font-weight:800;border:0;border-radius:12px;padding:11px 6px;background:transparent;color:var(--leaf-dark);cursor:pointer}
+.des-tabs button[aria-selected="true"]{background:var(--leaf);color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.des-tabs small{font-weight:700;opacity:.85}
 .des-img{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 4px}
 .des-kit{border-top:1px solid var(--line);padding:12px 0 4px}
 .des-kit img{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:10px}
@@ -573,7 +577,7 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
           <span class="vig" id="premios-vig"></span>
           <p class="nota" style="margin:0 0 4px">Oro tiene el mismo 30% que Plata, pero <b>además ganás productos de regalo</b> según tu venta personal del ciclo. Los vendés a precio de catálogo y es todo ganancia.</p>
           <div id="premios-lista"></div>
-          <a href="#desafios">Ver todos los desafíos ›</a>
+          <a href="#desafios" data-ir-tab="ventas">Ver todos los desafíos ›</a>
         </div>
         <div class="ejemplo"><span class="e">💰</span><div id="ejemplo-ganancia"></div></div>
         <p><a href="#precios">Ver tus precios producto por producto ›</a></p>
@@ -645,8 +649,13 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 
   <div class="vista" id="v-desafios">
     <div class="cab"><h1>Desafíos</h1><p class="sub">Los desafíos vigentes de Biogreen y los premios que podés ganar.</p></div>
+    <div class="des-tabs" role="tablist">
+      <button type="button" role="tab" data-des-tab="ventas">🛍️ Ventas</button>
+      <button type="button" role="tab" data-des-tab="incorporacion">🤝 Incorporaciones</button>
+    </div>
     <p class="nota" style="margin:0 0 10px">Tocá un desafío para ver los premios.</p>
     <div id="desafios"></div>
+    <div id="des-placa"></div>
     <a class="boton-grande" href="#calculadora">CALCULÁ TU GANANCIA</a>
   </div>
 
@@ -851,7 +860,7 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       <h2>Herramientas</h2>
       <a class="boton-grande" id="mandar-catalogo" href="https://wa.me/?text=" target="_blank" rel="noopener">MANDALE EL CATÁLOGO POR WHATSAPP</a>
       <div class="herrs" style="margin-top:12px">
-        <a class="herra" href="#desafios"><span class="e">🏆</span><b>Desafío Biogreen +1</b>Por tus incorporaciones de los ciclos 2, 3 y 4 te llevás kits de verano.<span class="ir">Ver ›</span></a>
+        <a class="herra" href="#desafios" data-ir-tab="incorporacion"><span class="e">🏆</span><b>Desafío Biogreen +1</b>Por tus incorporaciones de los ciclos 2, 3 y 4 te llevás kits de verano.<span class="ir">Ver ›</span></a>
         <a class="herra" href="https://docs.google.com/presentation/d/1cott8zfiU3FYZ6FclP10KlLmQbEDQ_Dt/edit" target="_blank" rel="noopener"><span class="e">👥</span><b>Bioportunidad</b>Presentación para mostrar el negocio y sumar personas.<span class="ir">Ver ›</span></a>
         <a class="herra" href="#precios"><span class="e">🏷️</span><b>Tus precios</b>La ganancia en cada producto, para dar el ejemplo.<span class="ir">Ver ›</span></a>
         <a class="herra" href="#calculadora"><span class="e">🧮</span><b>Calculá tu ganancia</b>Cuánto se puede ganar en un ciclo.<span class="ir">Ver ›</span></a>
@@ -1106,8 +1115,9 @@ pintar();
   $("#ejemplo-ganancia").innerHTML = `Si vendés <b>10 pts</b> este ciclo, ganás aprox. <b>${plata((NG.precioPublico - plataC.compra) * 10)}</b>. Con <b>20 pts</b> pasás a Oro y ganás aprox. <b>${plata((NG.precioPublico - oro.compra) * 20)}</b>, más un premio por <b>${plata(premio(20).valor)}</b>.`;
   $("#premios-vig").textContent = NG.premiosVigencia;
   $("#premios-lista").innerHTML = nivelesHTML(NG.premios);
-  const D = window.DESAFIOS || [];
-  $("#desafios").innerHTML = D.length ? D.map(d => `<details class="linea">
+  const D = (window.DESAFIOS || []).filter(d => !d.hasta || new Date() < new Date(d.hasta));
+  const tipoDe = d => d.tipo === "incorporacion" ? "incorporacion" : "ventas";
+  const desHTML = lista => lista.length ? lista.map(d => `<details class="linea">
     <summary><span>🏆 ${esc(d.titulo)}</span><span class="cant">${esc(d.vigencia)}</span></summary>
     <div class="linea-cuerpo">
       <p class="nota" style="margin:0 0 4px"><b>Para:</b> ${esc(d.para)}. ${esc(d.detalle)}</p>
@@ -1127,7 +1137,23 @@ pintar();
         <button class="compartir" data-src="${esc(d.placa)}" data-aviso="${id}">${ICONO}COMPARTIR</button>
         <div class="aviso" id="aviso-${id}" role="status"></div></div>`)(nAviso++) : ""}
     </div>
-  </details>`).join("") : `<p class="vacio">Por ahora no hay desafíos vigentes. ¡Pronto vienen más!</p>`;
+  </details>`).join("") : `<p class="vacio">Por ahora no hay desafíos vigentes acá. ¡Pronto vienen más!</p>`;
+  const tabs = document.querySelectorAll("[data-des-tab]");
+  tabs.forEach(b => { const n = D.filter(d => tipoDe(d) === b.dataset.desTab).length; b.insertAdjacentHTML("beforeend", ` <small>(${n})</small>`); });
+  window.verDesafios = tipo => {
+    tabs.forEach(b => b.setAttribute("aria-selected", b.dataset.desTab === tipo));
+    $("#desafios").innerHTML = desHTML(D.filter(d => tipoDe(d) === tipo));
+    $("#desafios").querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick = () => compartir([b.dataset.src], $("#aviso-" + b.dataset.aviso)));
+  };
+  tabs.forEach(b => b.onclick = () => verDesafios(b.dataset.desTab));
+  verDesafios(D.some(d => tipoDe(d) === "incorporacion") && !D.some(d => tipoDe(d) === "ventas") ? "incorporacion" : "ventas");
+  // los enlaces con data-ir-tab="..." abren la pestaña que corresponde
+  document.addEventListener("click", e => { const a = e.target.closest("a[data-ir-tab]"); if(a) verDesafios(a.dataset.irTab); });
+  const PL = window.DESAFIOS_PLACA;
+  if(PL && PL.imagen && (!PL.hasta || new Date() < new Date(PL.hasta))) $("#des-placa").innerHTML = `<div class="foto des-placa"><span class="num">${esc(PL.titulo || "Placa de los desafíos")}</span>
+    <img src="${esc(PL.imagen)}" alt="${esc(PL.titulo || "Placa de los desafíos")}" loading="lazy"><div style="height:12px"></div>
+    <button class="compartir" id="des-placa-btn">${ICONO}COMPARTIR</button><div class="aviso" id="aviso-des-placa" role="status"></div></div>`;
+  if($("#des-placa-btn")) $("#des-placa-btn").onclick = () => compartir([PL.imagen], $("#aviso-des-placa"));
 }
 
 // posteos para redes

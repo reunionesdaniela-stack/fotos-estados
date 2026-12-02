@@ -59,7 +59,7 @@ window.DESAFIOS = [
       "Para incorporar podés usar el Kit Incorporación Crece Biogreen (lo ves más abajo)."
     ],
     unidad: "incorporaciones",
-    imagen: "fotos/desafios/biogreen-mas-1-kit-verano.jpg",
+    imagen: "fotos/desafios/biogreen-mas-1-cooler-lona.jpg",
     niveles: [
       {etiqueta: "10", premio: "¡Te llevás 1 kit de verano! Cooler + lona playera."},
       {etiqueta: "15", premio: "¡Te llevás 2 kits de verano! Cooler + lona playera."}

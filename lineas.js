@@ -1045,34 +1045,5 @@ window.LINEAS = [
         "texto": ""
       }
     ]
-  },
-  {
-    "nombre": "Green Week Difusores",
-    "fotos": [
-      {
-        "archivo": "fotos/lineas/green-week-difusores/difusor-energia-green-week-6vzu.jpg",
-        "texto": "Difusor Energía - Green Week - $35.999"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-difusores/difusor-prosperidad-green-week-87b7.jpg",
-        "texto": "Difusor Prosperidad - Green Week - $35.999"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-difusores/difusor-proteccion-green-week-0f5f.jpg",
-        "texto": "Difusor Protección- Green Week - $35.999"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-difusores/difusor-purificacion-green-wee-o00w.jpg",
-        "texto": "Difusor Purificación - Green Week - $35.999"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-difusores/difusor-union-green-week-u6rt.jpg",
-        "texto": "Difusor Unión - Green Week - $35.999"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-difusores/difusor-equilibrio-green-week-e4mv.jpg",
-        "texto": "Difusor Equilibrio - Green Week - $35.999"
-      }
-    ]
   }
 ];

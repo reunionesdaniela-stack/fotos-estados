@@ -39,7 +39,12 @@ function limpiarSemana(s){
 
 function limpiarLineas(v){
   return lista(v).map(l => ({nombre: txt(l && l.nombre, 120),
-    fotos: lista(l.fotos).map(f => ({archivo: archivo(f && f.archivo), texto: txt(f.texto, 500)}))}));
+    fotos: lista(l.fotos).map(f => {
+      const o = {archivo: archivo(f && f.archivo), texto: txt(f.texto, 500)};
+      if(f.poster) o.poster = archivo(f.poster);   // portada de un video
+      if(f.para) o.para = txt(f.para, 80);         // etiqueta «para quién» (ej. clientas / vendedoras)
+      return o;
+    })}));
 }
 
 function limpiarPosteo(p){

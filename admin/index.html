@@ -208,9 +208,9 @@ function pintarLineas(){
   const fs = fotosLinea();
   $("#li-lista").innerHTML = fs.length ? fs.map((f, i) => `
     <article class="item" data-i="${i}">
-      <img class="mini" src="${esc(ver(f.archivo))}" alt="" loading="lazy">
+      <img class="mini" src="${esc(ver(f.poster || f.archivo))}" alt="" loading="lazy">
       <div>
-        <span class="num">Foto ${i + 1}</span>${pendientes.has(f.archivo) ? `<span class="nuevo">Nueva</span>` : ""}
+        <span class="num">${/\.mp4$/i.test(f.archivo) ? "Video" : "Foto"} ${i + 1}</span>${f.para ? ` <span class="nuevo">${esc(f.para)}</span>` : ""}${pendientes.has(f.archivo) ? `<span class="nuevo">Nueva</span>` : ""}
         <textarea data-campo="texto" placeholder="Producto · presentación · precio">${esc(f.texto)}</textarea>
         <div class="acciones">
           <button type="button" data-mover="-1" aria-label="Subir" ${i ? "" : "disabled"}>↑</button>

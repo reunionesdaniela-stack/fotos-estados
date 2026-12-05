@@ -973,6 +973,18 @@ window.LINEAS = [
         "texto": "Green Week Especial Navidad · 35% OFF en aromatizantes y difusores seleccionados · los aromatizantes no incluyen gatillo 🎄"
       },
       {
+        "archivo": "fotos/greenweek/2026-12-05-navidad-video-clientas.mp4",
+        "poster": "fotos/greenweek/2026-12-05-navidad-video-clientas.jpg",
+        "para": "🛍️ Video para clientas",
+        "texto": "Para compartir en tu estado y con tus clientas: presenta la Green Week Especial Navidad con 35% OFF 🎄"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-05-navidad-video-vendedoras.mp4",
+        "poster": "fotos/greenweek/2026-12-05-navidad-video-vendedoras.jpg",
+        "para": "💼 Video para vendedoras",
+        "texto": "Para tu equipo de vendedoras: les cuenta que arrancó la Green Week Especial Navidad 🎄"
+      },
+      {
         "archivo": "fotos/greenweek/2026-12-05-navidad-ipanema.jpg",
         "texto": "Green Week Especial Navidad · Ipanema aromatizante de ambientes 330 ml · $13.899 (antes $21.299) · 35% OFF · no incluye gatillo 🌴"
       },

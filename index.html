@@ -280,6 +280,8 @@ a.herra:active{background:var(--soft)}
 .premios{border:2px solid var(--oro);border-radius:16px;padding:14px;margin:0 0 12px}
 .premios h3{margin:0 0 4px;font-size:20px}
 .premios .vig{display:inline-block;font-size:13px;font-weight:800;background:var(--soft);color:var(--leaf-dark);border-radius:999px;padding:3px 10px;margin:4px 0 8px}
+.foto video.foto-video{display:block;width:100%;aspect-ratio:9/16;background:#000;border-radius:12px}
+.foto .para-quien{display:inline-block;margin:10px 0 0;padding:4px 12px;border-radius:999px;background:var(--leaf);color:#fff;font-weight:900;font-size:15px}
 .des-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--soft);border-radius:16px;padding:5px;margin:0 0 12px}
 .des-tabs button{font:inherit;font-size:16px;font-weight:800;border:0;border-radius:12px;padding:11px 6px;background:transparent;color:var(--leaf-dark);cursor:pointer}
 .des-tabs button[aria-selected="true"]{background:var(--leaf);color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.15)}
@@ -905,8 +907,9 @@ const L = window.LINEAS || [];
 let nAviso = 0;
 const fotoHTML = (f, i, total, de) => { const id = nAviso++; return `
   <article class="foto">
-    <span class="num">${de ? esc(de) : `Foto ${i + 1} de ${total}`}</span><label class="elegir"><input type="checkbox" data-elegir="${esc(f.archivo)}"> Elegir</label>
-    <img src="${esc(f.archivo)}" alt="${esc(f.texto || "Foto " + (i + 1))}" loading="lazy">
+    <span class="num">${de ? esc(de) : `${/\.mp4$/i.test(f.archivo) ? "Video" : "Foto"} ${i + 1} de ${total}`}</span><label class="elegir"><input type="checkbox" data-elegir="${esc(f.archivo)}"> Elegir</label>
+    ${/\.mp4$/i.test(f.archivo) ? `<video class="foto-video" src="${esc(f.archivo)}"${f.poster ? ` poster="${esc(f.poster)}"` : ""} controls playsinline preload="none"></video>` : `<img src="${esc(f.archivo)}" alt="${esc(f.texto || "Foto " + (i + 1))}" loading="lazy">`}
+    ${f.para ? `<p class="para-quien">${esc(f.para)}</p>` : ""}
     ${f.texto ? `<p>${esc(f.texto)}</p>` : `<div style="height:12px"></div>`}
     <button class="compartir" data-src="${esc(f.archivo)}" data-aviso="${id}">${ICONO}COMPARTIR</button>
     <div class="aviso" id="aviso-${id}" role="status"></div>

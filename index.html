@@ -1431,6 +1431,7 @@ document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick =
 
     // ventana: true → también sale como ventana al abrir la página, una vez por día (y ese día tapa la del aviso)
     if(O.ventana){
+      window.ventanaOferta = true; // mientras dure la oferta con ventana, no sale la ventana del aviso
       const v = document.createElement("dialog");
       v.className = "ventana"; v.setAttribute("aria-label", O.titulo || "Ofertas de la semana");
       v.innerHTML = `<div class="cab"><span>🔥 ${esc(O.etiqueta || "Ofertas de la semana")}</span><button type="button" class="cerrar" aria-label="Cerrar">×</button></div>
@@ -1445,7 +1446,7 @@ document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick =
       const clave = "oferta-vista:" + O.imagen, hoy = new Date().toDateString();
       let vista = false;
       try{ vista = localStorage.getItem(clave) === hoy; if(!vista) localStorage.setItem(clave, hoy); }catch(e){}
-      if(!vista){ window.ventanaOferta = true; setTimeout(() => { if(!v.open) v.showModal(); }, 600); }
+      if(!vista){ setTimeout(() => { if(!v.open) v.showModal(); }, 600); }
     }
   }
 }
@@ -1493,7 +1494,7 @@ document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick =
       visto = espera ? (t > 0 && ahora - t < espera) : antes === new Date().toDateString();
       if(!visto && !window.ventanaOferta) localStorage.setItem(clave, espera ? String(ahora) : new Date().toDateString());
     }catch(e){}
-    if(!visto && !window.ventanaOferta) setTimeout(abrir, 600); // si hoy salió la de ofertas, esta espera a otra visita
+    if(!visto && !window.ventanaOferta) setTimeout(abrir, 600); // mientras haya una oferta con ventana, esta no sale
   }
 }
 

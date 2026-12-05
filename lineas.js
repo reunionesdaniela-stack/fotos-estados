@@ -995,6 +995,14 @@ window.LINEAS = [
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-mango-anana.jpg",
         "texto": "Green Week Especial Navidad · Mango & Ananá · difusor 100 ml $23.199 (antes $35.599) · aromatizante 240 ml $9.399 (antes $14.399) · aromatizante 500 ml $15.799 (antes $24.199) · no incluyen gatillo · 35% OFF 🍍"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-05-navidad-costos-aromatizantes.jpg",
+        "texto": "Green Week Especial Navidad · Costos de aromatizantes: códigos, puntos y precio por nivel (DBRO, DPLA, LIP) · los aromatizantes no incluyen gatillo"
+      },
+      {
+        "archivo": "fotos/greenweek/2026-12-05-navidad-costos-difusores.jpg",
+        "texto": "Green Week Especial Navidad · Costos de difusores: códigos, puntos y precio por nivel (DBRO, DPLA, LIP)"
       }
     ]
   }

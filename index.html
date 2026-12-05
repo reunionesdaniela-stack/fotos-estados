@@ -374,7 +374,7 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 .ventana .cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 8px}
 .ventana .cab span{font-size:14px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--leaf-dark)}
 .ventana .cerrar{font:inherit;font-size:26px;line-height:1;width:44px;height:44px;border-radius:999px;border:0;background:var(--soft);color:var(--ink);cursor:pointer}
-.ventana img{display:block;width:100%;height:auto}
+.ventana img{display:block;width:100%;height:auto;max-height:52vh;object-fit:contain;background:var(--soft)}
 .ventana .pie{padding:12px 14px 16px}
 .ventana .pie p{margin:0 0 12px;font-size:16px}
 .ventana .compartir-av{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;border:0;border-radius:16px;background:var(--leaf);color:var(--leaf-ink);font:inherit;font-size:20px;font-weight:900;cursor:pointer}
@@ -1428,6 +1428,25 @@ document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick =
       setTimeout(() => { const s = O.linea && document.getElementById(slug(O.linea)); if(s){ s.open = true; s.scrollIntoView({block: "start"}); window.scrollBy(0, -70); } }, 400);
     };
     d.querySelector(".ir-av").onclick = ir; d.querySelector("img").onclick = ir;
+
+    // ventana: true → también sale como ventana al abrir la página, una vez por día (y ese día tapa la del aviso)
+    if(O.ventana){
+      const v = document.createElement("dialog");
+      v.className = "ventana"; v.setAttribute("aria-label", O.titulo || "Ofertas de la semana");
+      v.innerHTML = `<div class="cab"><span>🔥 ${esc(O.etiqueta || "Ofertas de la semana")}</span><button type="button" class="cerrar" aria-label="Cerrar">×</button></div>
+        ${O.titulo ? `<h2 class="v-titulo">${esc(O.titulo)}</h2>` : ""}<img src="${esc(O.imagen)}" alt="${esc(O.titulo || "")}">
+        <div class="pie">${O.texto ? `<p>${esc(O.texto)}</p>` : ""}<button type="button" class="compartir ir-av">${esc(O.boton || "Ver ofertas")} ›</button>
+          <button type="button" class="luego">Ahora no</button></div>`;
+      document.body.appendChild(v);
+      const cerrar = () => v.close();
+      v.querySelector(".cerrar").onclick = cerrar; v.querySelector(".luego").onclick = cerrar;
+      v.addEventListener("click", e => { if(e.target === v) cerrar(); });
+      v.querySelector(".ir-av").onclick = () => { cerrar(); ir(); };
+      const clave = "oferta-vista:" + O.imagen, hoy = new Date().toDateString();
+      let vista = false;
+      try{ vista = localStorage.getItem(clave) === hoy; if(!vista) localStorage.setItem(clave, hoy); }catch(e){}
+      if(!vista){ window.ventanaOferta = true; setTimeout(() => { if(!v.open) v.showModal(); }, 600); }
+    }
   }
 }
 
@@ -1472,9 +1491,9 @@ document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick =
     try{
       const antes = localStorage.getItem(clave), t = Number(antes);
       visto = espera ? (t > 0 && ahora - t < espera) : antes === new Date().toDateString();
-      if(!visto) localStorage.setItem(clave, espera ? String(ahora) : new Date().toDateString());
+      if(!visto && !window.ventanaOferta) localStorage.setItem(clave, espera ? String(ahora) : new Date().toDateString());
     }catch(e){}
-    if(!visto) setTimeout(abrir, 600);
+    if(!visto && !window.ventanaOferta) setTimeout(abrir, 600); // si hoy salió la de ofertas, esta espera a otra visita
   }
 }
 

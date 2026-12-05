@@ -14,6 +14,7 @@ window.AVISO = {
 };
 
 /* Ofertas de la semana: segunda tarjeta en el inicio (verde), sin ventana. Lleva a la línea indicada en «linea», ya abierta.
+   ventana: true → además sale como ventana al abrir la página, una vez por día.
    Se oculta sola después de «hasta». Para sacarla antes: mostrar: false. */
 window.OFERTA = {
   mostrar: true,
@@ -23,5 +24,6 @@ window.OFERTA = {
   imagen: "fotos/greenweek/2026-12-05-navidad-banner.jpg",
   boton: "Ver ofertas",
   linea: "Green Week · Especial Navidad",
+  ventana: true,
   hasta: "2026-12-09T22:00"
 };

@@ -336,6 +336,11 @@ window.POSTEOS = {
           "archivo": "fotos/posteos/lineas/nochebuena-feliz.jpg",
           "formato": "historia",
           "texto": "Que esta noche tu casa huela a calma, encuentro y bienestar 🤍\nRespirá profundo. Lo importante está ahí.\n\n¡Feliz Nochebuena! 🎄\n\n#Biogreen #Nochebuena"
+        },
+        {
+          "archivo": "fotos/posteos/reel-whatsapp-video-2026-12-05-at-0-afg2.mp4",
+          "formato": "historia",
+          "texto": "Green Week Navidad - Por tiempo LIMITADO"
         }
       ]
     },

@@ -995,6 +995,54 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-txwj.jpg",
         "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-mango-500-2-cih1.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-mango-240-2-0j98.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-ipanema-2-3krb.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-difu-organza-2-cps8.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-difu-mango-2-5o9o.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-difu-cerezo-2-23-adla.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-difu-cerezo-2-21-wtnx.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-difu-30-anos-2-78mm.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-arom-organza-2-xc39.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-arom-hamsa-2-pp6c.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-arom-cerezo-2-r3cp.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/gw-arom-30-anos-2-xg1r.jpg",
+        "texto": ""
       }
     ]
   },

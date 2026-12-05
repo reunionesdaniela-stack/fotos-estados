@@ -966,83 +966,35 @@ window.LINEAS = [
     ]
   },
   {
-    "nombre": "Green Week",
+    "nombre": "Green Week · Especial Navidad",
     "fotos": [
       {
-        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-ll0v.jpg",
-        "texto": ""
+        "archivo": "fotos/greenweek/2026-12-05-navidad-banner.jpg",
+        "texto": "Green Week Especial Navidad · 35% OFF en aromatizantes y difusores seleccionados · los aromatizantes no incluyen gatillo 🎄"
       },
       {
-        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-4w0m.jpg",
-        "texto": ""
+        "archivo": "fotos/greenweek/2026-12-05-navidad-ipanema.jpg",
+        "texto": "Green Week Especial Navidad · Ipanema aromatizante de ambientes 330 ml · $13.899 (antes $21.299) · 35% OFF · no incluye gatillo 🌴"
       },
       {
-        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-2nvc.jpg",
-        "texto": ""
+        "archivo": "fotos/greenweek/2026-12-05-navidad-flor-de-cerezo.jpg",
+        "texto": "Green Week Especial Navidad · Flor de Cerezo Ilusión, Alma Botánica · aromatizante 330 ml $14.599 (antes $22.399, no incluye gatillo) · difusor 250 ml $29.399 (antes $45.199) · 35% OFF 🌸"
       },
       {
-        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-mnt4.jpg",
-        "texto": ""
+        "archivo": "fotos/greenweek/2026-12-05-navidad-organza.jpg",
+        "texto": "Green Week Especial Navidad · Organza, Armonía Textil · aromatizante textil 250 ml $11.999 (antes $18.399, no incluye gatillo) · difusor 250 ml $29.399 (antes $45.199) · 35% OFF 🛏️"
       },
       {
-        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-3qu7.jpg",
-        "texto": ""
+        "archivo": "fotos/greenweek/2026-12-05-navidad-hamsa-flowers.jpg",
+        "texto": "Green Week Especial Navidad · Hamsa Flowers · aromatizante 330 ml $14.499 (antes $22.199, no incluye gatillo) · difusor 200 ml $27.299 (antes $41.999) · 35% OFF 🌹"
       },
       {
-        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-bym6.jpg",
-        "texto": ""
+        "archivo": "fotos/greenweek/2026-12-05-navidad-30-anos.jpg",
+        "texto": "Green Week Especial Navidad · Línea 30 años · aromatizante 330 ml $16.999 (antes $26.299, no incluye gatillo) · difusor 120 ml $29.599 (antes $45.399) · 35% OFF ✨"
       },
       {
-        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-txwj.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-mango-500-2-cih1.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-mango-240-2-0j98.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-ipanema-2-3krb.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-difu-organza-2-cps8.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-difu-mango-2-5o9o.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-difu-cerezo-2-23-adla.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-difu-cerezo-2-21-wtnx.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-difu-30-anos-2-78mm.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-arom-organza-2-xc39.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-arom-hamsa-2-pp6c.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-arom-cerezo-2-r3cp.jpg",
-        "texto": ""
-      },
-      {
-        "archivo": "fotos/lineas/green-week/gw-arom-30-anos-2-xg1r.jpg",
-        "texto": ""
+        "archivo": "fotos/greenweek/2026-12-05-navidad-mango-anana.jpg",
+        "texto": "Green Week Especial Navidad · Mango & Ananá · difusor 100 ml $23.199 (antes $35.599) · aromatizante 240 ml $9.399 (antes $14.399) · aromatizante 500 ml $15.799 (antes $24.199) · no incluyen gatillo · 35% OFF 🍍"
       }
     ]
   }

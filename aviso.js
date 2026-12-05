@@ -18,10 +18,10 @@ window.AVISO = {
 window.OFERTA = {
   mostrar: true,
   etiqueta: "Ofertas de la semana",
-  titulo: "Esta semana hay Green Week",
-  texto: "35% OFF en Alma Botánica, Esenciales y Biofree · del 1 al 4/12",
-  imagen: "fotos/greenweek/2026-12-01-gw-tangerina-lemongrass.jpg",
+  titulo: "Green Week Especial Navidad",
+  texto: "35% OFF en aromatizantes y difusores seleccionados 🎄",
+  imagen: "fotos/greenweek/2026-12-05-navidad-banner.jpg",
   boton: "Ver ofertas",
-  linea: "Green Week",
-  hasta: "2026-12-04T23:59"
+  linea: "Green Week · Especial Navidad",
+  hasta: "2026-12-09T22:00"
 };

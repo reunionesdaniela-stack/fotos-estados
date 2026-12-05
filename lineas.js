@@ -973,15 +973,27 @@ window.LINEAS = [
         "texto": ""
       },
       {
-        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-bym6.jpg",
-        "texto": ""
-      },
-      {
         "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-4w0m.jpg",
         "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-2nvc.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-mnt4.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-3qu7.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-bym6.jpg",
+        "texto": ""
+      },
+      {
+        "archivo": "fotos/lineas/green-week/whatsapp-image-2026-12-04-at-1-txwj.jpg",
         "texto": ""
       }
     ]

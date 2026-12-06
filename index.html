@@ -443,6 +443,7 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       <div id="fo-lista"></div>
     </div>
     <div id="fo-normal">
+    <div id="lineas-arriba"></div>
     <details class="linea" id="sec-novedades" hidden>
       <summary><span><span class="nuevo">NUEVO</span> <span id="nov-titulo">Novedades</span></span><span class="cant" id="nov-cant"></span></summary>
       <div class="linea-cuerpo"><p class="pista" id="nov-vigencia"></p><div id="novedades"></div></div>
@@ -924,13 +925,17 @@ const fotoHTML = (f, i, total, de) => { const id = nAviso++; return `
   </article>`; };
 
 const slug = t => "linea-" + t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-$("#lineas").innerHTML = L.map(l => `
+// las líneas de Green Week van arriba de todo (antes de Novedades); el resto, en «según línea»
+const arriba = l => /^green week/i.test(l.nombre);
+const lineaHTML = l => `
   <details class="linea" id="${slug(l.nombre)}">
     <summary><span>${nuevasDe(l) ? `<span class="nuevo">NUEVO · ${nuevasDe(l)}</span> ` : ""}${esc(l.nombre)}</span><span class="cant">${l.fotos.length ? l.fotos.length + (l.fotos.length === 1 ? " foto" : " fotos") : "Pronto"}</span></summary>
     <div class="linea-cuerpo">
       ${l.fotos.length ? `<p class="pista">Tocá <b>COMPARTIR</b>, elegí <b>WhatsApp</b> y después <b>Mi estado</b>.</p>` + [...l.fotos.filter(esNueva), ...l.fotos.filter(f => !esNueva(f))].map((f, i) => fotoHTML(f, i, l.fotos.length)).join("") : `<p class="pista">Pronto vas a encontrar fotos de esta línea acá.</p>`}
     </div>
-  </details>`).join("");
+  </details>`;
+$("#lineas-arriba").innerHTML = L.filter(arriba).map(lineaHTML).join("");
+$("#lineas").innerHTML = L.filter(l => !arriba(l)).map(lineaHTML).join("");
 
 const N = window.NOVEDADES || {fotos: []};
 if(N.fotos.length){

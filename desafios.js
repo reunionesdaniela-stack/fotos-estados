@@ -97,13 +97,13 @@ window.DESAFIOS = [
     titulo: "Desafío Actividad · Kit de verano",
     para: "Distribuidoras y líderes",
     vigencia: "Ciclos 2, 3 y 4",
-    detalle: "Pasá pedido en cada ciclo y te llevás aromatizantes de regalo + la guía digital de verano. ¿No llegaste en el ciclo 2? Todavía podés sumarte.",
+    detalle: "Pasá un pedido de 10 puntos o más en cada ciclo y te llevás aromatizantes de regalo + la guía digital de verano. ¿No llegaste en el ciclo 2? Todavía podés sumarte.",
     placa: "fotos/desafios/actividad-placa.jpg",
     placaArriba: true,
     pasos: [
-      "Pasá tu pedido en los ciclos 2, 3 y 4.",
+      "Pasá un pedido de 10 puntos o más en cada uno de los ciclos 2, 3 y 4.",
       "Si pediste en los tres ciclos, te llevás Rosa Búlgara 100 ml + Capullos de Lino 100 ml + la guía digital de verano.",
-      "¿No llegaste en el ciclo 2? Si pasás pedido en los ciclos 3 y 4, te llevás 1 aromatizante de 100 ml (Rosa Búlgara o Capullos de Lino) + la guía digital de verano.",
+      "¿No llegaste en el ciclo 2? Si pasás un pedido de 10 puntos o más en los ciclos 3 y 4, te llevás 1 aromatizante de 100 ml (Rosa Búlgara o Capullos de Lino) + la guía digital de verano.",
       "Vendé los aromatizantes a precio de catálogo: lo que cobrás es todo ganancia."
     ],
     unidad: "",

@@ -88,6 +88,7 @@ window.DESAFIOS = [
       "Vendé esos productos a precio de catálogo: lo que cobrás es todo ganancia."
     ],
     imagen: "fotos/desafios/productividad-capullos-500.jpg",
+    placa: "fotos/desafios/productividad-placa.jpg",
     niveles: window.NEGOCIO.premios
   }
 ];

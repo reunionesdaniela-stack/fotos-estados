@@ -903,6 +903,21 @@ window.LINEAS = [
     ]
   },
   {
+    "nombre": "Bebé",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/bebe/agua-de-colonia.jpg",
+        "texto": "Agua de Colonia Bebé · hipoalergénica · 115 ml $26.999 🍼",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/bano-liquido.jpg",
+        "texto": "Baño Líquido Bebé de pies a cabeza · 190 g $25.899 🍼",
+        "alta": "2026-12-06"
+      }
+    ]
+  },
+  {
     "nombre": "Incorporaciones 🤝",
     "fotos": [
       {

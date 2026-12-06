@@ -924,6 +924,11 @@ window.LINEAS = [
         "archivo": "fotos/lineas/bebe/difusor.jpg",
         "texto": "Difusor de Aromas Bebé · 190 ml $36.299 🍼",
         "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/piedras-aromaticas.jpg",
+        "texto": "Piedras Aromáticas Bebé · perfuman cajones y placares · 65 g $17.299 🍼",
+        "alta": "2026-12-06"
       }
     ]
   },

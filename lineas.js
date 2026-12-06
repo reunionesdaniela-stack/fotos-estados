@@ -519,6 +519,11 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/alma-botanica/haba-tonka.jpg",
         "texto": "Alma Botánica Haba Tonka · Repuesto 330 ml $19.499 · Hornillo 10 ml $11.499 🍃"
+      },
+      {
+        "archivo": "fotos/lineas/alma-botanica/hornillo-para-esencias.jpg",
+        "texto": "Hornillo para Esencias · $38.999 promo 🕯️",
+        "alta": "2026-12-06"
       }
     ]
   },
@@ -639,6 +644,11 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-union.jpg",
         "texto": "Esencia de Armonización Unión · difusor 150 ml $47.999 🌙",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-prosperidad.jpg",
+        "texto": "Esencia de Armonización Prosperidad · difusor 150 ml $47.999 🌙",
         "alta": "2026-12-06"
       },
       {

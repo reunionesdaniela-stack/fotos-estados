@@ -519,10 +519,40 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/alma-botanica/haba-tonka.jpg",
         "texto": "Alma Botánica Haba Tonka · Repuesto 330 ml $19.499 · Hornillo 10 ml $11.499 🍃"
+      }
+    ]
+  },
+  {
+    "nombre": "Hornillos y Esencias",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/hornillos/hornillo.jpg",
+        "texto": "Hornillo para Esencias · $38.999 promo 🕯️",
+        "alta": "2026-12-06"
       },
       {
-        "archivo": "fotos/lineas/alma-botanica/hornillo-para-esencias.jpg",
-        "texto": "Hornillo para Esencias · $38.999 promo 🕯️",
+        "archivo": "fotos/lineas/hornillos/alegria.jpg",
+        "texto": "Aromatizante para Hornillo Alegría · naranja & neroli · 10 ml $10.999 🕯️",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/hornillos/relax.jpg",
+        "texto": "Aromatizante para Hornillo Relax · lavanda & camomila · 10 ml $10.999 🕯️",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/hornillos/serenidad.jpg",
+        "texto": "Aromatizante para Hornillo Serenidad · tilo & miel · 10 ml $10.999 🕯️",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/hornillos/calidez.jpg",
+        "texto": "Aromatizante para Hornillo Calidez · palo santo & flores · 10 ml $10.999 🕯️",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/hornillos/equilibrio.jpg",
+        "texto": "Aromatizante para Hornillo Equilibrio · maderas & notas verdes · 10 ml $10.999 🕯️",
         "alta": "2026-12-06"
       }
     ]

@@ -16,7 +16,8 @@ const CAB_POSTEOS = `/* Posteos para redes. Para sumar uno: guardá la imagen (o
 `;
 
 const CAB_LINEAS = `/* Fotos de estados según línea. Cada línea tiene su lista de fotos:
-   {archivo: "fotos/lineas/...jpg", texto: "Nombre del producto · $precio"}
+   {archivo: "fotos/lineas/...jpg", texto: "Nombre del producto · $precio", alta: "AAAA-MM-DD"}
+   alta (opcional) = día en que se sumó: la página la marca como NUEVA durante 7 días.
    También se puede editar desde el panel de administradoras (/admin/). */
 `;
 
@@ -37,12 +38,20 @@ function limpiarSemana(s){
     fotos: lista(s.fotos).map(f => ({archivo: archivo(f && f.archivo), texto: txt(f.texto, 500)}))};
 }
 
-function limpiarLineas(v){
+// fecha de hoy en Argentina (AAAA-MM-DD), para marcar las fotos nuevas
+const hoyAR = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+
+// subidas = rutas de las fotos que llegan en este guardado: esas se marcan con la fecha de hoy («alta»),
+// así la página les muestra el cartel NUEVA durante unos días
+function limpiarLineas(v, subidas = new Set()){
+  const hoy = hoyAR();
   return lista(v).map(l => ({nombre: txt(l && l.nombre, 120),
     fotos: lista(l.fotos).map(f => {
       const o = {archivo: archivo(f && f.archivo), texto: txt(f.texto, 500)};
       if(f.poster) o.poster = archivo(f.poster);   // portada de un video
       if(f.para) o.para = txt(f.para, 80);         // etiqueta «para quién» (ej. clientas / vendedoras)
+      if(subidas.has(o.archivo)) o.alta = hoy;
+      else if(typeof f.alta === "string" && /^\d{4}-\d{2}-\d{2}$/.test(f.alta)) o.alta = f.alta;
       return o;
     })}));
 }
@@ -72,7 +81,7 @@ export async function onRequestPost({request, env, data}){
       cambios.push({path: a.ruta, base64: a.base64});
     }
     if(cuerpo.semana) cambios.push({path: "semana.js", content: CAB_SEMANA + "window.SEMANA = " + JSON.stringify(limpiarSemana(cuerpo.semana), null, 2) + ";\n"});
-    if(cuerpo.lineas) cambios.push({path: "lineas.js", content: CAB_LINEAS + "window.LINEAS = " + JSON.stringify(limpiarLineas(cuerpo.lineas), null, 2) + ";\n"});
+    if(cuerpo.lineas) cambios.push({path: "lineas.js", content: CAB_LINEAS + "window.LINEAS = " + JSON.stringify(limpiarLineas(cuerpo.lineas, new Set(cambios.filter(c => c.base64).map(c => c.path))), null, 2) + ";\n"});
     if(cuerpo.posteos) cambios.push({path: "posteos.js", content: CAB_POSTEOS + "window.POSTEOS = " + JSON.stringify(limpiarPosteos(cuerpo.posteos), null, 2) + ";\n"});
   }catch(e){
     return json({error: "Los datos no son válidos: " + (e instanceof Invalido ? e.message : "no se pudieron leer")}, 400);

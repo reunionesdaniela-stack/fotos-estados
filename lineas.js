@@ -1,5 +1,6 @@
 /* Fotos de estados según línea. Cada línea tiene su lista de fotos:
-   {archivo: "fotos/lineas/...jpg", texto: "Nombre del producto · $precio"}
+   {archivo: "fotos/lineas/...jpg", texto: "Nombre del producto · $precio", alta: "AAAA-MM-DD"}
+   alta (opcional) = día en que se sumó: la página la marca como NUEVA durante 7 días.
    También se puede editar desde el panel de administradoras (/admin/). */
 window.LINEAS = [
   {
@@ -796,7 +797,8 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-eovh.jpg",
-        "texto": ""
+        "texto": "",
+        "alta": "2026-12-01"
       },
       {
         "archivo": "fotos/incorporaciones/buscarlos-al-cole.jpg",
@@ -888,11 +890,13 @@ window.LINEAS = [
       },
       {
         "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-b9j1.jpg",
-        "texto": ""
+        "texto": "",
+        "alta": "2026-12-01"
       },
       {
         "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-kkvt.jpg",
-        "texto": ""
+        "texto": "",
+        "alta": "2026-12-01"
       }
     ]
   },
@@ -970,51 +974,62 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-banner.jpg",
-        "texto": "Green Week Especial Navidad · 35% OFF en aromatizantes y difusores seleccionados · los aromatizantes no incluyen gatillo 🎄"
+        "texto": "Green Week Especial Navidad · 35% OFF en aromatizantes y difusores seleccionados · los aromatizantes no incluyen gatillo 🎄",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-video-clientas.mp4",
         "poster": "fotos/greenweek/2026-12-05-navidad-video-clientas.jpg",
         "para": "🛍️ Video para clientas",
-        "texto": "Para compartir en tu estado y con tus clientas: presenta la Green Week Especial Navidad con 35% OFF 🎄"
+        "texto": "Para compartir en tu estado y con tus clientas: presenta la Green Week Especial Navidad con 35% OFF 🎄",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-video-vendedoras.mp4",
         "poster": "fotos/greenweek/2026-12-05-navidad-video-vendedoras.jpg",
         "para": "💼 Video para vendedoras",
-        "texto": "Para tu equipo de vendedoras: les cuenta que arrancó la Green Week Especial Navidad 🎄"
+        "texto": "Para tu equipo de vendedoras: les cuenta que arrancó la Green Week Especial Navidad 🎄",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-ipanema.jpg",
-        "texto": "Green Week Especial Navidad · Ipanema aromatizante de ambientes 330 ml · $13.899 (antes $21.299) · 35% OFF · no incluye gatillo 🌴"
+        "texto": "Green Week Especial Navidad · Ipanema aromatizante de ambientes 330 ml · $13.899 (antes $21.299) · 35% OFF · no incluye gatillo 🌴",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-flor-de-cerezo.jpg",
-        "texto": "Green Week Especial Navidad · Flor de Cerezo Ilusión, Alma Botánica · aromatizante 330 ml $14.599 (antes $22.399, no incluye gatillo) · difusor 250 ml $29.399 (antes $45.199) · 35% OFF 🌸"
+        "texto": "Green Week Especial Navidad · Flor de Cerezo Ilusión, Alma Botánica · aromatizante 330 ml $14.599 (antes $22.399, no incluye gatillo) · difusor 250 ml $29.399 (antes $45.199) · 35% OFF 🌸",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-organza.jpg",
-        "texto": "Green Week Especial Navidad · Organza, Armonía Textil · aromatizante textil 250 ml $11.999 (antes $18.399, no incluye gatillo) · difusor 250 ml $29.399 (antes $45.199) · 35% OFF 🛏️"
+        "texto": "Green Week Especial Navidad · Organza, Armonía Textil · aromatizante textil 250 ml $11.999 (antes $18.399, no incluye gatillo) · difusor 250 ml $29.399 (antes $45.199) · 35% OFF 🛏️",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-hamsa-flowers.jpg",
-        "texto": "Green Week Especial Navidad · Hamsa Flowers · aromatizante 330 ml $14.499 (antes $22.199, no incluye gatillo) · difusor 200 ml $27.299 (antes $41.999) · 35% OFF 🌹"
+        "texto": "Green Week Especial Navidad · Hamsa Flowers · aromatizante 330 ml $14.499 (antes $22.199, no incluye gatillo) · difusor 200 ml $27.299 (antes $41.999) · 35% OFF 🌹",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-30-anos.jpg",
-        "texto": "Green Week Especial Navidad · Línea 30 años · aromatizante 330 ml $16.999 (antes $26.299, no incluye gatillo) · difusor 120 ml $29.599 (antes $45.399) · 35% OFF ✨"
+        "texto": "Green Week Especial Navidad · Línea 30 años · aromatizante 330 ml $16.999 (antes $26.299, no incluye gatillo) · difusor 120 ml $29.599 (antes $45.399) · 35% OFF ✨",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-mango-anana.jpg",
-        "texto": "Green Week Especial Navidad · Mango & Ananá · difusor 100 ml $23.199 (antes $35.599) · aromatizante 240 ml $9.399 (antes $14.399) · aromatizante 500 ml $15.799 (antes $24.199) · no incluyen gatillo · 35% OFF 🍍"
+        "texto": "Green Week Especial Navidad · Mango & Ananá · difusor 100 ml $23.199 (antes $35.599) · aromatizante 240 ml $9.399 (antes $14.399) · aromatizante 500 ml $15.799 (antes $24.199) · no incluyen gatillo · 35% OFF 🍍",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-costos-aromatizantes.jpg",
-        "texto": "Green Week Especial Navidad · Costos de aromatizantes: códigos, puntos y precio por nivel (DBRO, DPLA, LIP) · los aromatizantes no incluyen gatillo"
+        "texto": "Green Week Especial Navidad · Costos de aromatizantes: códigos, puntos y precio por nivel (DBRO, DPLA, LIP) · los aromatizantes no incluyen gatillo",
+        "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-costos-difusores.jpg",
-        "texto": "Green Week Especial Navidad · Costos de difusores: códigos, puntos y precio por nivel (DBRO, DPLA, LIP)"
+        "texto": "Green Week Especial Navidad · Costos de difusores: códigos, puntos y precio por nivel (DBRO, DPLA, LIP)",
+        "alta": "2026-12-05"
       }
     ]
   }

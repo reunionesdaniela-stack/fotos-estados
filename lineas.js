@@ -465,6 +465,11 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/inspira/vibro.jpg",
         "texto": "Inspira Vibro · amaderada especiada · Eau de Parfum 100 ml $54.499 ✨"
+      },
+      {
+        "archivo": "fotos/lineas/inspira/amo.jpg",
+        "texto": "¡Nuevo! Inspira AMO · floral acuático · Eau de Parfum 100 ml $43.599 promo ✨",
+        "alta": "2026-12-06"
       }
     ]
   },
@@ -630,6 +635,31 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/equilibrio.jpg",
         "texto": "Esencia de Armonización Equilibrio · aromatizante 300 ml $29.499 🌙"
+      },
+      {
+        "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-union.jpg",
+        "texto": "Esencia de Armonización Unión · difusor 150 ml $47.999 🌙",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-energia.jpg",
+        "texto": "Esencia de Armonización Energía · difusor 150 ml $47.999 🌙",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-proteccion.jpg",
+        "texto": "Esencia de Armonización Protección · difusor 150 ml $47.999 🌙",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-purificacion.jpg",
+        "texto": "Esencia de Armonización Purificación · difusor 150 ml $47.999 🌙",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-equilibrio.jpg",
+        "texto": "Esencia de Armonización Equilibrio · difusor 150 ml $47.999 🌙",
+        "alta": "2026-12-06"
       }
     ]
   },

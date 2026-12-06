@@ -2,7 +2,7 @@
    la vigencia y los niveles (desde cuántos puntos, el premio y cuánto vale).
    El de venta personal usa los premios de negocio.js, así sus valores siguen al punto.
    Opcionales: unidad (si no son puntos), etiqueta en cada nivel, imagen del premio,
-   placa (para compartir) y kit (producto del desafío).
+   placa (para compartir; placaArriba: true la pone primera) y kit (producto del desafío).
    tipo: "incorporacion" o "ventas" → en qué pestaña aparece (si falta, va en Ventas).
    pasos: ["...", "..."] → el paso a paso de cómo participar.
    hasta: "2026-12-09T23:59" → después de esa fecha deja de mostrarse solo (vacío = sin fin). */
@@ -89,6 +89,7 @@ window.DESAFIOS = [
     ],
     imagen: "fotos/desafios/productividad-capullos-500.jpg",
     placa: "fotos/desafios/productividad-placa.jpg",
+    placaArriba: true,
     niveles: window.NEGOCIO.premios
   }
 ];

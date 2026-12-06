@@ -1125,9 +1125,15 @@ pintar();
   $("#premios-lista").innerHTML = nivelesHTML(NG.premios);
   const D = (window.DESAFIOS || []).filter(d => !d.hasta || new Date() < new Date(d.hasta));
   const tipoDe = d => d.tipo === "incorporacion" ? "incorporacion" : "ventas";
+  const placaHTML = d => (id => `<div class="foto des-placa"><span class="num">Placa del desafío</span>
+        <img src="${esc(d.placa)}" alt="Placa del desafío ${esc(d.titulo)}" loading="lazy">
+        <div style="height:12px"></div>
+        <button class="compartir" data-src="${esc(d.placa)}" data-aviso="${id}">${ICONO}COMPARTIR</button>
+        <div class="aviso" id="aviso-${id}" role="status"></div></div>`)(nAviso++);
   const desHTML = lista => lista.length ? lista.map(d => `<details class="linea">
     <summary><span>🏆 ${esc(d.titulo)}</span><span class="cant">${esc(d.vigencia)}</span></summary>
     <div class="linea-cuerpo">
+      ${d.placa && d.placaArriba ? placaHTML(d) : ""}
       <p class="nota" style="margin:0 0 4px"><b>Para:</b> ${esc(d.para)}. ${esc(d.detalle)}</p>
       ${d.pasos && d.pasos.length ? `<h4 class="des-sub">Cómo participar</h4><ol class="des-pasos">${d.pasos.map(p => `<li>${esc(p)}</li>`).join("")}</ol>` : ""}
       ${d.imagen ? `<img class="des-img" src="${esc(d.imagen)}" alt="Premio del desafío ${esc(d.titulo)}" loading="lazy">` : ""}
@@ -1141,11 +1147,7 @@ pintar();
         <ul>${d.kit.incluye.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
         <p class="nota" style="margin:0">${esc(d.kit.nota)}</p>
       </div>` : ""}
-      ${d.placa ? (id => `<div class="foto des-placa"><span class="num">Placa del desafío</span>
-        <img src="${esc(d.placa)}" alt="Placa del desafío ${esc(d.titulo)}" loading="lazy">
-        <div style="height:12px"></div>
-        <button class="compartir" data-src="${esc(d.placa)}" data-aviso="${id}">${ICONO}COMPARTIR</button>
-        <div class="aviso" id="aviso-${id}" role="status"></div></div>`)(nAviso++) : ""}
+${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     </div>
   </details>`).join("") : `<p class="vacio">Por ahora no hay desafíos vigentes acá. ¡Pronto vienen más!</p>`;
   const tabs = document.querySelectorAll("[data-des-tab]");

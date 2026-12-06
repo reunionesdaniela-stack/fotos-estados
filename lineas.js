@@ -914,6 +914,16 @@ window.LINEAS = [
         "archivo": "fotos/lineas/bebe/bano-liquido.jpg",
         "texto": "Baño Líquido Bebé de pies a cabeza · 190 g $25.899 🍼",
         "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/aromatizante-textil.jpg",
+        "texto": "Aromatizante Textil y de Ambientes Bebé · 190 ml $15.299 🍼",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/difusor.jpg",
+        "texto": "Difusor de Aromas Bebé · 190 ml $36.299 🍼",
+        "alta": "2026-12-06"
       }
     ]
   },

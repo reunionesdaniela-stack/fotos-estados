@@ -558,6 +558,46 @@ window.LINEAS = [
     ]
   },
   {
+    "nombre": "Hamsa",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/hamsa/hamsa-flowers.jpg",
+        "texto": "Hamsa Flowers · Aromatizante 330 ml $19.299 · Difusor 200 ml $36.499 · Hornillo 10 ml $11.499 🌹",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/hamsa/hamsa-spices.jpg",
+        "texto": "Hamsa Spices · Aromatizante 330 ml $15.499 promo 🧡",
+        "alta": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "nombre": "La Pâtisserie",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/la-patisserie/cookies.jpg",
+        "texto": "La Pâtisserie Cookies · Difusor 250 ml $39.299 🧁",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/la-patisserie/lemon-pie.jpg",
+        "texto": "La Pâtisserie Lemon Pie · Difusor 250 ml $39.299 🧁",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/la-patisserie/apple-crumble.jpg",
+        "texto": "La Pâtisserie Apple Crumble · Difusor 250 ml $39.299 🧁",
+        "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/la-patisserie/creme-brulee.jpg",
+        "texto": "La Pâtisserie Crème Brûlée · Difusor 250 ml $39.299 🧁",
+        "alta": "2026-12-06"
+      }
+    ]
+  },
+  {
     "nombre": "Armonía Textil",
     "fotos": [
       {

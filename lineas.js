@@ -229,7 +229,47 @@ window.LINEAS = [
     "nombre": "Dermaelia",
     "fotos": [
       {
+        "archivo": "fotos/lineas/dermaelia/gel-limpieza.jpg",
+        "texto": "Gel de Limpieza sin sulfatos Dermaelia · purifica y equilibra · todo tipo de piel · 95 ml $22.999 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/gel-limpieza-2.jpg",
+        "texto": "Gel de Limpieza sin sulfatos Dermaelia · purifica y equilibra · todo tipo de piel · 95 ml $22.999 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/emulsion-limpieza.jpg",
+        "texto": "Emulsión de Limpieza Dermaelia · desmaquilla y suaviza · apta piel sensible · 95 ml $23.799 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/emulsion-limpieza-2.jpg",
+        "texto": "Emulsión de Limpieza Dermaelia · desmaquilla y suaviza · apta piel sensible · 95 ml $23.799 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/desmaquillante-bifasico.jpg",
+        "texto": "Desmaquillante Bifásico Dermaelia · desmaquilla y suaviza · ojos, labios y rostro · 100 ml $24.699 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/exfoliante-facial.jpg",
+        "texto": "Exfoliante Facial Dermaelia · ilumina y suaviza · con partículas de arroz · 50 ml $25.499 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/exfoliante-facial-2.jpg",
+        "texto": "Exfoliante Facial Dermaelia · ilumina y suaviza · con partículas de arroz · 50 ml $25.499 ✨",
+        "alta": "2026-12-07"
+      },
+      {
         "archivo": "fotos/lineas/dermaelia/hidratante-dia-secas.jpg",
+        "texto": "Hidratante Día FPS 25 Dermaelia · pieles normales a secas · nutre y repara · 50 ml $30.999 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/hidratante-dia-secas-2.jpg",
         "texto": "Hidratante Día FPS 25 Dermaelia · pieles normales a secas · nutre y repara · 50 ml $30.999 ✨",
         "alta": "2026-12-07"
       },
@@ -239,7 +279,17 @@ window.LINEAS = [
         "alta": "2026-12-07"
       },
       {
+        "archivo": "fotos/lineas/dermaelia/hidratante-dia-mixtas-2.jpg",
+        "texto": "Hidratante Día FPS 25 Dermaelia · pieles mixtas a oleosas · equilibra y matifica · 50 ml $30.999 ✨",
+        "alta": "2026-12-07"
+      },
+      {
         "archivo": "fotos/lineas/dermaelia/hidratante-noche.jpg",
+        "texto": "Hidratante Noche Dermaelia · regenera y reafirma · todo tipo de piel · 50 ml $30.999 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/hidratante-noche-2.jpg",
         "texto": "Hidratante Noche Dermaelia · regenera y reafirma · todo tipo de piel · 50 ml $30.999 ✨",
         "alta": "2026-12-07"
       },

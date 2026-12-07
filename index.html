@@ -374,6 +374,8 @@ ul.tildes li::before{content:"✓";position:absolute;left:4px;top:0;color:var(--
 video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin:12px auto;border-radius:16px;background:#000}
 .destacado.oferta{background:var(--soft);color:var(--ink);border-color:var(--leaf);box-shadow:0 6px 18px rgba(0,131,62,.28)}
 .destacado.oferta .et{background:var(--leaf);color:#fff}
+.destacado.guia{border-color:#B71C1C;box-shadow:0 6px 18px rgba(183,28,28,.22)}
+.destacado.guia .et{background:#B71C1C}
 .ventana{border:0;padding:0;border-radius:22px;width:min(92vw,440px);max-height:92vh;background:var(--surface);color:var(--ink);overflow:auto}
 .ventana::backdrop{background:rgba(8,20,12,.72)}
 .ventana .cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 8px}
@@ -400,6 +402,7 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 
     <div class="destacado" id="destacado" hidden></div>
     <div class="destacado oferta" id="oferta" hidden></div>
+    <div class="destacado oferta guia" id="guia" hidden></div>
 
     <h2 class="titulo-sec">¿Qué necesitás hoy?</h2>
     <p class="sub">Tocá una opción para entrar.</p>
@@ -1466,6 +1469,41 @@ document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick =
       try{ vista = localStorage.getItem(clave) === hoy; if(!vista) localStorage.setItem(clave, hoy); }catch(e){}
       if(!vista){ setTimeout(() => { if(!v.open) v.showModal(); }, 600); }
     }
+  }
+}
+
+// guía de regalos (window.GUIA en aviso.js): ver el PDF o mandarlo como archivo por WhatsApp
+{
+  const G = window.GUIA;
+  const vigente = G && G.mostrar !== false && G.pdf && (!G.hasta || new Date() < new Date(G.hasta));
+  if(vigente){
+    const d = $("#guia"), url = new URL(G.pdf, location.href).href;
+    d.innerHTML = `${G.tapa ? `<img src="${esc(G.tapa)}" alt="${esc(G.titulo || "Guía")}">` : ""}
+      <div><span class="et">🎁 ${esc(G.etiqueta || "Guía")}</span><b>${esc(G.titulo || "")}</b>${G.texto ? `<p>${esc(G.texto)}</p>` : ""}
+        <div class="acc"><button type="button" class="ver-guia">Ver guía</button><button type="button" class="compartir-av">${ICONO}Compartir guía</button></div></div>
+      <div class="aviso" id="aviso-guia" role="status"></div>`;
+    d.hidden = false;
+    const ver = () => window.open(G.pdf, "_blank");
+    d.querySelector(".ver-guia").onclick = ver;
+    if(G.tapa) d.querySelector("img").onclick = ver;
+    const boton = d.querySelector(".compartir-av"), aviso = $("#aviso-guia");
+    boton.onclick = async () => {
+      aviso.classList.remove("ver");
+      const antes = boton.innerHTML; boton.disabled = true; boton.textContent = "Preparando…";
+      try{
+        const blob = await (await fetch(G.pdf)).blob();
+        const files = [new File([blob], G.nombre || "guia.pdf", {type: "application/pdf"})];
+        if(navigator.canShare && navigator.canShare({files})){ await navigator.share({files}); return; }
+        // el celular no deja mandar archivos: se comparte el link al PDF
+        const texto = (G.titulo || "Guía") + " de Biogreen 🎁";
+        if(navigator.share){ await navigator.share({title: G.titulo, text: texto, url}); return; }
+        location.href = "https://wa.me/?text=" + encodeURIComponent(texto + " " + url);
+      }catch(e){
+        if(e && e.name === "AbortError") return;
+        aviso.textContent = "No se pudo compartir. Tocá «Ver guía» y compartila desde ahí.";
+        aviso.classList.add("ver");
+      }finally{ boton.disabled = false; boton.innerHTML = antes; }
+    };
   }
 }
 

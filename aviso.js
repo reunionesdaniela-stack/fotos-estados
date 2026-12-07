@@ -27,3 +27,16 @@ window.OFERTA = {
   ventana: true,
   hasta: "2026-12-09T22:00"
 };
+
+/* Guía de regalos: tarjeta en el inicio con «Ver guía» (abre el PDF) y «Compartir guía» (manda el PDF por WhatsApp).
+   hasta: después de esa fecha deja de mostrarse sola. */
+window.GUIA = {
+  mostrar: true,
+  etiqueta: "Navidad",
+  titulo: "Guía de regalos navideños",
+  texto: "Ideas de regalo con aromas, combos y precios. Mandásela a tus clientas 🎁",
+  pdf: "guias/guia-regalos-navidad-2026.pdf",
+  nombre: "Guia-de-regalos-navidenos-Biogreen.pdf",
+  tapa: "guias/guia-regalos-navidad-2026-tapa.jpg",
+  hasta: "2026-12-26T00:00"
+};

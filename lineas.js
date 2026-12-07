@@ -11,8 +11,18 @@ window.LINEAS = [
         "texto": "Capullos de Lino · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
+        "archivo": "fotos/lineas/esenciales/difusor-capullos-de-lino.jpg",
+        "texto": "Capullos de Lino · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
         "archivo": "fotos/lineas/esenciales/glicinas-y-violetas.jpg",
         "texto": "Glicinas & Violetas · 500 ml $20.999 · 240 ml $12.499 🌿"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-glicinas-y-violetas.jpg",
+        "texto": "Glicinas & Violetas · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/lavanda.jpg",
@@ -21,6 +31,11 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/esenciales/nardos-y-magnolias.jpg",
         "texto": "Nardos & Magnolias · 500 ml $20.999 · 240 ml $12.499 🌿"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-nardos-y-magnolias.jpg",
+        "texto": "Nardos & Magnolias · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/asarina.jpg",
@@ -39,12 +54,22 @@ window.LINEAS = [
         "texto": "Jengibre, Limón & Rosas · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
+        "archivo": "fotos/lineas/esenciales/difusor-jengibre-limon-y-rosas.jpg",
+        "texto": "Jengibre, Limón & Rosas · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
         "archivo": "fotos/lineas/esenciales/praline-y-rosa-china.jpg",
         "texto": "Praliné & Rosa China · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/vainilla-y-caramelo.jpg",
         "texto": "Vainilla & Caramelo · 500 ml $20.999 · 240 ml $12.499 🌿"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-vainilla-y-caramelo.jpg",
+        "texto": "Vainilla & Caramelo · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/coco-y-avellanas.jpg",
@@ -55,6 +80,11 @@ window.LINEAS = [
         "texto": "Lima & Menta · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
+        "archivo": "fotos/lineas/esenciales/difusor-lima-y-menta.jpg",
+        "texto": "Lima & Menta · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
         "archivo": "fotos/lineas/esenciales/verbena-y-petitgrain.jpg",
         "texto": "Verbena & Petitgrain · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
@@ -63,12 +93,22 @@ window.LINEAS = [
         "texto": "Té Verde & Cedrón · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
+        "archivo": "fotos/lineas/esenciales/difusor-te-verde-y-cedron.jpg",
+        "texto": "Té Verde & Cedrón · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
         "archivo": "fotos/lineas/esenciales/mango-y-anana.jpg",
         "texto": "Mango & Ananá · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/papaya-y-frambuesa.jpg",
         "texto": "Papaya & Frambuesa · 500 ml $20.999 · 240 ml $12.499 🌿"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-papaya-y-frambuesa.jpg",
+        "texto": "Papaya & Frambuesa · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
       }
     ]
   },
@@ -182,6 +222,31 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/botica/emulsion-enebro.jpg",
         "texto": "Emulsión Corporal Enebro 100 ml · $32.499 🌱"
+      }
+    ]
+  },
+  {
+    "nombre": "Dermaelia",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/dermaelia/hidratante-dia-secas.jpg",
+        "texto": "Hidratante Día FPS 25 Dermaelia · pieles normales a secas · nutre y repara · 50 ml $30.999 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/hidratante-dia-mixtas.jpg",
+        "texto": "Hidratante Día FPS 25 Dermaelia · pieles mixtas a oleosas · equilibra y matifica · 50 ml $30.999 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/hidratante-noche.jpg",
+        "texto": "Hidratante Noche Dermaelia · regenera y reafirma · todo tipo de piel · 50 ml $30.999 ✨",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/dermaelia/serum-contorno-ojos.jpg",
+        "texto": "Serum & Contorno de Ojos Dermaelia · hidrata y revitaliza · 30 ml $44.699 ✨",
+        "alta": "2026-12-07"
       }
     ]
   },
@@ -648,6 +713,36 @@ window.LINEAS = [
     ]
   },
   {
+    "nombre": "Brumas para Almohada",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/brumas/suenos-de-amor.jpg",
+        "texto": "Bruma para Almohada Sueños de Amor · 100 ml · con estuche $12.299 · repuesto $10.299 🌙",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/brumas/suenos-de-alegria.jpg",
+        "texto": "Bruma para Almohada Sueños de Alegría · 100 ml · con estuche $12.299 · repuesto $10.299 🌙",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/brumas/suenos-de-calma.jpg",
+        "texto": "Bruma para Almohada Sueños de Calma · 100 ml · con estuche $12.299 · repuesto $10.299 🌙",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/brumas/suenos-de-abundancia.jpg",
+        "texto": "Bruma para Almohada Sueños de Abundancia · 100 ml · con estuche $9.899 promo · repuesto $10.299 🌙",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/brumas/estuche-suenos.jpg",
+        "texto": "Estuche Sueños · 4 brumas para almohada (Amor, Alegría, Calma y Abundancia) · $39.599 promo 🎁",
+        "alta": "2026-12-07"
+      }
+    ]
+  },
+  {
     "nombre": "Línea Premium",
     "fotos": [
       {
@@ -773,6 +868,36 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/hogar/pano-multiuso.jpg",
         "texto": "Paño Multiuso · $11.499 🧽"
+      }
+    ]
+  },
+  {
+    "nombre": "Aromatizantes para Auto",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/auto/aqua-y-brisa.jpg",
+        "texto": "Aromatizante para Auto Aqua & Brisa · 100 ml $9.699 🚗",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/auto/citrus-y-maderas.jpg",
+        "texto": "Aromatizante para Auto Citrus & Maderas · 100 ml $9.699 🚗",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/auto/coco-y-lima.jpg",
+        "texto": "Aromatizante para Auto Coco & Lima · 100 ml $9.699 🚗",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/auto/magnolias-y-osmanthus.jpg",
+        "texto": "Aromatizante para Auto Magnolias & Osmanthus · 100 ml $9.699 🚗",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/auto/pomelo-y-neroli.jpg",
+        "texto": "Aromatizante para Auto Pomelo & Neroli · 100 ml $9.699 🚗",
+        "alta": "2026-12-07"
       }
     ]
   },
@@ -929,6 +1054,26 @@ window.LINEAS = [
         "archivo": "fotos/lineas/bebe/piedras-aromaticas.jpg",
         "texto": "Piedras Aromáticas Bebé · perfuman cajones y placares · 65 g $17.299 🍼",
         "alta": "2026-12-06"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/aromatizante-infantil-oso.jpg",
+        "texto": "Aromatizante Infantil Oso · 200 ml $14.499 promo 🧸",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/colonia-infantil-conejo.jpg",
+        "texto": "Colonia Infantil Conejo · hipoalergénica · 100 ml $12.999 promo 🐰",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/difusor-infantil-jirafa.jpg",
+        "texto": "Difusor Infantil Jirafa · 200 ml $36.999 promo 🦒",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/set-regalable.jpg",
+        "texto": "Set Regalable Bebé · Agua de Colonia, Baño Líquido y Aromatizante Textil · el regalo ideal para Navidad · $58.999 promo 🎁",
+        "alta": "2026-12-07"
       }
     ]
   },
@@ -1170,6 +1315,66 @@ window.LINEAS = [
         "archivo": "fotos/greenweek/2026-12-05-navidad-costos-difusores.jpg",
         "texto": "Green Week Especial Navidad · Costos de difusores: códigos, puntos y precio por nivel (DBRO, DPLA, LIP)",
         "alta": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "nombre": "Regalos de Navidad 🎄",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/regalos-navidad/lampara-negra-praline.jpg",
+        "texto": "Regalo de Navidad · Lámpara Catalítica Negra + aromatizante Praliné & Rosa China · $83.999 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/lampara-negra-cedro.jpg",
+        "texto": "Regalo de Navidad · Lámpara Catalítica Negra + aromatizante Cedro & Jazmín · $83.999 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/lampara-negra-lima-menta.jpg",
+        "texto": "Regalo de Navidad · Lámpara Catalítica Negra + aromatizante Lima & Menta · $83.999 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/lampara-blanca-verbena.jpg",
+        "texto": "Regalo de Navidad · Lámpara Catalítica Blanca + aromatizante Verbena & Petitgrain · $83.999 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/lampara-blanca-papaya.jpg",
+        "texto": "Regalo de Navidad · Lámpara Catalítica Blanca + aromatizante Papaya & Frambuesa · $83.999 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/lampara-blanca-glicinas.jpg",
+        "texto": "Regalo de Navidad · Lámpara Catalítica Blanca + aromatizante Glicinas & Violetas · $83.999 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/difusor-ultrasonico.jpg",
+        "texto": "Regalo de Navidad · Difusor Ultrasónico + 2 aromatizantes para hornillo (Equilibrio y Energía) · $88.999 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/auto-hornillo-sandalo.jpg",
+        "texto": "Regalo de Navidad · Aromatizante para auto + hornillo Sándalo · $32.499 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/auto-hornillo-rosa-bulgara.jpg",
+        "texto": "Regalo de Navidad · Aromatizante para auto + hornillo Rosa Búlgara · $32.499 promo 🎄",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/brumas/estuche-suenos.jpg",
+        "texto": "Estuche Sueños · 4 brumas para almohada (Amor, Alegría, Calma y Abundancia) · $39.599 promo 🎁",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/bebe/set-regalable.jpg",
+        "texto": "Set Regalable Bebé · Agua de Colonia, Baño Líquido y Aromatizante Textil · el regalo ideal para Navidad · $58.999 promo 🎁",
+        "alta": "2026-12-07"
       }
     ]
   }

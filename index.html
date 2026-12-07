@@ -929,7 +929,7 @@ const fotoHTML = (f, i, total, de) => { const id = nAviso++; return `
 
 const slug = t => "linea-" + t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 // las líneas de Green Week van arriba de todo (antes de Novedades); el resto, en «según línea»
-const arriba = l => /^green week/i.test(l.nombre);
+const arriba = l => /^(green week|regalos de navidad)/i.test(l.nombre);
 const lineaHTML = l => `
   <details class="linea" id="${slug(l.nombre)}">
     <summary><span>${nuevasDe(l) ? `<span class="nuevo">NUEVO · ${nuevasDe(l)}</span> ` : ""}${esc(l.nombre)}</span><span class="cant">${l.fotos.length ? l.fotos.length + (l.fotos.length === 1 ? " foto" : " fotos") : "Pronto"}</span></summary>

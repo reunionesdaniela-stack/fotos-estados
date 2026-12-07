@@ -11,18 +11,8 @@ window.LINEAS = [
         "texto": "Capullos de Lino · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
-        "archivo": "fotos/lineas/esenciales/difusor-capullos-de-lino.jpg",
-        "texto": "Capullos de Lino · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
-        "alta": "2026-12-07"
-      },
-      {
         "archivo": "fotos/lineas/esenciales/glicinas-y-violetas.jpg",
         "texto": "Glicinas & Violetas · 500 ml $20.999 · 240 ml $12.499 🌿"
-      },
-      {
-        "archivo": "fotos/lineas/esenciales/difusor-glicinas-y-violetas.jpg",
-        "texto": "Glicinas & Violetas · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
-        "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/lavanda.jpg",
@@ -31,11 +21,6 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/esenciales/nardos-y-magnolias.jpg",
         "texto": "Nardos & Magnolias · 500 ml $20.999 · 240 ml $12.499 🌿"
-      },
-      {
-        "archivo": "fotos/lineas/esenciales/difusor-nardos-y-magnolias.jpg",
-        "texto": "Nardos & Magnolias · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
-        "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/asarina.jpg",
@@ -54,22 +39,12 @@ window.LINEAS = [
         "texto": "Jengibre, Limón & Rosas · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
-        "archivo": "fotos/lineas/esenciales/difusor-jengibre-limon-y-rosas.jpg",
-        "texto": "Jengibre, Limón & Rosas · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
-        "alta": "2026-12-07"
-      },
-      {
         "archivo": "fotos/lineas/esenciales/praline-y-rosa-china.jpg",
         "texto": "Praliné & Rosa China · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/vainilla-y-caramelo.jpg",
         "texto": "Vainilla & Caramelo · 500 ml $20.999 · 240 ml $12.499 🌿"
-      },
-      {
-        "archivo": "fotos/lineas/esenciales/difusor-vainilla-y-caramelo.jpg",
-        "texto": "Vainilla & Caramelo · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
-        "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/coco-y-avellanas.jpg",
@@ -80,11 +55,6 @@ window.LINEAS = [
         "texto": "Lima & Menta · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
-        "archivo": "fotos/lineas/esenciales/difusor-lima-y-menta.jpg",
-        "texto": "Lima & Menta · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
-        "alta": "2026-12-07"
-      },
-      {
         "archivo": "fotos/lineas/esenciales/verbena-y-petitgrain.jpg",
         "texto": "Verbena & Petitgrain · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
@@ -93,17 +63,52 @@ window.LINEAS = [
         "texto": "Té Verde & Cedrón · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
-        "archivo": "fotos/lineas/esenciales/difusor-te-verde-y-cedron.jpg",
-        "texto": "Té Verde & Cedrón · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
-        "alta": "2026-12-07"
-      },
-      {
         "archivo": "fotos/lineas/esenciales/mango-y-anana.jpg",
         "texto": "Mango & Ananá · 500 ml $20.999 · 240 ml $12.499 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/papaya-y-frambuesa.jpg",
         "texto": "Papaya & Frambuesa · 500 ml $20.999 · 240 ml $12.499 🌿"
+      }
+    ]
+  },
+  {
+    "nombre": "Difusores Línea Esenciales",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-capullos-de-lino.jpg",
+        "texto": "Capullos de Lino · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-glicinas-y-violetas.jpg",
+        "texto": "Glicinas & Violetas · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-nardos-y-magnolias.jpg",
+        "texto": "Nardos & Magnolias · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-jengibre-limon-y-rosas.jpg",
+        "texto": "Jengibre, Limón & Rosas · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-vainilla-y-caramelo.jpg",
+        "texto": "Vainilla & Caramelo · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-lima-y-menta.jpg",
+        "texto": "Lima & Menta · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/esenciales/difusor-te-verde-y-cedron.jpg",
+        "texto": "Té Verde & Cedrón · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/difusor-papaya-y-frambuesa.jpg",

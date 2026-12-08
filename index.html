@@ -178,6 +178,26 @@ footer{text-align:center;color:var(--muted);font-size:15px;margin-top:10px}
 .pe-grupo h3.pe-clienta{display:flex;justify-content:space-between;gap:10px;font-size:19px;margin:0 0 4px}
 .pe-grupo h3.pe-clienta small{font-size:15px;color:var(--muted);font-weight:700;white-space:nowrap}
 .pe-botones .boton-grande{font-size:19px}
+/* mis clientas */
+.pe-ir-clientas{display:block;background:#FFF6D8;border:2px solid #E2B93B;border-radius:14px;padding:10px 14px;margin:0 0 14px;color:#2B2306;font-weight:800;text-decoration:none;font-size:16px}
+.pe-ir-clientas[hidden]{display:none}
+.cl{border-top:1px solid var(--line);padding:14px 0}
+.cl:first-child{border-top:0;padding-top:4px}
+.cl h3{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:19px;margin:0 0 4px}
+.cl .hoy{font-size:12px;font-weight:900;background:#E2B93B;color:#2B2306;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.cl .compro{margin:4px 0;font-size:15px;color:var(--muted)}
+.cl .compro b{color:var(--ink)}
+.cl input{font-size:16px;padding:8px 10px;margin:6px 0 0}
+.cl-acc{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.cl-wa{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:12px;background:#1FA855;color:#fff;font:inherit;font-size:16px;font-weight:800;padding:9px 14px;cursor:pointer}
+.cl-avisada{font-size:13px;color:var(--muted)}
+.cl-link{font:inherit;font-size:15px;font-weight:700;color:var(--leaf-dark);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+.cl-quitar{margin-left:auto;color:var(--peligro,#A3322D)}
+.cl-nueva{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.cl-nueva summary{font-weight:800;color:var(--leaf-dark);cursor:pointer;font-size:17px}
+.cl-guardar{margin-top:10px}
+.cl-copia{margin-top:14px}
+#pe-clientas-sec{scroll-margin-top:80px}
 .pr-gan.consultar b{font-size:14px;color:var(--muted);white-space:normal;display:block;max-width:90px}
 .seguir h2{font-size:20px;margin:0 0 4px;color:var(--muted)}
 .seguir .menu a{min-height:72px}
@@ -723,6 +743,7 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       <p id="pe-cat-res" role="status"></p>
     </section>
     <p class="pe-minimo">⚠️ <b>El pedido mínimo es de 5 puntos.</b> Con menos de 5 puntos no podés hacer el pedido.</p>
+    <a class="pe-ir-clientas" id="pe-ir-clientas" href="#pe-clientas-sec" hidden></a>
     <div id="pe-resumen" role="status"><p class="vacio">Cargando la lista…</p></div>
     <section class="tarjeta">
       <h2>Sumá lo que vendiste</h2>
@@ -738,8 +759,25 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       <p class="nota pe-bionet">Tu pedido lo cargás en <b>Bionet</b>. Tené a mano esta planilla: ahí están los códigos y las cantidades.</p>
       <button class="boton-grande" id="pe-bionet" type="button">CARGAR MI PEDIDO EN BIONET</button>
       <div class="aviso" id="pe-aviso" role="status"></div>
-      <button class="boton-grande secundario" id="pe-borrar" type="button">EMPEZAR DE NUEVO</button>
+      <button class="boton-grande secundario" id="pe-borrar" type="button">TERMINÉ · EMPEZAR UN PEDIDO NUEVO</button>
+      <p class="nota">Al empezar uno nuevo, lo que le vendiste a cada clienta queda guardado en <b>Mis clientas</b>.</p>
     </div>
+
+    <section class="tarjeta" id="pe-clientas-sec">
+      <h2>👥 Mis clientas</h2>
+      <p class="sub">Acá quedan tus clientas y lo que te compró cada una. Cuando pasa un ciclo, te avisamos para que les escribas y les ofrezcas reponer.</p>
+      <div id="cl-lista"></div>
+      <details class="cl-nueva">
+        <summary>+ Agregar una clienta</summary>
+        <label class="campo" for="cl-nombre">Nombre</label>
+        <input class="buscador" id="cl-nombre" type="text" placeholder="Ej.: Marta" autocomplete="off">
+        <label class="campo" for="cl-tel">WhatsApp <span class="nota">(opcional)</span></label>
+        <input class="buscador" id="cl-tel" type="tel" inputmode="tel" placeholder="Con característica, sin 0 ni 15: 11 2345 6789" autocomplete="off">
+        <button class="pe-agregar cl-guardar" id="cl-guardar" type="button">Guardar clienta</button>
+      </details>
+      <p class="nota cl-copia">🔒 Tus clientas se guardan solo en este celular. Si cambiás de celular o borrás los datos del navegador, se pierden: guardá una copia de vez en cuando.<br>
+        <button type="button" class="cl-link" id="cl-exportar">💾 Guardar una copia</button> · <label class="cl-link">📂 Recuperar una copia<input type="file" id="cl-importar" accept="application/json,.json" hidden></label></p>
+    </section>
     <p class="nota" id="pe-instructivo" hidden><a target="_blank" rel="noopener">📘 ¿Cómo cargo mi pedido en Bionet? Mirá el instructivo ›</a></p>
     <p class="nota" id="pe-pie"></p>
   </div>
@@ -1035,7 +1073,7 @@ const SECCIONES = [
   {v: "fotos", grupo: "Para vender todos los días", ico: "📸", nombre: "Fotos para estados", desc: "Novedades y fotos listas para tu WhatsApp."},
   {v: "posteos", ico: "📲", nombre: "Posteos para redes sociales", corto: "Posteos", desc: "Posteos de Biogreen listos para tus redes."},
   {v: "catalogo", ico: "📖", nombre: "Catálogo", desc: "Mirá los precios y mandáselo a tus clientas."},
-  {v: "pedido", grupo: "Tu negocio en cada ciclo", ico: "🧾", nombre: "Planilla de venta", desc: "Anotá lo que vendiste: tus puntos, cuánto pagás y cuánto ganás. Después lo cargás en Bionet."},
+  {v: "pedido", grupo: "Tu negocio en cada ciclo", ico: "🧾", nombre: "Planilla de venta", desc: "Anotá lo que vendiste: tus puntos, cuánto pagás y cuánto ganás. Y guardá a tus clientas para volver a venderles."},
   {v: "precios", ico: "🏷️", nombre: "Tus precios", desc: "Tu costo, el precio de venta y tu ganancia en cada producto."},
   {v: "desafios", ico: "🏆", nombre: "Desafíos", desc: "Los premios vigentes por tu venta del ciclo."},
   {v: "primeros", grupo: "Para empezar y crecer", ico: "🌱", nombre: "Primeros pasos", desc: "Todo lo que necesitás saber para empezar."},
@@ -1355,6 +1393,87 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
   const pagar = (items, cat) => items.reduce((s, i) => s + porCod[i.cod].costo[cat.nombre] * i.cant, 0);
   pe("clienta").value = ped.clienta;
 
+  // mis clientas: {lista: {nombre: {tel, avisada: "AAAA-MM-DD", compras: [{f, cod, n, cant}]}}}, solo en este celular
+  let cl = {lista: {}};
+  try{ cl = Object.assign(cl, JSON.parse(localStorage.getItem("mis-clientas") || "{}")); }catch(e){}
+  const guardarCl = () => { try{ localStorage.setItem("mis-clientas", JSON.stringify(cl)); }catch(e){} };
+  const hoyISO = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+  const dias = f => Math.floor((new Date(hoyISO() + "T00:00") - new Date(f + "T00:00")) / 864e5);
+  const claveCl = n => Object.keys(cl.lista).find(k => sinTilde(k) === sinTilde(n)) || n;
+  const fichaCl = n => { const k = claveCl(n.trim()); return cl.lista[k] || (cl.lista[k] = {tel: "", compras: []}); };
+  // pasa lo vendido en el pedido actual al historial de cada clienta
+  const archivar = () => {
+    const f = hoyISO();
+    ped.items.filter(i => i.clienta && i.cant > 0).forEach(i => fichaCl(i.clienta).compras.push({f, cod: i.cod, n: porCod[i.cod] ? nombre(porCod[i.cod]) : i.cod, cant: i.cant}));
+    guardarCl();
+  };
+  const CICLO = 21; // días: pasado un ciclo desde la última compra, se sugiere escribirle
+  const ultima = c => { const fs = c.compras.map(x => x.f).sort(); const f = fs[fs.length - 1]; return f ? {f, items: c.compras.filter(x => x.f === f)} : null; };
+  const paraHoy = c => { const u = ultima(c); return !!u && dias(u.f) >= CICLO && !(c.avisada && c.avisada >= u.f && dias(c.avisada) < 14); };
+  const listaProds = its => { const t = its.map(x => (x.cant > 1 ? x.cant + " " : "") + x.n); return t.length > 1 ? t.slice(0, -1).join(", ") + " y " + t[t.length - 1] : t[0] || ""; };
+  const telWa = t => { let d = (t || "").replace(/\D/g, "").replace(/^0+/, ""); if(!d) return ""; if(d.startsWith("54")) d = d.startsWith("549") ? d : "549" + d.slice(2); else d = "549" + d; return d; };
+  const mensaje = (n, c) => { const u = ultima(c), primer = n.split(" ")[0];
+    return u ? `¡Hola ${primer}! 😊 ¿Cómo estás? ${dias(u.f) >= 45 ? "Hace un tiempo" : "El ciclo pasado"} te llevaste ${listaProds(u.items)}. ¿Qué tal te resultó? Si querés reponerlo o probar algo nuevo, avisame y te lo separo 🌿`
+      : `¡Hola ${primer}! 😊 ¿Cómo estás? Ya tengo las novedades de este ciclo. ¿Querés que te pase el catálogo? 🌿`; };
+  const fechaLinda = f => new Date(f + "T00:00").toLocaleDateString("es-AR", {day: "numeric", month: "long"});
+  function pintarClientas(){
+    const nombres = new Set([...Object.keys(cl.lista), ...ped.items.filter(i => i.clienta && i.cant > 0).map(i => claveCl(i.clienta))]);
+    const fila = n => {
+      const c = cl.lista[n] || {tel: "", compras: []}, u = ultima(c), hoy = paraHoy(c);
+      const ahora = ped.items.filter(i => i.cant > 0 && i.clienta && sinTilde(i.clienta) === sinTilde(n)).map(i => ({n: porCod[i.cod] ? nombre(porCod[i.cod]) : i.cod, cant: i.cant}));
+      return `<article class="cl" data-cl="${esc(n)}">
+        <h3><span>👤 ${esc(n)}</span>${hoy ? `<span class="hoy">💬 Escribile hoy</span>` : ""}</h3>
+        ${u ? `<p class="compro">Última compra: <b>${fechaLinda(u.f)}</b> (${dias(u.f) === 0 ? "hoy" : dias(u.f) === 1 ? "ayer" : "hace " + dias(u.f) + " días"}): ${esc(listaProds(u.items))}</p>` : ""}
+        ${ahora.length ? `<p class="compro">En este pedido: ${esc(listaProds(ahora))}</p>` : ""}
+        ${!u && !ahora.length ? `<p class="compro">Todavía no tiene compras guardadas.</p>` : ""}
+        <input type="tel" inputmode="tel" data-cl-tel placeholder="WhatsApp: 11 2345 6789" value="${esc(c.tel || "")}" aria-label="WhatsApp de ${esc(n)}">
+        <div class="cl-acc"><button type="button" class="cl-wa" data-cl-wa>💬 ${u ? "Ofrecerle reponer" : "Escribirle"}</button>
+          ${c.avisada ? `<span class="cl-avisada">Le escribiste el ${fechaLinda(c.avisada)}</span>` : ""}
+          <button type="button" class="cl-link cl-quitar" data-cl-quitar>Quitar</button></div>
+      </article>`;
+    };
+    const orden = [...nombres].sort((a, b) => paraHoy(cl.lista[b] || {compras: []}) - paraHoy(cl.lista[a] || {compras: []}) || a.localeCompare(b));
+    $("#cl-lista").innerHTML = orden.length ? orden.map(fila).join("") : `<p class="vacio">Todavía no hay clientas. Cuando cargues una venta con su nombre, aparece acá.</p>`;
+    const n = orden.filter(x => paraHoy(cl.lista[x] || {compras: []})).length;
+    pe("ir-clientas").hidden = !n;
+    pe("ir-clientas").textContent = `💬 ${n === 1 ? "1 clienta compró" : n + " clientas compraron"} hace un ciclo: escribiles para que repongan ›`;
+    $("#pe-clientas").innerHTML = [...new Set([...Object.keys(cl.lista), ...ped.items.map(i => i.clienta).filter(Boolean)])].map(c => `<option value="${esc(c)}">`).join("");
+  }
+  $("#cl-lista").addEventListener("input", e => { if(!e.target.matches("[data-cl-tel]")) return; fichaCl(e.target.closest(".cl").dataset.cl).tel = e.target.value.trim(); guardarCl(); });
+  $("#cl-lista").addEventListener("click", e => {
+    const a = e.target.closest(".cl"); if(!a) return; const n = a.dataset.cl;
+    if(e.target.closest("[data-cl-wa]")){
+      const c = fichaCl(n), t = telWa(c.tel);
+      window.open((t ? "https://wa.me/" + t : "https://wa.me/") + "?text=" + encodeURIComponent(mensaje(n, c)), "_blank");
+      c.avisada = hoyISO(); guardarCl(); pintarClientas();
+    }else if(e.target.closest("[data-cl-quitar]")){
+      if(!confirm(`¿Quitar a ${n} de tus clientas? Se borra lo que tenía guardado.`)) return;
+      delete cl.lista[n]; guardarCl(); pintarClientas();
+    }
+  });
+  pe("ir-clientas").onclick = e => { e.preventDefault(); $("#pe-clientas-sec").scrollIntoView({behavior: "smooth", block: "start"}); };
+  $("#cl-guardar").onclick = () => {
+    const n = $("#cl-nombre").value.trim(); if(!n){ $("#cl-nombre").focus(); return; }
+    const c = fichaCl(n); if($("#cl-tel").value.trim()) c.tel = $("#cl-tel").value.trim();
+    guardarCl(); $("#cl-nombre").value = $("#cl-tel").value = ""; $(".cl-nueva").open = false; pintarClientas();
+  };
+  $("#cl-exportar").onclick = () => {
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(cl, null, 1)], {type: "application/json"}));
+    a.download = "mis-clientas-" + hoyISO() + ".json"; document.body.appendChild(a); a.click(); a.remove();
+  };
+  $("#cl-importar").onchange = async e => {
+    const f = e.target.files[0]; e.target.value = ""; if(!f) return;
+    try{
+      const otro = JSON.parse(await f.text()); if(!otro || typeof otro.lista !== "object") throw 0;
+      for(const [n, c] of Object.entries(otro.lista)){
+        const mia = fichaCl(n); if(c.tel && !mia.tel) mia.tel = c.tel;
+        if(c.avisada && (!mia.avisada || c.avisada > mia.avisada)) mia.avisada = c.avisada;
+        (c.compras || []).forEach(x => { if(!mia.compras.some(y => y.f === x.f && y.cod === x.cod && y.cant === x.cant)) mia.compras.push(x); });
+      }
+      guardarCl(); pintarClientas(); alert("¡Listo! Recuperamos tus clientas.");
+    }catch(err){ alert("Ese archivo no es una copia de Mis clientas."); }
+  };
+
   // ¿qué categoría soy?: con los puntos que hizo en el ciclo
   function miCategoria(){
     const v = pe("ciclo").value.replace(",", "."), pts = Math.max(0, +v || 0), cat = categoria(pts), sig = CATS.find(c => c.desde > pts);
@@ -1404,7 +1523,6 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
           <div class="pe-cant"><button type="button" data-pe-menos="${i.n}" aria-label="Uno menos">−</button><b>${i.cant}</b><button type="button" data-pe-mas="${i.n}" aria-label="Uno más">+</button></div>
         </div></article>`; }).join("") + `</section>`;
     }).join("");
-    $("#pe-clientas").innerHTML = [...new Set(ped.items.map(i => i.clienta).filter(Boolean))].map(c => `<option value="${esc(c)}">`).join("");
   }
 
   function resultados(){
@@ -1418,7 +1536,7 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
       : `<p class="nota">No encontramos ese producto. Probá con otra palabra o con el código.</p>`;
   }
 
-  const pintar = () => { resumen(); lista(); guardar(); pe("aviso").classList.remove("ver"); };
+  const pintar = () => { resumen(); lista(); guardar(); pintarClientas(); pe("aviso").classList.remove("ver"); };
   pe("buscar").oninput = resultados;
   pe("clienta").oninput = () => { ped.clienta = pe("clienta").value.trim(); guardar(); };
   $("#v-pedido").addEventListener("click", e => {
@@ -1447,11 +1565,12 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     window.open(BIONET, "_blank");
   };
   pe("borrar").onclick = () => {
-    if(!ped.items.length && !ped.ciclo || !confirm("¿Borrar todo lo que cargaste y empezar un pedido nuevo?")) return;
+    if(!ped.items.length && !ped.ciclo || !confirm("¿Empezar un pedido nuevo? Lo que le vendiste a cada clienta queda guardado en «Mis clientas».")) return;
+    archivar();
     ped = {items: [], clienta: ""}; pe("clienta").value = ""; pe("ciclo").value = ""; miCategoria(); pe("aviso").classList.remove("ver"); pintar();
   };
   if(INSTRUCTIVO_BIONET){ pe("instructivo").querySelector("a").href = INSTRUCTIVO_BIONET; pe("instructivo").hidden = false; }
-  pe("pie").textContent = `Cuentas con la lista de precios vigente desde ${vig ? new Date(vig + "T00:00").toLocaleDateString("es-AR", {day: "numeric", month: "long", year: "numeric"}) : "el último cambio"}. Lo que cargás queda guardado en tu celular. Ante cualquier duda, consultá a tu líder.`;
+  pe("pie").textContent = `Cuentas con la lista de precios vigente desde ${vig ? new Date(vig + "T00:00").toLocaleDateString("es-AR", {day: "numeric", month: "long", year: "numeric"}) : "el último cambio"}. Lo que cargás y tus clientas quedan guardados solo en tu celular. Ante cualquier duda, consultá a tu líder.`;
   pintar();
 })();
 

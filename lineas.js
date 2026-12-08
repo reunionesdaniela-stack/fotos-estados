@@ -799,6 +799,26 @@ window.LINEAS = [
     ]
   },
   {
+    "nombre": "Piedras Aromáticas",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/piedras/capullos-de-lino.jpg",
+        "texto": "Piedras Aromáticas Capullos de Lino · perfuman cajones y placares · 65 g $16.499 🤍",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/piedras/frescura-matinal.jpg",
+        "texto": "Piedras Aromáticas Frescura Matinal · perfuman cajones y placares · 65 g $16.499 🤍",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/piedras/brisa-pura.jpg",
+        "texto": "Piedras Aromáticas Brisa Pura · perfuman cajones y placares · 65 g $16.499 🤍",
+        "alta": "2026-12-08"
+      }
+    ]
+  },
+  {
     "nombre": "Línea Premium",
     "fotos": [
       {
@@ -924,6 +944,21 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/hogar/pano-multiuso.jpg",
         "texto": "Paño Multiuso · $11.499 🧽"
+      },
+      {
+        "archivo": "fotos/lineas/hogar/desinfectante.jpg",
+        "texto": "Desinfectante para Superficies · alcohol al 70% · elimina el 99,9% de gérmenes · repuesto 500 ml sin fragancia $11.499 🧴",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/hogar/sanitizante-familiar.jpg",
+        "texto": "Sanitizante Uso Familiar · elimina el 99,9% de los gérmenes · humectante · fragancia Toque de Sol 330 ml $8.699 🧴",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/hogar/sanitizante-natureza.jpg",
+        "texto": "Sanitizante Natureza · alcohol 70% y glicerina · notas de lima, té verde y pepino · 100 ml $6.499 🌿",
+        "alta": "2026-12-08"
       }
     ]
   },
@@ -1134,8 +1169,193 @@ window.LINEAS = [
     ]
   },
   {
+    "nombre": "Labiales Gloss 💋",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/labiales/rose-petal.jpg",
+        "texto": "Labial Líquido Gloss Rose Petal · $20.799 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/rose-petal-2.jpg",
+        "texto": "Labial Líquido Gloss Rose Petal · $20.799 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/toffee-glow.jpg",
+        "texto": "Labial Líquido Gloss Toffee Glow · $20.799 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/toffee-glow-2.jpg",
+        "texto": "Labial Líquido Gloss Toffee Glow · $20.799 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/toasted-coffee.jpg",
+        "texto": "Labial Líquido Gloss Toasted Coffee · $20.799 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/toasted-coffee-2.jpg",
+        "texto": "Labial Líquido Gloss Toasted Coffee · $20.799 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/red-wine.jpg",
+        "texto": "Labial Líquido Gloss Red Wine · $20.799 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/apple-candy.jpg",
+        "texto": "Labial Líquido Gloss Apple Candy · $16.599 promo 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/apple-candy-2.jpg",
+        "texto": "Labial Líquido Gloss Apple Candy · $16.599 promo 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/pink-bomb.jpg",
+        "texto": "Labial Líquido Gloss Pink Bomb · $16.599 promo 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/pink-bomb-2.jpg",
+        "texto": "Labial Líquido Gloss Pink Bomb · $16.599 promo 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/soft-caramel.jpg",
+        "texto": "Labial Líquido Gloss Soft Caramel · $16.599 promo 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/soft-caramel-2.jpg",
+        "texto": "Labial Líquido Gloss Soft Caramel · $16.599 promo 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/sparkling-stars.jpg",
+        "texto": "Labial Líquido Gloss Sparkling Stars · $16.599 promo 💋",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/labiales/sparkling-stars-2.jpg",
+        "texto": "Labial Líquido Gloss Sparkling Stars · $16.599 promo 💋",
+        "alta": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "nombre": "Esmaltes y Uñas 💅",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/esmaltes/brownie.jpg",
+        "texto": "Esmalte en Gel Brownie · alta cobertura y secado rápido · $14.499 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/brownie-2.jpg",
+        "texto": "Esmalte en Gel Brownie · alta cobertura y secado rápido · $14.499 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/soft-olive.jpg",
+        "texto": "Esmalte en Gel Soft Olive · alta cobertura y secado rápido · $14.499 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/redvolution.jpg",
+        "texto": "Esmalte en Gel Redvolution · alta cobertura y secado rápido · $14.499 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/gray-storm.jpg",
+        "texto": "Esmalte en Gel Gray Storm · alta cobertura y secado rápido · $14.499 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/red-tomato.jpg",
+        "texto": "Esmalte en Gel Red Tomato · alta cobertura y secado rápido · $11.599 promo 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/passion-pink.jpg",
+        "texto": "Esmalte en Gel Passion Pink · alta cobertura y secado rápido · $11.599 promo 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/pink-silk.jpg",
+        "texto": "Esmalte en Gel Pink Silk · alta cobertura y secado rápido · $11.599 promo 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/buttercream.jpg",
+        "texto": "Esmalte en Gel Buttercream · alta cobertura y secado rápido · $11.599 promo 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/green-mood.jpg",
+        "texto": "Esmalte en Gel Green Mood · alta cobertura y secado rápido · $11.599 promo 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/light-blue.jpg",
+        "texto": "Esmalte en Gel Light Blue · alta cobertura y secado rápido · $11.599 promo 💅",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/esmaltes/base-hidratante.jpg",
+        "texto": "Base para Uñas Hidratante · magnesio, aloe vera y aceite de coco · hipoalergénica y vegana · 10 ml $14.299 💅",
+        "alta": "2026-12-08"
+      }
+    ]
+  },
+  {
     "nombre": "Incorporaciones 🤝",
     "fotos": [
+      {
+        "archivo": "fotos/lineas/incorporaciones/kit-inicio-paso-1.jpg",
+        "texto": "Kit Inicio Perfecto · Paso 1 «Conectar con la esencia» · recuperás $80.996 en productos · suma 4 puntos 🌿",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/kit-inicio-paso-2.jpg",
+        "texto": "Kit Inicio Perfecto · Paso 2 «Inspirar con tu mejor versión» · recuperás $71.998 en productos · suma 4 puntos 🌿",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/kit-inicio-paso-3.jpg",
+        "texto": "Kit Inicio Perfecto · Paso 3 «Crecer con la experiencia» · recuperás $53.998 en productos · suma 2 puntos 🌿",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/kit-inicio-paso-4.jpg",
+        "texto": "Kit Inicio Perfecto · Paso 4 «Expandir el ser Biogreen» · recuperás $30.998 en productos · suma 2 puntos 🌿",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/kit-incorporacion.jpg",
+        "texto": "Kit Incorporación «Crece Biogreen» · catálogo, plumín AMO, aromatizante Mango & Ananá 240 ml, tiras y bolsa · $19.999 · suma 1 punto 🤝",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/muestrario-ambientales.jpg",
+        "texto": "Emprendé con Biogreen · Muestrario Ambientales · $46.999 · suma 2,24 puntos 🌿",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/muestrario-fragancias.jpg",
+        "texto": "Emprendé con Biogreen · Muestrario Fragancias · $65.499 · suma 3,12 puntos 🌸",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/incorporaciones/kit-reposicion.jpg",
+        "texto": "Kit Reposición · 1 catálogo + 1 plumín AMO · $5.599 📖",
+        "alta": "2026-12-08"
+      },
       {
         "archivo": "fotos/lineas/incorporaciones/whatsapp-image-2026-12-01-at-1-eovh.jpg",
         "texto": "",
@@ -1433,6 +1653,46 @@ window.LINEAS = [
         "archivo": "fotos/lineas/bebe/set-regalable.jpg",
         "texto": "Set Regalable Bebé · Agua de Colonia, Baño Líquido y Aromatizante Textil · el regalo ideal para Navidad · $58.999 promo 🎁",
         "alta": "2026-12-07"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/kit-purificacion.jpg",
+        "texto": "Regalo de Navidad · Kit Purificación · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/kit-equilibrio.jpg",
+        "texto": "Regalo de Navidad · Kit Equilibrio · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/kit-union.jpg",
+        "texto": "Regalo de Navidad · Kit Unión · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/kit-proteccion.jpg",
+        "texto": "Regalo de Navidad · Kit Protección · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/kit-energia.jpg",
+        "texto": "Regalo de Navidad · Kit Energía · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/kit-prosperidad.jpg",
+        "texto": "Regalo de Navidad · Kit Prosperidad · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/difusor-infantil.jpg",
+        "texto": "Regalo de Navidad · Kit Difusor Ultrasónico Infantil + Aromatizante para Hornillo Infantil · $81.499 promo 🐧🎄",
+        "alta": "2026-12-08"
+      },
+      {
+        "archivo": "fotos/lineas/regalos-navidad/regalable-premium.jpg",
+        "texto": "Regalo de Navidad · Regalable Premium «Un viaje aromático» · 4 aromatizantes x 60 ml · $22.999 promo 🎄",
+        "alta": "2026-12-08"
       }
     ]
   }

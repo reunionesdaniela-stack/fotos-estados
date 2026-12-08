@@ -18,6 +18,7 @@ const CAB_POSTEOS = `/* Posteos para redes. Para sumar uno: guardá la imagen (o
 const CAB_LINEAS = `/* Fotos de estados según línea. Cada línea tiene su lista de fotos:
    {archivo: "fotos/lineas/...jpg", texto: "Nombre del producto · $precio", alta: "AAAA-MM-DD"}
    alta (opcional) = día en que se sumó: la página la marca como NUEVA durante 7 días.
+   Una línea puede llevar hasta: "AAAA-MM-DDTHH:MM" (opcional): después de esa fecha deja de mostrarse sola.
    También se puede editar desde el panel de administradoras (/admin/). */
 `;
 
@@ -46,6 +47,8 @@ const hoyAR = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)
 function limpiarLineas(v, subidas = new Set()){
   const hoy = hoyAR();
   return lista(v).map(l => ({nombre: txt(l && l.nombre, 120),
+    // «hasta» (opcional): la línea deja de mostrarse sola después de esa fecha
+    ...(typeof (l && l.hasta) === "string" && /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/.test(l.hasta) ? {hasta: l.hasta} : {}),
     fotos: lista(l.fotos).map(f => {
       const o = {archivo: archivo(f && f.archivo), texto: txt(f.texto, 500)};
       if(f.poster) o.poster = archivo(f.poster);   // portada de un video

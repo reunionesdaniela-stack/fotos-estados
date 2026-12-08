@@ -10,7 +10,7 @@ window.AVISO = {
   imagen: "fotos/semana/2026-11-26-casa-dulce-navidad-pmj8.jpg",
   cada: "semana",
   boton: {texto: "Ver los combos", ir: "#fotos", abrir: "sec-semana"},
-  hasta: ""
+  hasta: "2026-12-26T00:00"
 };
 
 /* Ofertas de la semana: segunda tarjeta en el inicio (verde), sin ventana. Lleva a la línea indicada en «linea», ya abierta.

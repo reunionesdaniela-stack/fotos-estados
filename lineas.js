@@ -1,6 +1,7 @@
 /* Fotos de estados según línea. Cada línea tiene su lista de fotos:
    {archivo: "fotos/lineas/...jpg", texto: "Nombre del producto · $precio", alta: "AAAA-MM-DD"}
    alta (opcional) = día en que se sumó: la página la marca como NUEVA durante 7 días.
+   Una línea puede llevar hasta: "AAAA-MM-DDTHH:MM" (opcional): después de esa fecha deja de mostrarse sola.
    También se puede editar desde el panel de administradoras (/admin/). */
 window.LINEAS = [
   {
@@ -1311,6 +1312,7 @@ window.LINEAS = [
   },
   {
     "nombre": "Green Week · Especial Navidad",
+    "hasta": "2026-12-10T00:00",
     "fotos": [
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-banner.jpg",
@@ -1375,6 +1377,7 @@ window.LINEAS = [
   },
   {
     "nombre": "Regalos de Navidad 🎄",
+    "hasta": "2026-12-26T00:00",
     "fotos": [
       {
         "archivo": "fotos/lineas/regalos-navidad/lampara-negra-praline.jpg",

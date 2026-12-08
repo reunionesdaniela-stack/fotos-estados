@@ -103,6 +103,8 @@ footer{text-align:center;color:var(--muted);font-size:15px;margin-top:10px}
 .titulo-sec{font-size:22px;margin:0 0 4px}
 .menu{display:flex;flex-direction:column;gap:12px;margin:12px 0 24px}
 .grupo-menu{font-size:17px;font-weight:800;color:var(--leaf-dark);margin:14px 0 -2px}
+.grupo-lineas{font-size:17px;font-weight:800;color:var(--leaf-dark);margin:22px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--soft)}
+.grupo-lineas:first-child{margin-top:6px}
 .grupo-menu:first-child{margin-top:0}
 .empezar{display:flex;align-items:center;gap:12px;background:var(--soft);border:2px solid var(--leaf);border-radius:18px;padding:12px 16px;margin:14px 0 4px;color:var(--leaf-dark);text-decoration:none;font-size:18px;font-weight:700}
 .empezar span{display:flex;flex:none}
@@ -370,6 +372,22 @@ ul.tildes li::before{content:"✓";position:absolute;left:4px;top:0;color:var(--
 .destacado .aviso{grid-column:1/-1;margin:0}
 @keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.015)}}
 @media (prefers-reduced-motion:reduce){.destacado{animation:none}}
+/* carrusel del inicio: los avisos se deslizan de costado para que el menú quede a la vista */
+.carrusel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px 6px;padding:4px 16px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.carrusel::-webkit-scrollbar{display:none}
+.carrusel[hidden]{display:none}
+.carrusel>.destacado{flex:0 0 86%;scroll-snap-align:center;margin:0;grid-template-columns:74px minmax(0,1fr);gap:12px;padding:12px;animation:none;align-items:start}
+.carrusel.solo>.destacado{flex-basis:100%}
+.carrusel .destacado img{width:74px;height:92px}
+.carrusel .destacado .et{font-size:11px;padding:2px 8px;margin-bottom:4px}
+.carrusel .destacado b{font-size:17px}
+.carrusel .destacado p{font-size:14px;margin-bottom:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.carrusel .destacado .acc button{font-size:14px;padding:7px 10px}
+.carrusel .destacado .acc .ir-av{min-height:40px;font-size:15px}
+.carr-puntos{display:flex;justify-content:center;gap:7px;margin:0 0 16px}
+.carr-puntos:empty{display:none}
+.carr-puntos button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#c9d8cc;cursor:pointer}
+.carr-puntos button.activo{background:var(--leaf);width:22px;border-radius:999px}
 .destacado[hidden]{display:none}
 video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin:12px auto;border-radius:16px;background:#000}
 .destacado.oferta{background:var(--soft);color:var(--ink);border-color:var(--leaf);box-shadow:0 6px 18px rgba(0,131,62,.28)}
@@ -400,9 +418,12 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       <h1>Tu negocio Biogreen</h1>
     </header>
 
-    <div class="destacado" id="destacado" hidden></div>
-    <div class="destacado oferta" id="oferta" hidden></div>
-    <div class="destacado oferta guia" id="guia" hidden></div>
+    <div class="carrusel" id="carrusel" aria-label="Avisos">
+      <div class="destacado" id="destacado" hidden></div>
+      <div class="destacado oferta" id="oferta" hidden></div>
+      <div class="destacado oferta guia" id="guia" hidden></div>
+    </div>
+    <div class="carr-puntos" id="puntos" aria-hidden="true"></div>
 
     <h2 class="titulo-sec">¿Qué necesitás hoy?</h2>
     <p class="sub">Tocá una opción para entrar.</p>
@@ -487,6 +508,10 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       </ol>
     </section>
 
+    <div class="fo-busca">
+      <input class="buscador" id="pos-buscar" type="search" placeholder="🔎 Buscá un producto o tema" aria-label="Buscar posteos" autocomplete="off">
+      <p class="fo-cant" id="pos-cant" role="status" hidden></p>
+    </div>
     <div class="formatos" role="group" aria-label="Formato">
       <button data-formato="" aria-pressed="true">Todos</button>
       <button data-formato="feed" aria-pressed="false">Feed</button>
@@ -910,7 +935,7 @@ if(S.titulo) $("#titulo").textContent = S.titulo;
 if(S.texto){ $("#se-texto").textContent = S.texto; $("#se-texto").hidden = false; }
 if(S.desde) $("#fecha").textContent = "Desde el " + new Date(S.desde + "T00:00").toLocaleDateString("es-AR", {weekday:"long", day:"numeric", month:"long"});
 
-const L = window.LINEAS || [];
+const L = (window.LINEAS || []).filter(l => !l.hasta || new Date() < new Date(l.hasta)); // «hasta»: la línea se oculta sola después de esa fecha
 // fotos nuevas: las que tienen «alta» (la fecha en que se sumaron) de hace menos de 7 días
 const DIAS_NUEVA = 7;
 const esNueva = f => !!(f && f.alta) && Date.now() - new Date(f.alta + "T00:00:00-03:00") < DIAS_NUEVA * 864e5;
@@ -938,7 +963,19 @@ const lineaHTML = l => `
     </div>
   </details>`;
 $("#lineas-arriba").innerHTML = L.filter(arriba).map(lineaHTML).join("");
-$("#lineas").innerHTML = L.filter(l => !arriba(l)).map(lineaHTML).join("");
+// las líneas se agrupan por tipo (según el nombre); una línea nueva que no encaje va a «Otras líneas»
+const GRUPOS_LINEAS = [
+  ["🏡 Aromas para la casa", /esenciales|alma bot|hornillo|hamsa|p[aâ]tisserie|premium|armonizaci|auto|bid[oó]n|hogar|difusor/i],
+  ["👕 Ropa y descanso", /textil|ropa|bruma|almohada/i],
+  ["🧴 Cuidado personal", /botica|dermaelia|body|beb[eé]/i],
+  ["🌸 Perfumes", /fragancia|perfume|inspira/i],
+  ["🤝 Promos y equipo", /promo|incorporaci/i]
+];
+{
+  const grupos = new Map(GRUPOS_LINEAS.map(([g]) => [g, []]).concat([["✨ Otras líneas", []]]));
+  L.filter(l => !arriba(l)).forEach(l => { const g = GRUPOS_LINEAS.find(([, re]) => re.test(l.nombre)); grupos.get(g ? g[0] : "✨ Otras líneas").push(l); });
+  $("#lineas").innerHTML = [...grupos].filter(([, ls]) => ls.length).map(([g, ls]) => `<h3 class="grupo-lineas">${g}</h3>` + ls.map(lineaHTML).join("")).join("");
+}
 
 const N = window.NOVEDADES || {fotos: []};
 if(N.fotos.length){
@@ -1187,8 +1224,9 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
 // posteos para redes
 {
   const P = window.POSTEOS || {ciclo: {posteos: []}, lineas: []}, FORMATO = {feed: "Feed", historia: "Historia", reel: "Reel"};
+  const norm = t => (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const posteoHTML = (f, i, total) => { const id = nAviso++, video = /\.mp4$/i.test(f.archivo); return `
-  <article class="foto" data-formato="${esc(f.formato)}">
+  <article class="foto" data-formato="${esc(f.formato)}" data-q="${esc(norm((f.texto || "") + " " + (f.archivo || "").split("/").pop().replace(/[-_.]/g, " ")))}">
     <span class="num">Posteo ${i + 1} de ${total}</span>${FORMATO[f.formato] ? `<span class="formato">${FORMATO[f.formato]}</span>` : ""}
     ${video ? `<video src="${esc(f.archivo)}" controls playsinline preload="metadata"></video>` : `<img src="${esc(f.archivo)}" alt="Posteo ${i + 1}" loading="lazy">`}
     ${f.texto ? `<p class="copy">${esc(f.texto)}</p><button class="copiar-texto" type="button">COPIAR TEXTO</button>` : `<div style="height:12px"></div>`}
@@ -1199,7 +1237,7 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
   $("#pos-titulo").textContent = P.ciclo.titulo || "Posteos de este ciclo";
   if(P.ciclo.vigencia){ $("#pos-vigencia").textContent = P.ciclo.vigencia; $("#pos-vigencia").hidden = false; }
   const desplegable = (nombre, ps, vacio) => `
-  <details class="linea">
+  <details class="linea pos-linea" data-nombre="${esc(norm(nombre))}">
     <summary><span>${esc(nombre)}</span><span class="cant">${ps.length ? ps.length + (ps.length === 1 ? " posteo" : " posteos") : "Pronto"}</span></summary>
     <div class="linea-cuerpo">${lista(ps, vacio)}</div>
   </details>`;
@@ -1213,10 +1251,29 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     catch(e){ const t = document.createElement("textarea"); t.value = texto; document.body.appendChild(t); t.select(); try{ document.execCommand("copy"); }catch(e2){} t.remove(); }
     b.textContent = "¡TEXTO COPIADO!"; setTimeout(() => b.textContent = "COPIAR TEXTO", 2000);
   });
-  document.querySelectorAll("[data-formato]").forEach(b => { if(b.tagName !== "BUTTON") return; b.onclick = () => {
+  // filtro por formato + buscador: muestra solo los posteos que coinciden y abre sus secciones
+  let formato = "";
+  const filtrar = () => {
+    const txt = $("#pos-buscar").value.trim(), palabras = norm(txt).split(/\s+/).filter(Boolean);
+    let total = 0;
+    document.querySelectorAll("#v-posteos details.pos-linea").forEach(d => {
+      let n = 0;
+      d.querySelectorAll("article.foto").forEach(a => {
+        const ok = (!formato || a.dataset.formato === formato) && palabras.every(p => (a.dataset.q + " " + d.dataset.nombre).includes(p));
+        a.hidden = !ok; if(ok) n++;
+      });
+      total += n;
+      d.hidden = !!palabras.length && !n;
+      if(palabras.length) d.open = n > 0;
+    });
+    const c = $("#pos-cant"); c.hidden = !palabras.length;
+    if(palabras.length) c.innerHTML = total ? `${total} ${total === 1 ? "posteo" : "posteos"} de <b>${esc(txt)}</b>` : `No encontramos posteos de <b>${esc(txt)}</b>. Probá con otra palabra.`;
+  };
+  $("#pos-buscar").addEventListener("input", filtrar);
+  document.querySelectorAll(".formatos button").forEach(b => b.onclick = () => {
     document.querySelectorAll(".formatos button").forEach(x => x.setAttribute("aria-pressed", x === b));
-    document.querySelectorAll("#v-posteos article.foto").forEach(a => a.hidden = !!b.dataset.formato && a.dataset.formato !== b.dataset.formato);
-  }; });
+    formato = b.dataset.formato; filtrar();
+  });
 }
 
 // tus precios: los datos salen de precios.csv (se reemplaza cada vez que cambia la lista)
@@ -1551,6 +1608,20 @@ document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick =
       if(!visto && !window.ventanaOferta) localStorage.setItem(clave, espera ? String(ahora) : new Date().toDateString());
     }catch(e){}
     if(!visto && !window.ventanaOferta) setTimeout(abrir, 600); // mientras haya una oferta con ventana, esta no sale
+  }
+}
+
+// carrusel del inicio: puntitos que muestran cuántos avisos hay y cuál se ve
+{
+  const c = $("#carrusel"), p = $("#puntos"), tarjetas = [...c.children].filter(t => !t.hidden);
+  c.hidden = !tarjetas.length;
+  c.classList.toggle("solo", tarjetas.length === 1);
+  if(tarjetas.length > 1){
+    p.innerHTML = tarjetas.map((t, i) => `<button type="button" aria-label="Aviso ${i + 1}"></button>`).join("");
+    const bs = [...p.children];
+    const pintar = () => { const i = Math.round(c.scrollLeft / (tarjetas[0].offsetWidth + 12)); bs.forEach((b, j) => b.classList.toggle("activo", j === Math.min(i, bs.length - 1))); };
+    bs.forEach((b, i) => b.onclick = () => c.scrollTo({left: tarjetas[i].offsetLeft - 16, behavior: "smooth"}));
+    c.addEventListener("scroll", pintar, {passive: true}); pintar();
   }
 }
 

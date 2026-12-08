@@ -158,12 +158,18 @@ footer{text-align:center;color:var(--muted);font-size:15px;margin-top:10px}
 .pr-gan{flex:none;text-align:right;line-height:1.1}
 .pr-gan small{display:block;font-size:13px;font-weight:700;color:var(--muted)}
 .pr-gan b{font-size:22px;font-weight:900;color:var(--leaf-dark);white-space:nowrap}
-.pe-cat{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 10px;background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.pe-cat{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 18px;font-size:15px}
+.pe-cat summary{font-weight:800;color:var(--leaf-dark);cursor:pointer;font-size:16px}
+.pe-cat-cuerpo{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 10px;margin-top:10px}
 .pe-cat label{font-weight:800;color:var(--leaf-dark)}
 .pe-cat input{width:100%;min-width:0;height:40px;padding:0 10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;font-weight:700;font-family:inherit}
 .pe-cat p{grid-column:1/-1;margin:0;color:var(--muted)}
 .pe-cat p b{color:var(--ink)}
-.pe-minimo{background:#FBF0CF;color:#4A3B0B;border-radius:16px;padding:12px 16px;margin:0 0 14px;font-size:17px}
+.pe-tabs{display:flex;gap:6px;background:var(--surface);border:2px solid var(--line);border-radius:999px;padding:4px;margin:0 0 16px;position:sticky;top:8px;z-index:5}
+.pe-tabs button{flex:1;min-height:44px;border:0;border-radius:999px;background:none;color:var(--ink);font:inherit;font-size:16px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.pe-tabs button[aria-selected="true"]{background:var(--leaf);color:var(--leaf-ink)}
+.pe-tab-n{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#E2B93B;color:#2B2306;font-size:13px;font-weight:900;display:inline-flex;align-items:center;justify-content:center}
+.pe-tab-n[hidden]{display:none}
 .pe-res-fila{display:flex;justify-content:space-between;gap:10px;margin:6px 0 0;font-size:17px}
 .pe-res-fila b{white-space:nowrap}
 .pe-barra{height:12px;background:rgba(255,255,255,.28);border-radius:999px;overflow:hidden;margin:10px 0 4px}
@@ -181,23 +187,34 @@ footer{text-align:center;color:var(--muted);font-size:15px;margin-top:10px}
 /* mis clientas */
 .pe-ir-clientas{display:block;background:#FFF6D8;border:2px solid #E2B93B;border-radius:14px;padding:10px 14px;margin:0 0 14px;color:#2B2306;font-weight:800;text-decoration:none;font-size:16px}
 .pe-ir-clientas[hidden]{display:none}
-.cl{border-top:1px solid var(--line);padding:14px 0}
-.cl:first-child{border-top:0;padding-top:4px}
-.cl h3{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:19px;margin:0 0 4px}
-.cl .hoy{font-size:12px;font-weight:900;background:#E2B93B;color:#2B2306;border-radius:999px;padding:3px 9px;white-space:nowrap}
-.cl .compro{margin:4px 0;font-size:15px;color:var(--muted)}
-.cl .compro b{color:var(--ink)}
-.cl input{font-size:16px;padding:8px 10px;margin:6px 0 0}
-.cl-acc{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
-.cl-wa{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:12px;background:#1FA855;color:#fff;font:inherit;font-size:16px;font-weight:800;padding:9px 14px;cursor:pointer}
-.cl-avisada{font-size:13px;color:var(--muted)}
+.cl-sec{padding:10px 16px 14px}
+.cl-intro{margin:4px 0 6px;font-size:14px;color:var(--muted)}
+.cl-grupo{margin:14px 0 2px;font-size:13px;font-weight:900;letter-spacing:.4px;text-transform:uppercase;color:var(--muted)}
+.cl-grupo.hoy{color:#8A6400}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cl-grupo.hoy{color:#E2C060}}
+:root[data-theme="dark"] .cl-grupo.hoy{color:#E2C060}
+.cl{border-top:1px solid var(--line)}
+.cl-grupo+.cl{border-top:0}
+.cl>summary{display:flex;align-items:center;gap:12px;padding:10px 0;cursor:pointer;list-style:none}
+.cl>summary::-webkit-details-marker{display:none}
+.cl-av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--soft);color:var(--leaf-dark);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px}
+.cl.es-hoy .cl-av{background:#FFF1C2;color:#6B4E00}
+.cl-txt{flex:1;min-width:0}
+.cl-txt b{display:block;font-size:17px;line-height:1.2}
+.cl-txt span{display:block;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cl-wa{flex:none;width:46px;height:46px;border:0;border-radius:50%;background:#1FA855;color:#fff;font-size:21px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.cl-wa.ya{background:var(--soft);color:var(--leaf-dark)}
+.cl-det{padding:0 0 12px 52px;font-size:15px}
+.cl-det p{margin:0 0 6px;color:var(--muted)}
+.cl-det p b{color:var(--ink)}
+.cl-det input{width:100%;font-size:16px;padding:8px 10px;margin:2px 0 8px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-family:inherit}
+.cl-acc{display:flex;gap:8px;align-items:center}
 .cl-link{font:inherit;font-size:15px;font-weight:700;color:var(--leaf-dark);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
 .cl-quitar{margin-left:auto;color:var(--peligro,#A3322D)}
-.cl-nueva{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
-.cl-nueva summary{font-weight:800;color:var(--leaf-dark);cursor:pointer;font-size:17px}
+.cl-nueva{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.cl-nueva summary{font-weight:800;color:var(--leaf-dark);cursor:pointer;font-size:16px}
+.cl-copia summary{color:var(--muted);font-size:15px}
 .cl-guardar{margin-top:10px}
-.cl-copia{margin-top:14px}
-#pe-clientas-sec{scroll-margin-top:80px}
 .pr-gan.consultar b{font-size:14px;color:var(--muted);white-space:normal;display:block;max-width:90px}
 .seguir h2{font-size:20px;margin:0 0 4px;color:var(--muted)}
 .seguir .menu a{min-height:72px}
@@ -736,14 +753,13 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
   </div>
 
   <div class="vista" id="v-pedido">
-    <div class="cab"><h1>Planilla de venta</h1><p class="sub">Es tu planilla de venta del ciclo: anotá lo que vas vendiendo y la página hace las cuentas. Tus puntos, tu categoría, cuánto pagás y cuánto ganás.</p></div>
-    <section class="pe-cat">
-      <label for="pe-ciclo">¿Qué categoría soy?</label>
-      <input id="pe-ciclo" type="text" inputmode="decimal" autocomplete="off" placeholder="Tus puntos del ciclo">
-      <p id="pe-cat-res" role="status"></p>
-    </section>
-    <p class="pe-minimo">⚠️ <b>El pedido mínimo es de 5 puntos.</b> Con menos de 5 puntos no podés hacer el pedido.</p>
-    <a class="pe-ir-clientas" id="pe-ir-clientas" href="#pe-clientas-sec" hidden></a>
+    <div class="cab"><h1>Planilla de venta</h1><p class="sub">Anotá lo que vendés y la página hace las cuentas.</p></div>
+    <div class="pe-tabs" role="tablist" aria-label="Planilla de venta">
+      <button type="button" role="tab" id="tab-pedido" aria-controls="pe-tab-pedido" aria-selected="true">🧾 Mi pedido</button>
+      <button type="button" role="tab" id="tab-clientas" aria-controls="pe-tab-clientas" aria-selected="false">👥 Mis clientas <span class="pe-tab-n" id="pe-tab-n" hidden></span></button>
+    </div>
+    <div id="pe-tab-pedido" role="tabpanel" aria-labelledby="tab-pedido">
+    <a class="pe-ir-clientas" id="pe-ir-clientas" href="#pedido" hidden></a>
     <div id="pe-resumen" role="status"><p class="vacio">Cargando la lista…</p></div>
     <section class="tarjeta">
       <h2>Sumá lo que vendiste</h2>
@@ -760,24 +776,36 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       <button class="boton-grande" id="pe-bionet" type="button">CARGAR MI PEDIDO EN BIONET</button>
       <div class="aviso" id="pe-aviso" role="status"></div>
       <button class="boton-grande secundario" id="pe-borrar" type="button">TERMINÉ · EMPEZAR UN PEDIDO NUEVO</button>
-      <p class="nota">Al empezar uno nuevo, lo que le vendiste a cada clienta queda guardado en <b>Mis clientas</b>.</p>
+      <p class="nota">Lo que le vendiste a cada clienta queda guardado en <b>Mis clientas</b>.</p>
     </div>
-
-    <section class="tarjeta" id="pe-clientas-sec">
-      <h2>👥 Mis clientas</h2>
-      <p class="sub">Acá quedan tus clientas y lo que te compró cada una. Cuando pasa un ciclo, te avisamos para que les escribas y les ofrezcas reponer.</p>
+    <details class="pe-cat">
+      <summary>🏅 ¿Qué categoría soy? <span class="nota">· pedido mínimo 5 pts</span></summary>
+      <div class="pe-cat-cuerpo">
+        <label for="pe-ciclo">Tus puntos del ciclo</label>
+        <input id="pe-ciclo" type="text" inputmode="decimal" autocomplete="off" placeholder="Ej.: 12">
+        <p id="pe-cat-res" role="status"></p>
+      </div>
+    </details>
+    </div>
+    <div id="pe-tab-clientas" role="tabpanel" aria-labelledby="tab-clientas" hidden>
+    <section class="tarjeta cl-sec" id="pe-clientas-sec">
+      <p class="cl-intro">Tocá 💬 para escribirle. Tocá el nombre para ver más.</p>
       <div id="cl-lista"></div>
       <details class="cl-nueva">
-        <summary>+ Agregar una clienta</summary>
+        <summary>＋ Agregar clienta</summary>
         <label class="campo" for="cl-nombre">Nombre</label>
         <input class="buscador" id="cl-nombre" type="text" placeholder="Ej.: Marta" autocomplete="off">
         <label class="campo" for="cl-tel">WhatsApp <span class="nota">(opcional)</span></label>
         <input class="buscador" id="cl-tel" type="tel" inputmode="tel" placeholder="Con característica, sin 0 ni 15: 11 2345 6789" autocomplete="off">
         <button class="pe-agregar cl-guardar" id="cl-guardar" type="button">Guardar clienta</button>
       </details>
-      <p class="nota cl-copia">🔒 Tus clientas se guardan solo en este celular. Si cambiás de celular o borrás los datos del navegador, se pierden: guardá una copia de vez en cuando.<br>
-        <button type="button" class="cl-link" id="cl-exportar">💾 Guardar una copia</button> · <label class="cl-link">📂 Recuperar una copia<input type="file" id="cl-importar" accept="application/json,.json" hidden></label></p>
+      <details class="cl-nueva cl-copia">
+        <summary>💾 Copia de seguridad</summary>
+        <p class="nota">Tus clientas se guardan solo en este celular. Si cambiás de celular o borrás los datos del navegador, se pierden: guardá una copia de vez en cuando.</p>
+        <p><button type="button" class="cl-link" id="cl-exportar">Guardar una copia</button> · <label class="cl-link">Recuperar una copia<input type="file" id="cl-importar" accept="application/json,.json" hidden></label></p>
+      </details>
     </section>
+    </div>
     <p class="nota" id="pe-instructivo" hidden><a target="_blank" rel="noopener">📘 ¿Cómo cargo mi pedido en Bionet? Mirá el instructivo ›</a></p>
     <p class="nota" id="pe-pie"></p>
   </div>
@@ -1416,42 +1444,62 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     return u ? `¡Hola ${primer}! 😊 ¿Cómo estás? ${dias(u.f) >= 45 ? "Hace un tiempo" : "El ciclo pasado"} te llevaste ${listaProds(u.items)}. ¿Qué tal te resultó? Si querés reponerlo o probar algo nuevo, avisame y te lo separo 🌿`
       : `¡Hola ${primer}! 😊 ¿Cómo estás? Ya tengo las novedades de este ciclo. ¿Querés que te pase el catálogo? 🌿`; };
   const fechaLinda = f => new Date(f + "T00:00").toLocaleDateString("es-AR", {day: "numeric", month: "long"});
+  const hace = f => { const d = dias(f); return d === 0 ? "hoy" : d === 1 ? "ayer" : "hace " + d + " días"; };
+  const abiertasCl = new Set();
   function pintarClientas(){
     const nombres = new Set([...Object.keys(cl.lista), ...ped.items.filter(i => i.clienta && i.cant > 0).map(i => claveCl(i.clienta))]);
     const fila = n => {
       const c = cl.lista[n] || {tel: "", compras: []}, u = ultima(c), hoy = paraHoy(c);
       const ahora = ped.items.filter(i => i.cant > 0 && i.clienta && sinTilde(i.clienta) === sinTilde(n)).map(i => ({n: porCod[i.cod] ? nombre(porCod[i.cod]) : i.cod, cant: i.cant}));
-      return `<article class="cl" data-cl="${esc(n)}">
-        <h3><span>👤 ${esc(n)}</span>${hoy ? `<span class="hoy">💬 Escribile hoy</span>` : ""}</h3>
-        ${u ? `<p class="compro">Última compra: <b>${fechaLinda(u.f)}</b> (${dias(u.f) === 0 ? "hoy" : dias(u.f) === 1 ? "ayer" : "hace " + dias(u.f) + " días"}): ${esc(listaProds(u.items))}</p>` : ""}
-        ${ahora.length ? `<p class="compro">En este pedido: ${esc(listaProds(ahora))}</p>` : ""}
-        ${!u && !ahora.length ? `<p class="compro">Todavía no tiene compras guardadas.</p>` : ""}
-        <input type="tel" inputmode="tel" data-cl-tel placeholder="WhatsApp: 11 2345 6789" value="${esc(c.tel || "")}" aria-label="WhatsApp de ${esc(n)}">
-        <div class="cl-acc"><button type="button" class="cl-wa" data-cl-wa>💬 ${u ? "Ofrecerle reponer" : "Escribirle"}</button>
-          ${c.avisada ? `<span class="cl-avisada">Le escribiste el ${fechaLinda(c.avisada)}</span>` : ""}
-          <button type="button" class="cl-link cl-quitar" data-cl-quitar>Quitar</button></div>
-      </article>`;
+      const linea = ahora.length ? "En este pedido · " + listaProds(ahora) : u ? (dias(u.f) === 0 ? "Hoy" : dias(u.f) === 1 ? "Ayer" : "Hace " + dias(u.f) + " días") + " · " + listaProds(u.items) : "Sin compras guardadas";
+      const fechas = [...new Set(c.compras.map(x => x.f))].sort().reverse();
+      const hist = fechas.slice(0, 4).map(f => `<p><b>${fechaLinda(f)}</b> (${hace(f)}): ${esc(listaProds(c.compras.filter(x => x.f === f)))}</p>`).join("");
+      return `<details class="cl${hoy ? " es-hoy" : ""}" data-cl="${esc(n)}"${abiertasCl.has(n) ? " open" : ""}>
+        <summary><span class="cl-av" aria-hidden="true">${esc((n.trim()[0] || "?").toUpperCase())}</span>
+          <span class="cl-txt"><b>${esc(n)}</b><span>${esc(linea)}</span></span>
+          <button type="button" class="cl-wa${c.avisada && !hoy ? " ya" : ""}" data-cl-wa aria-label="Escribirle a ${esc(n)} por WhatsApp">💬</button></summary>
+        <div class="cl-det">
+          ${ahora.length ? `<p>En este pedido: <b>${esc(listaProds(ahora))}</b></p>` : ""}
+          ${hist || (!ahora.length ? `<p>Todavía no tiene compras guardadas.</p>` : "")}
+          ${fechas.length > 4 ? `<p>…y ${fechas.length - 4} compras más.</p>` : ""}
+          <input type="tel" inputmode="tel" data-cl-tel placeholder="WhatsApp: 11 2345 6789" value="${esc(c.tel || "")}" aria-label="WhatsApp de ${esc(n)}">
+          <div class="cl-acc">${c.avisada ? `<span class="nota">Le escribiste el ${fechaLinda(c.avisada)}</span>` : ""}
+            <button type="button" class="cl-link cl-quitar" data-cl-quitar>Quitar</button></div>
+        </div></details>`;
     };
-    const orden = [...nombres].sort((a, b) => paraHoy(cl.lista[b] || {compras: []}) - paraHoy(cl.lista[a] || {compras: []}) || a.localeCompare(b));
-    $("#cl-lista").innerHTML = orden.length ? orden.map(fila).join("") : `<p class="vacio">Todavía no hay clientas. Cuando cargues una venta con su nombre, aparece acá.</p>`;
-    const n = orden.filter(x => paraHoy(cl.lista[x] || {compras: []})).length;
+    const todas = [...nombres].sort((a, b) => a.localeCompare(b));
+    const hoyL = todas.filter(x => paraHoy(cl.lista[x] || {compras: []})), resto = todas.filter(x => !hoyL.includes(x));
+    $("#cl-lista").innerHTML = !todas.length ? `<p class="vacio">Todavía no hay clientas. Cuando cargues una venta con su nombre, aparece acá.</p>`
+      : (hoyL.length ? `<h3 class="cl-grupo hoy">💬 Para escribir hoy</h3>` + hoyL.map(fila).join("") : "")
+      + (resto.length ? (hoyL.length ? `<h3 class="cl-grupo">Todas</h3>` : "") + resto.map(fila).join("") : "");
+    const n = hoyL.length;
+    pe("tab-n").hidden = !n; pe("tab-n").textContent = n;
     pe("ir-clientas").hidden = !n;
-    pe("ir-clientas").textContent = `💬 ${n === 1 ? "1 clienta compró" : n + " clientas compraron"} hace un ciclo: escribiles para que repongan ›`;
+    pe("ir-clientas").textContent = `💬 ${n === 1 ? "1 clienta para escribirle hoy" : n + " clientas para escribirles hoy"} ›`;
     $("#pe-clientas").innerHTML = [...new Set([...Object.keys(cl.lista), ...ped.items.map(i => i.clienta).filter(Boolean)])].map(c => `<option value="${esc(c)}">`).join("");
   }
+  $("#cl-lista").addEventListener("toggle", e => { const n = e.target.dataset && e.target.dataset.cl; if(n !== undefined) e.target.open ? abiertasCl.add(n) : abiertasCl.delete(n); }, true);
   $("#cl-lista").addEventListener("input", e => { if(!e.target.matches("[data-cl-tel]")) return; fichaCl(e.target.closest(".cl").dataset.cl).tel = e.target.value.trim(); guardarCl(); });
   $("#cl-lista").addEventListener("click", e => {
     const a = e.target.closest(".cl"); if(!a) return; const n = a.dataset.cl;
     if(e.target.closest("[data-cl-wa]")){
+      e.preventDefault();
       const c = fichaCl(n), t = telWa(c.tel);
       window.open((t ? "https://wa.me/" + t : "https://wa.me/") + "?text=" + encodeURIComponent(mensaje(n, c)), "_blank");
       c.avisada = hoyISO(); guardarCl(); pintarClientas();
     }else if(e.target.closest("[data-cl-quitar]")){
       if(!confirm(`¿Quitar a ${n} de tus clientas? Se borra lo que tenía guardado.`)) return;
-      delete cl.lista[n]; guardarCl(); pintarClientas();
+      delete cl.lista[n]; abiertasCl.delete(n); guardarCl(); pintarClientas();
     }
   });
-  pe("ir-clientas").onclick = e => { e.preventDefault(); $("#pe-clientas-sec").scrollIntoView({behavior: "smooth", block: "start"}); };
+  const verTab = t => {
+    for(const x of ["pedido", "clientas"]){ $("#tab-" + x).setAttribute("aria-selected", x === t); $("#pe-tab-" + x).hidden = x !== t; }
+    try{ sessionStorage.setItem("pe-tab", t); }catch(e){}
+  };
+  $("#tab-pedido").onclick = () => verTab("pedido");
+  $("#tab-clientas").onclick = () => verTab("clientas");
+  try{ if(sessionStorage.getItem("pe-tab") === "clientas") verTab("clientas"); }catch(e){}
+  pe("ir-clientas").onclick = e => { e.preventDefault(); verTab("clientas"); $(".pe-tabs").scrollIntoView({behavior: "smooth", block: "start"}); };
   $("#cl-guardar").onclick = () => {
     const n = $("#cl-nombre").value.trim(); if(!n){ $("#cl-nombre").focus(); return; }
     const c = fichaCl(n); if($("#cl-tel").value.trim()) c.tel = $("#cl-tel").value.trim();

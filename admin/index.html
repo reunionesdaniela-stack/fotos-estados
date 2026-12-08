@@ -58,6 +58,27 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
 .estado{margin:8px 0 0;text-align:center;font-size:15px;color:var(--muted);min-height:1.2em}
 .estado.ok{color:var(--leaf-dark);font-weight:700}
 .estado.error{color:var(--peligro);font-weight:700}
+/* asistente: «¿Qué querés subir hoy?» */
+.pregunta{font-size:24px;line-height:1.2;margin:8px 0 14px}
+.opciones{display:flex;flex-direction:column;gap:12px}
+.opcion{display:flex;align-items:center;gap:14px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:16px;cursor:pointer}
+.opcion:hover,.opcion:focus-visible{border-color:var(--leaf);outline:none}
+.opcion .e{font-size:34px;line-height:1;flex:0 0 auto}
+.opcion b{display:block;font-size:19px}
+.opcion small{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+.opcion .cant{margin-left:auto;font-size:14px;color:var(--muted);white-space:nowrap}
+.opcion.chica{padding:13px 16px}
+.opcion.chica b{font-size:17px}
+.opcion.nueva{border-style:dashed;border-color:var(--leaf);background:var(--soft);color:var(--leaf-dark)}
+.grupo-op{font-size:15px;font-weight:800;color:var(--leaf-dark);margin:14px 0 -4px}
+.enlace{display:block;margin:22px auto 0;font:inherit;font-size:16px;font-weight:700;color:var(--leaf-dark);background:none;border:0;cursor:pointer;text-decoration:underline}
+.atras{font:inherit;font-size:16px;font-weight:700;color:var(--leaf-dark);background:none;border:0;padding:6px 0;cursor:pointer}
+.paso{background:var(--soft);border-radius:14px;padding:12px 14px;margin:0 0 16px;font-size:16px}
+.paso b{font-size:18px}
+.facil .solo-editar,.facil .pestanas,.facil .acciones [data-mover]{display:none}
+.facil .agregar{min-height:76px;font-size:20px}
+.otra{width:100%;margin-top:10px;min-height:48px;border-radius:14px;border:2px solid var(--leaf);background:var(--surface);color:var(--leaf-dark);font:inherit;font-size:17px;font-weight:800;cursor:pointer}
+.item textarea.falta{border-color:#E2B93B;background:#FFF8E1}
 </style>
 </head>
 <body>
@@ -68,7 +89,25 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
 
   <div class="mensaje" id="mensaje">Cargando los datos…</div>
 
+  <section id="asistente" hidden>
+    <h2 class="pregunta">¿Qué querés subir hoy?</h2>
+    <div class="opciones">
+      <button type="button" class="opcion" data-ir="lineas"><span class="e">📸</span><span><b>Placas de productos</b><small>Fotos para estados, dentro de su línea (Dermaelia, Bebé, Perfumes…)</small></span></button>
+      <button type="button" class="opcion" data-ir="semana"><span class="e">🗓️</span><span><b>Fotos de la semana</b><small>Combos, promos o novedades de esta semana</small></span></button>
+      <button type="button" class="opcion" data-ir="posteos"><span class="e">📲</span><span><b>Posteos para redes</b><small>Feed, historias o reels, con su texto para copiar</small></span></button>
+    </div>
+    <button type="button" class="enlace" data-ir="editar">✏️ Ordenar, cambiar o quitar algo que ya está</button>
+  </section>
+
+  <section id="elegir" hidden>
+    <button type="button" class="atras" data-ir="inicio">‹ Volver</button>
+    <h2 class="pregunta" id="elegir-titulo"></h2>
+    <div class="opciones" id="elegir-lista"></div>
+  </section>
+
   <div id="panel" hidden>
+    <button type="button" class="atras" data-ir="inicio">‹ Volver a «¿Qué querés subir hoy?»</button>
+    <div class="paso" id="paso" hidden></div>
     <div class="pestanas" role="group" aria-label="Qué querés editar">
       <button type="button" data-ed="semana" aria-pressed="true">Fotos de la semana</button>
       <button type="button" data-ed="lineas" aria-pressed="false">Estados por línea</button>
@@ -76,7 +115,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
     </div>
 
     <section id="ed-semana">
-      <div class="tarjeta">
+      <div class="tarjeta solo-editar">
         <label class="interruptor"><input type="checkbox" id="se-mostrar"> Mostrar la sección en la página</label>
         <label class="campo" for="se-titulo">Título</label>
         <input type="text" id="se-titulo" placeholder="Fotos de esta semana">
@@ -89,12 +128,12 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
         <h2>Fotos</h2>
         <div id="se-lista"></div>
         <label class="agregar">+ Agregar fotos<input type="file" id="se-sumar" accept="image/*" multiple></label>
-        <button type="button" class="vaciar" id="se-vaciar">Quitar todas las fotos</button>
+        <button type="button" class="vaciar solo-editar" id="se-vaciar">Quitar todas las fotos</button>
       </div>
     </section>
 
     <section id="ed-lineas" hidden>
-      <div class="tarjeta">
+      <div class="tarjeta solo-editar">
         <label class="campo" for="li-destino" style="margin-top:0">¿Qué línea querés editar?</label>
         <select id="li-destino"></select>
         <div id="li-datos">
@@ -111,7 +150,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
     </section>
 
     <section id="ed-posteos" hidden>
-      <div class="tarjeta">
+      <div class="tarjeta solo-editar">
         <label class="campo" for="po-destino" style="margin-top:0">¿Dónde va el posteo?</label>
         <select id="po-destino"></select>
         <div id="po-ciclo">
@@ -136,6 +175,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
 <div class="barra" id="barra" hidden><div class="in">
   <button type="button" class="publicar" id="publicar" disabled>PUBLICAR CAMBIOS</button>
   <p class="estado" id="estado" role="status">No hay cambios sin publicar.</p>
+  <button type="button" class="otra" id="otra" data-ir="inicio" hidden>Subir algo más</button>
 </div></div>
 
 <script>
@@ -145,13 +185,16 @@ const FORMATO = {feed: "Feed", historia: "Historia", reel: "Reel"};
 const MAX_VIDEO = 20 * 1024 * 1024;
 
 let semana, posteos, lineas, destino = "g0", linea = 0;
+let facil = false; // modo fácil: se ven solo las fotos nuevas, sin ordenar ni renombrar
+const seVe = f => !facil || pendientes.has(f.archivo);
+const vacioFacil = (n, que) => `<p class="vacio">Tocá <b>«+ ${que}»</b> y elegí las fotos de tu celular.${n ? `<br><small>(Ya hay ${n} publicadas acá; para ordenarlas o quitarlas, volvé y entrá en «Ordenar, cambiar o quitar».)</small>` : ""}</p>`;
 const cambios = {semana: false, posteos: false, lineas: false};
 const pendientes = new Map(); // ruta → {blob, url}: fotos nuevas que todavía no se publicaron
 const locales = new Map();    // ruta → url: fotos ya publicadas en esta visita (la página tarda un minuto en tenerlas)
 
 const avisar = (texto, clase = "") => { const e = $("#estado"); e.textContent = texto; e.className = "estado " + clase; };
 const hayCambios = () => cambios.semana || cambios.posteos || cambios.lineas;
-const marcar = que => { cambios[que] = true; $("#publicar").disabled = false; avisar("Tenés cambios sin publicar."); };
+const marcar = que => { cambios[que] = true; $("#publicar").disabled = false; $("#otra").hidden = true; $("#barra").hidden = false; avisar("Tenés cambios sin publicar."); };
 const ver = ruta => pendientes.get(ruta)?.url || locales.get(ruta) || "../" + ruta;
 const esVideo = ruta => /\.mp4$/i.test(ruta);
 
@@ -180,11 +223,11 @@ function pintarSemana(){
   $("#se-titulo").value = semana.titulo || "";
   $("#se-texto").value = semana.texto || "";
   $("#se-desde").value = semana.desde || "";
-  $("#se-lista").innerHTML = semana.fotos.length ? semana.fotos.map((f, i) => `
+  $("#se-lista").innerHTML = facil && !semana.fotos.some(seVe) ? vacioFacil(semana.fotos.length, "Agregar fotos") : semana.fotos.length ? semana.fotos.map((f, i) => !seVe(f) ? "" : `
     <article class="item" data-i="${i}">
       <img class="mini" src="${esc(ver(f.archivo))}" alt="">
       <div>
-        <span class="num">Foto ${i + 1}</span>${pendientes.has(f.archivo) ? `<span class="nuevo">Nueva</span>` : ""}
+        <span class="num">${facil ? "Foto nueva" : `Foto ${i + 1}`}</span>${pendientes.has(f.archivo) && !facil ? `<span class="nuevo">Nueva</span>` : ""}
         <textarea data-campo="texto" placeholder="Texto que va debajo de la foto (opcional)">${esc(f.texto)}</textarea>
         <div class="acciones">
           <button type="button" data-mover="-1" aria-label="Subir" ${i ? "" : "disabled"}>↑</button>
@@ -206,12 +249,12 @@ function pintarLineas(){
   if(!lineas.length) return;
   $("#li-nombre").value = lineas[linea].nombre;
   const fs = fotosLinea();
-  $("#li-lista").innerHTML = fs.length ? fs.map((f, i) => `
+  $("#li-lista").innerHTML = facil && !fs.some(seVe) ? vacioFacil(fs.length, "Agregar fotos") : fs.length ? fs.map((f, i) => !seVe(f) ? "" : `
     <article class="item" data-i="${i}">
       <img class="mini" src="${esc(ver(f.poster || f.archivo))}" alt="" loading="lazy">
       <div>
-        <span class="num">${/\.mp4$/i.test(f.archivo) ? "Video" : "Foto"} ${i + 1}</span>${f.para ? ` <span class="nuevo">${esc(f.para)}</span>` : ""}${pendientes.has(f.archivo) ? `<span class="nuevo">Nueva</span>` : ""}
-        <textarea data-campo="texto" placeholder="Producto · presentación · precio">${esc(f.texto)}</textarea>
+        <span class="num">${facil ? "Placa nueva" : `${/\.mp4$/i.test(f.archivo) ? "Video" : "Foto"} ${i + 1}`}</span>${f.para ? ` <span class="nuevo">${esc(f.para)}</span>` : ""}${pendientes.has(f.archivo) && !facil ? `<span class="nuevo">Nueva</span>` : ""}
+        <textarea data-campo="texto" placeholder="Producto · presentación · precio (ej.: Difusor Lavanda · 250 ml $39.299)"${facil && !(f.texto || "").trim() ? ` class="falta"` : ""}>${esc(f.texto)}</textarea>
         <div class="acciones">
           <button type="button" data-mover="-1" aria-label="Subir" ${i ? "" : "disabled"}>↑</button>
           <button type="button" data-mover="1" aria-label="Bajar" ${i < fs.length - 1 ? "" : "disabled"}>↓</button>
@@ -237,11 +280,11 @@ function pintarPosteos(){
   if(destino[0] === "g") $("#po-grupo").value = posteos.ciclo.grupos[+destino.slice(1)].nombre || "";
   $("#po-titulo").value = posteos.ciclo.titulo || "";
   $("#po-vigencia").value = posteos.ciclo.vigencia || "";
-  $("#po-lista").innerHTML = ps.length ? ps.map((p, i) => `
+  $("#po-lista").innerHTML = facil && !ps.some(seVe) ? vacioFacil(ps.length, "Agregar posteos") : ps.length ? ps.map((p, i) => !seVe(p) ? "" : `
     <article class="item" data-i="${i}">
       ${esVideo(p.archivo) ? `<video class="mini" src="${esc(ver(p.archivo))}" muted playsinline preload="metadata"></video>` : `<img class="mini" src="${esc(ver(p.archivo))}" alt="">`}
       <div>
-        <span class="num">Posteo ${i + 1}</span>${pendientes.has(p.archivo) ? `<span class="nuevo">Nuevo</span>` : ""}
+        <span class="num">${facil ? "Posteo nuevo" : `Posteo ${i + 1}`}</span>${pendientes.has(p.archivo) && !facil ? `<span class="nuevo">Nuevo</span>` : ""}
         <select data-campo="formato" aria-label="Formato">${Object.entries(FORMATO).map(([v, n]) => `<option value="${v}" ${p.formato === v ? "selected" : ""}>${n}</option>`).join("")}</select>
         <textarea data-campo="texto" placeholder="Texto para copiar, con los hashtags (opcional)">${esc(p.texto)}</textarea>
         <div class="acciones">
@@ -259,6 +302,7 @@ function conectarLista(sel, que, lista, pintar){
     const it = e.target.closest(".item"), campo = e.target.dataset.campo; if(!it || !campo) return;
     const o = lista()[+it.dataset.i];
     if(campo === "texto" && !e.target.value.trim() && que === "posteos") delete o.texto; else o[campo] = e.target.value;
+    if(campo === "texto") e.target.classList.toggle("falta", facil && que === "lineas" && !e.target.value.trim());
     marcar(que);
   });
   $(sel).addEventListener("click", e => {
@@ -298,6 +342,8 @@ async function sumar(files, que){
 
 // ---------- publicar ----------
 async function publicar(){
+  const sinTexto = lineas.flatMap(l => l.fotos).filter(f => pendientes.has(f.archivo) && !(f.texto || "").trim()).length;
+  if(sinTexto && !confirm(`${sinTexto === 1 ? "Hay 1 placa nueva" : `Hay ${sinTexto} placas nuevas`} sin texto (producto y precio). ¿Publicar igual?`)) return;
   const boton = $("#publicar"); boton.disabled = true; avisar("Publicando… no cierres la página.");
   try{
     const usadas = [...semana.fotos, ...lineas.flatMap(l => l.fotos), ...posteos.ciclo.grupos.flatMap(g => g.posteos), ...posteos.lineas.flatMap(l => l.posteos)].map(f => f.archivo);
@@ -313,7 +359,7 @@ async function publicar(){
     for(const [ruta, p] of pendientes) locales.set(ruta, p.url);
     pendientes.clear(); cambios.semana = cambios.posteos = cambios.lineas = false;
     pintarSemana(); pintarLineas(); pintarPosteos();
-    avisar("¡Listo! En un minuto está en la página. 🌿", "ok");
+    avisar("¡Listo! En un minuto está en la página. 🌿", "ok"); $("#otra").hidden = false;
   }catch(e){
     boton.disabled = false; avisar(e.message, "error");
   }
@@ -334,16 +380,77 @@ const leerJS = (texto, nombre) => { const w = {}; new Function("window", texto)(
   const ciclo = posteos.ciclo || {};
   // formato viejo (una sola lista en el ciclo): pasa a ser un lanzamiento, igual que como lo muestra la página
   posteos = {ciclo: {titulo: ciclo.titulo || "", vigencia: ciclo.vigencia || "", grupos: ciclo.grupos || (ciclo.posteos && ciclo.posteos.length ? [{nombre: "Posteos", posteos: ciclo.posteos}] : [])}, lineas: posteos.lineas || []};
-  lineas = (leerJS(res.lineas || "", "LINEAS") || []).map(l => ({nombre: l.nombre || "", fotos: l.fotos || []}));
+  lineas = (leerJS(res.lineas || "", "LINEAS") || []).map(l => ({nombre: l.nombre || "", ...(l.hasta ? {hasta: l.hasta} : {}), fotos: l.fotos || []}));
   $("#quien").textContent = "Entraste como " + res.email;
-  $("#mensaje").hidden = true; $("#panel").hidden = false; $("#barra").hidden = false;
-  pintarSemana(); pintarLineas(); pintarPosteos();
+  $("#mensaje").hidden = true;
+  pintarSemana(); pintarLineas(); pintarPosteos(); ir("inicio");
 })();
 
-document.querySelectorAll(".pestanas button").forEach(b => b.onclick = () => {
-  document.querySelectorAll(".pestanas button").forEach(x => x.setAttribute("aria-pressed", x === b));
-  for(const ed of ["semana", "lineas", "posteos"]) $("#ed-" + ed).hidden = b.dataset.ed !== ed;
-});
+const verEditor = ed => {
+  document.querySelectorAll(".pestanas button").forEach(x => x.setAttribute("aria-pressed", x.dataset.ed === ed));
+  for(const e of ["semana", "lineas", "posteos"]) $("#ed-" + e).hidden = e !== ed;
+};
+document.querySelectorAll(".pestanas button").forEach(b => b.onclick = () => verEditor(b.dataset.ed));
+
+// ---------- asistente: «¿Qué querés subir hoy?» → ¿dónde? → elegir fotos ----------
+const GRUPOS_LINEAS = [
+  ["🏡 Aromas para la casa", /esenciales|alma bot|hornillo|hamsa|p[aâ]tisserie|premium|armonizaci|auto|bid[oó]n|hogar|difusor/i],
+  ["👕 Ropa y descanso", /textil|ropa|bruma|almohada/i],
+  ["🧴 Cuidado personal", /botica|dermaelia|body|beb[eé]/i],
+  ["🌸 Perfumes", /fragancia|perfume|inspira/i],
+  ["🤝 Promos, Navidad y equipo", /.*/]
+];
+const opcionHTML = (valor, nombre, n, unidad) => `<button type="button" class="opcion chica" data-valor="${valor}"><span><b>${esc(nombre)}</b></span><span class="cant">${n} ${unidad}</span></button>`;
+function pantalla(id){ for(const x of ["asistente", "elegir", "panel"]) $("#" + x).hidden = x !== id; scrollTo(0, 0); }
+function ir(a){
+  facil = a !== "editar"; document.body.classList.toggle("facil", facil);
+  $("#barra").hidden = !(a === "editar" || hayCambios()); $("#otra").hidden = true;
+  if(!hayCambios()) avisar("No hay cambios sin publicar.");
+  if(a === "inicio") return pantalla("asistente");
+  if(a === "editar"){ $("#paso").hidden = true; pintarSemana(); pintarLineas(); pintarPosteos(); verEditor("lineas"); return pantalla("panel"); }
+  if(a === "semana"){
+    paso(`🗓️ <b>Fotos de la semana</b><br>Elegí las fotos y, si querés, escribí un texto debajo de cada una.`);
+    pintarSemana(); verEditor("semana"); pantalla("panel"); $("#barra").hidden = false; $("#se-sumar").click(); return;
+  }
+  // líneas o posteos: primero se elige dónde va
+  const lista = $("#elegir-lista");
+  if(a === "lineas"){
+    $("#elegir-titulo").textContent = "¿De qué línea son las placas?";
+    const grupos = GRUPOS_LINEAS.map(([g, re]) => [g, []]);
+    lineas.forEach((l, i) => grupos[GRUPOS_LINEAS.findIndex(([, re]) => re.test(l.nombre))][1].push(opcionHTML(i, l.nombre, l.fotos.length, "fotos")));
+    lista.innerHTML = grupos.filter(([, xs]) => xs.length).map(([g, xs]) => `<h3 class="grupo-op">${g}</h3>` + xs.join("")).join("")
+      + `<button type="button" class="opcion chica nueva" data-valor="nueva"><span><b>+ Es una línea nueva</b></span></button>`;
+    lista.onclick = e => {
+      const b = e.target.closest("[data-valor]"); if(!b) return;
+      if(b.dataset.valor === "nueva"){
+        const nombre = (prompt("¿Cómo se llama la línea nueva? (por ejemplo: Difusores)") || "").trim(); if(!nombre) return;
+        lineas.push({nombre, fotos: []}); linea = lineas.length - 1; marcar("lineas");
+      }else linea = +b.dataset.valor;
+      paso(`📸 Placas para <b>${esc(lineas[linea].nombre)}</b><br>Elegí las fotos y escribí debajo de cada una <b>el producto y el precio</b>, tal cual la placa.`);
+      pintarLineas(); verEditor("lineas"); pantalla("panel"); $("#barra").hidden = false;
+      $("#li-sumar").click(); // abre la galería del celular
+    };
+  }else{
+    $("#elegir-titulo").textContent = "¿Dónde van los posteos?";
+    lista.innerHTML = `<h3 class="grupo-op">🚀 Lanzamientos del ciclo</h3>` + posteos.ciclo.grupos.map((g, i) => opcionHTML("g" + i, g.nombre, g.posteos.length, "posteos")).join("")
+      + `<button type="button" class="opcion chica nueva" data-valor="nuevo"><span><b>+ Un lanzamiento nuevo</b></span></button>`
+      + `<h3 class="grupo-op">🌿 Por línea</h3>` + posteos.lineas.map((l, i) => opcionHTML("l" + i, l.nombre, l.posteos.length, "posteos")).join("");
+    lista.onclick = e => {
+      const b = e.target.closest("[data-valor]"); if(!b) return;
+      if(b.dataset.valor === "nuevo"){
+        const nombre = (prompt("¿Cómo se llama el lanzamiento? (por ejemplo: Inspira AMO 💜)") || "").trim(); if(!nombre) return;
+        posteos.ciclo.grupos.push({nombre, posteos: []}); destino = "g" + (posteos.ciclo.grupos.length - 1); marcar("posteos");
+      }else destino = b.dataset.valor;
+      const d = destinoActual(), n = +d.slice(1), nombre = d[0] === "g" ? posteos.ciclo.grupos[n].nombre : posteos.lineas[n].nombre;
+      paso(`📲 Posteos para <b>${esc(nombre)}</b><br>Elegí las fotos o videos. Fijate que el formato sea el correcto (Feed, Historia o Reel) y pegá el texto para copiar.`);
+      pintarPosteos(); verEditor("posteos"); pantalla("panel"); $("#barra").hidden = false;
+      $("#po-sumar").click();
+    };
+  }
+  pantalla("elegir");
+}
+function paso(html){ $("#paso").innerHTML = html; $("#paso").hidden = false; }
+document.addEventListener("click", e => { const b = e.target.closest("[data-ir]"); if(b) ir(b.dataset.ir); });
 $("#li-destino").onchange = e => {
   if(e.target.value !== "nuevo") linea = +e.target.value;
   else{ const nombre = (prompt("¿Cómo se llama la línea nueva? (por ejemplo: Difusores)") || "").trim();

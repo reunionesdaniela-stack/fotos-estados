@@ -1734,6 +1734,13 @@ window.LINEAS = [
     "nombre": "Green Week - Body Splash",
     "fotos": [
       {
+        "archivo": "fotos/lineas/green-week-body-splash/2026-12-11-green-week-body-splash-video.mp4",
+        "texto": "Green Week Body Splash · 7 aromas de 150 ml · 40% OFF: $12.399 (antes $20.699) · hasta el domingo 13/12 🌿",
+        "poster": "fotos/lineas/green-week-body-splash/2026-12-11-green-week-body-splash-video.jpg",
+        "para": "🛍️ Video para clientas",
+        "alta": "2026-12-11"
+      },
+      {
         "archivo": "fotos/lineas/green-week-body-splash/loving-dream-peonias-rosa-blan-pvwh.jpg",
         "texto": ""
       },

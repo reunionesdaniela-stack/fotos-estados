@@ -31,8 +31,15 @@ h2{font-size:20px;margin:0 0 10px}
 .pestanas button{flex:1;border-radius:999px;border:2px solid var(--leaf);background:var(--surface);color:var(--leaf-dark);padding:10px 8px;font:inherit;font-size:16px;font-weight:800;cursor:pointer}
 .pestanas button[aria-pressed="true"]{background:var(--leaf);color:var(--leaf-ink)}
 label.campo{display:block;font-size:14px;font-weight:700;color:var(--muted);margin:12px 0 4px}
-input[type=text],input[type=date],select,textarea{width:100%;font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 12px}
+input[type=text],input[type=date],input[type=password],select,textarea{width:100%;font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 12px}
 textarea{min-height:110px;resize:vertical}
+.acceso{max-width:420px;margin:0 auto}
+.acceso .publicar{position:static;width:100%;margin-top:18px}
+.ver-clave{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:15px;color:var(--muted)}
+.ver-clave input{width:20px;height:20px;accent-color:var(--leaf)}
+.error-acceso{color:var(--peligro,#A3322D);font-weight:700;margin:12px 0 0}
+.sesion-acc{margin:-8px 0 16px;font-size:15px}
+.sesion-acc button{font:inherit;font-weight:700;color:var(--leaf-dark);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
 .interruptor{display:flex;align-items:center;gap:12px;font-weight:700}
 .interruptor input{width:26px;height:26px;accent-color:var(--leaf)}
@@ -86,6 +93,35 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
   <a class="volver" href="../">‹ Volver a la página</a>
   <h1>Panel de administradoras</h1>
   <p class="sub" id="quien">Cargando…</p>
+  <p class="sesion-acc" id="sesion-acc" hidden><button type="button" id="ir-clave">Cambiar mi contraseña</button> · <button type="button" id="salir">Salir</button></p>
+
+  <form class="tarjeta acceso" id="ingreso" hidden autocomplete="on">
+    <h2>Entrá al panel</h2>
+    <label class="campo" for="in-usuario">Usuario</label>
+    <input type="text" id="in-usuario" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+    <label class="campo" for="in-clave">Contraseña</label>
+    <input type="password" id="in-clave" name="password" autocomplete="current-password" required>
+    <label class="ver-clave"><input type="checkbox" data-ver="in-clave"> Mostrar contraseña</label>
+    <p class="error-acceso" id="in-error" role="alert" hidden></p>
+    <button type="submit" class="publicar">ENTRAR</button>
+    <p class="sub" style="margin:14px 0 0">¿Te olvidaste la contraseña? Pedile a Daniela que te la resetee.</p>
+  </form>
+
+  <form class="tarjeta acceso" id="nueva-clave" hidden>
+    <h2 id="nc-titulo">Elegí tu contraseña</h2>
+    <p class="sub" id="nc-sub">Es la primera vez que entrás: elegí una contraseña tuya para las próximas veces.</p>
+    <input type="text" name="username" autocomplete="username" id="nc-usuario" hidden>
+    <div id="nc-actual-caja"><label class="campo" for="nc-actual">Contraseña actual</label>
+    <input type="password" id="nc-actual" autocomplete="current-password"></div>
+    <label class="campo" for="nc-nueva">Contraseña nueva <span style="font-weight:400">(mínimo 8 letras o números)</span></label>
+    <input type="password" id="nc-nueva" autocomplete="new-password" minlength="8" required>
+    <label class="campo" for="nc-repetir">Repetila</label>
+    <input type="password" id="nc-repetir" autocomplete="new-password" minlength="8" required>
+    <label class="ver-clave"><input type="checkbox" data-ver="nc-nueva nc-repetir"> Mostrar contraseña</label>
+    <p class="error-acceso" id="nc-error" role="alert" hidden></p>
+    <button type="submit" class="publicar">GUARDAR CONTRASEÑA</button>
+    <p style="margin:12px 0 0"><button type="button" class="enlace" id="nc-cancelar" hidden>Volver al panel</button></p>
+  </form>
 
   <div class="mensaje" id="mensaje">Cargando los datos…</div>
 
@@ -368,10 +404,13 @@ async function publicar(){
 // ---------- arranque ----------
 const leerJS = (texto, nombre) => { const w = {}; new Function("window", texto)(w); return w[nombre]; };
 
-(async () => {
+async function arrancar(){
   let r, res;
+  $("#mensaje").hidden = false; $("#mensaje").textContent = "Cargando los datos…";
   try{ r = await fetch("api/datos", {credentials: "same-origin", cache: "no-store"}); res = await r.json(); }
-  catch(e){ res = {error: r ? "Tu sesión venció o no tenés acceso. Recargá la página para entrar con tu mail." : "No hay conexión. Probá de nuevo en un rato."}; }
+  catch(e){ res = {error: r ? "Tu sesión venció o no tenés acceso. Recargá la página para volver a entrar." : "No hay conexión. Probá de nuevo en un rato."}; }
+  if(r && res.entrar){ verIngreso(); return; }
+  if(r && res.cambiarClave){ verNuevaClave(true, res.usuaria); return; }
   if(!r || !r.ok){ $("#mensaje").textContent = res.error || "No se pudo abrir el panel."; $("#quien").textContent = "Solo para administradoras autorizadas."; return; }
   try{ localStorage.setItem("admin-biogreen", "1"); }catch(e){}
   semana = leerJS(res.semana, "SEMANA") || {};
@@ -381,10 +420,65 @@ const leerJS = (texto, nombre) => { const w = {}; new Function("window", texto)(
   // formato viejo (una sola lista en el ciclo): pasa a ser un lanzamiento, igual que como lo muestra la página
   posteos = {ciclo: {titulo: ciclo.titulo || "", vigencia: ciclo.vigencia || "", grupos: ciclo.grupos || (ciclo.posteos && ciclo.posteos.length ? [{nombre: "Posteos", posteos: ciclo.posteos}] : [])}, lineas: posteos.lineas || []};
   lineas = (leerJS(res.lineas || "", "LINEAS") || []).map(l => ({nombre: l.nombre || "", ...(l.hasta ? {hasta: l.hasta} : {}), fotos: l.fotos || []}));
-  $("#quien").textContent = "Entraste como " + res.email;
+  $("#quien").textContent = "Entraste como " + res.email; $("#sesion-acc").hidden = false; $("#ingreso").hidden = $("#nueva-clave").hidden = true;
   $("#mensaje").hidden = true;
   pintarSemana(); pintarLineas(); pintarPosteos(); ir("inicio");
-})();
+}
+
+// ---------- ingreso con usuario y contraseña ----------
+let claveRecien = "";
+const errorEn = (id, t) => { const e = $("#" + id); e.textContent = t || ""; e.hidden = !t; };
+function verIngreso(){
+  for(const x of ["asistente", "elegir", "panel", "nueva-clave"]) $("#" + x).hidden = true;
+  $("#mensaje").hidden = true; $("#sesion-acc").hidden = true; $("#barra") && ($("#barra").hidden = true);
+  $("#quien").textContent = "Solo para administradoras autorizadas.";
+  $("#ingreso").hidden = false; $("#in-usuario").focus();
+}
+function verNuevaClave(primera, usuaria){
+  for(const x of ["asistente", "elegir", "panel", "ingreso"]) $("#" + x).hidden = true;
+  $("#mensaje").hidden = true;
+  $("#nc-usuario").value = usuaria || "";
+  $("#nc-titulo").textContent = primera ? "Elegí tu contraseña" : "Cambiar mi contraseña";
+  $("#nc-sub").textContent = primera ? "Es la primera vez que entrás: elegí una contraseña tuya para las próximas veces." : "Escribí la que usás ahora y la nueva.";
+  $("#nc-actual-caja").hidden = primera && !!claveRecien; $("#nc-actual").value = primera ? claveRecien : "";
+  $("#nc-cancelar").hidden = primera; errorEn("nc-error");
+  $("#nueva-clave").hidden = false; scrollTo(0, 0); ($("#nc-actual-caja").hidden ? $("#nc-nueva") : $("#nc-actual")).focus();
+}
+document.querySelectorAll("[data-ver]").forEach(c => c.onchange = () => c.dataset.ver.split(" ").forEach(id => $("#" + id).type = c.checked ? "text" : "password"));
+const postear = async (ruta, cuerpo) => { const r = await fetch("api/" + ruta, {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify(cuerpo), credentials: "same-origin"}); return [r, await r.json().catch(() => ({error: "No se pudo conectar. Probá de nuevo."}))]; };
+$("#ingreso").onsubmit = async e => {
+  e.preventDefault(); errorEn("in-error");
+  const b = $("#ingreso button[type=submit]"); b.disabled = true;
+  try{
+    const [r, res] = await postear("entrar", {usuario: $("#in-usuario").value, clave: $("#in-clave").value});
+    if(!r.ok) return errorEn("in-error", res.error || "No se pudo entrar.");
+    claveRecien = $("#in-clave").value; $("#in-clave").value = "";
+    if(res.cambiarClave) verNuevaClave(true, res.usuaria); else { $("#ingreso").hidden = true; arrancar(); }
+  }catch(err){ errorEn("in-error", "No hay conexión. Probá de nuevo en un rato."); }
+  finally{ b.disabled = false; }
+};
+$("#nueva-clave").onsubmit = async e => {
+  e.preventDefault(); errorEn("nc-error");
+  const nueva = $("#nc-nueva").value;
+  if(nueva.length < 8) return errorEn("nc-error", "La contraseña nueva tiene que tener al menos 8 letras o números.");
+  if(nueva !== $("#nc-repetir").value) return errorEn("nc-error", "Las dos contraseñas nuevas no son iguales.");
+  const b = $("#nueva-clave button[type=submit]"); b.disabled = true;
+  try{
+    const [r, res] = await postear("clave", {actual: $("#nc-actual").value, nueva});
+    if(r.status === 401 && res.entrar) return verIngreso();
+    if(!r.ok) return errorEn("nc-error", res.error || "No se pudo guardar.");
+    claveRecien = ""; $("#nc-actual").value = $("#nc-nueva").value = $("#nc-repetir").value = "";
+    $("#nueva-clave").hidden = true; avisar("¡Listo! Tu contraseña quedó guardada. 🌿", "ok"); arrancar();
+  }catch(err){ errorEn("nc-error", "No hay conexión. Probá de nuevo en un rato."); }
+  finally{ b.disabled = false; }
+};
+$("#ir-clave").onclick = () => verNuevaClave(false, ($("#quien").textContent.match(/como (\S+)/) || [])[1]);
+$("#nc-cancelar").onclick = () => { $("#nueva-clave").hidden = true; pantalla("asistente"); };
+$("#salir").onclick = async () => {
+  if(typeof hayCambios === "function" && hayCambios() && !confirm("Tenés cambios sin publicar. ¿Salir igual?")) return;
+  await postear("salir", {}).catch(() => {}); location.reload();
+};
+arrancar();
 
 const verEditor = ed => {
   document.querySelectorAll(".pestanas button").forEach(x => x.setAttribute("aria-pressed", x.dataset.ed === ed));

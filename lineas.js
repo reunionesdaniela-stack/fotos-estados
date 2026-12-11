@@ -1592,6 +1592,41 @@ window.LINEAS = [
         "archivo": "fotos/greenweek/2026-12-05-navidad-costos-difusores.jpg",
         "texto": "Green Week Especial Navidad · Costos de difusores: códigos, puntos y precio por nivel (DBRO, DPLA, LIP)",
         "alta": "2026-12-05"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-especial-navidad/un-pedacito-de-brasil-en-casa-96t0.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-especial-navidad/hamsa-flowers-en-un-rincon-flo-d9t4.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-especial-navidad/organza-en-dormitorio-intimo-c-1c9i.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-especial-navidad/mango-y-anana-entre-hojas-trop-wx8z.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-especial-navidad/edicion-30-anos-navidad-elegan-72pi.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-especial-navidad/oferta-green-week-pedi-el-tuyo-i5ua.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-especial-navidad/oferta-green-week-pedi-el-tuyo-4v5k.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
       }
     ]
   },
@@ -1701,73 +1736,59 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/green-week-body-splash/loving-dream-peonias-rosa-blan-pvwh.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/biogreen-notas-para-celebrar-6-t5c3.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/biogreen-midnight-seduction-no-qpjx.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/blue-ocean-citricos-notas-mari-c50e.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/frescura-citrica-y-floral-de-v-6p1k.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/green-week-fragancia-y-notas-3-6zel.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/green-week-coco-vainilla-y-pra-g695.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/green-week-body-splash-azul-7-ynn8.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/midnight-seduction-verano-en-o-v7c9.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/body-splash-en-oferta-de-veran-n3up.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/campana-veraniega-de-body-spla-hv8b.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/green-week-verano-con-body-spl-1nd3.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/green-week-sparkling-star-en-o-xcix.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       },
       {
         "archivo": "fotos/lineas/green-week-body-splash/coconut-bliss-frescura-de-vera-4x0w.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
+        "texto": ""
       }
     ]
   }

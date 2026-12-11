@@ -37,11 +37,11 @@ export async function guardarClave(env, u, clave){
   return sv;
 }
 
-// galleta de sesión firmada con una llave derivada de GITHUB_TOKEN (secreta, solo del servidor)
+// galleta de sesión firmada con una llave al azar que se crea sola y queda guardada en KV (nunca sale del servidor)
 async function llave(env){
-  const k = await crypto.subtle.importKey("raw", enc.encode(env.GITHUB_TOKEN), {name: "HMAC", hash: "SHA-256"}, false, ["sign"]);
-  const crudo = await crypto.subtle.sign("HMAC", k, enc.encode("sesion-panel-biogreen"));
-  return crypto.subtle.importKey("raw", crudo, {name: "HMAC", hash: "SHA-256"}, false, ["sign"]);
+  let k = await env.ADMIN_KV.get("k:sesion");
+  if(!k){ k = b64(crypto.getRandomValues(new Uint8Array(32))); await env.ADMIN_KV.put("k:sesion", k); }
+  return crypto.subtle.importKey("raw", Uint8Array.from(atob(k), c => c.charCodeAt(0)), {name: "HMAC", hash: "SHA-256"}, false, ["sign"]);
 }
 const DIAS = 30, GALLETA = "bg_panel";
 export async function galletaSesion(env, f){

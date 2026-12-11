@@ -1532,7 +1532,6 @@ window.LINEAS = [
   },
   {
     "nombre": "Green Week · Especial Navidad",
-    "hasta": "2026-12-10T00:00",
     "fotos": [
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-banner.jpg",

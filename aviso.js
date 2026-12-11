@@ -24,8 +24,7 @@ window.OFERTA = {
   imagen: "fotos/greenweek/2026-12-05-navidad-banner.jpg",
   boton: "Ver ofertas",
   linea: "Green Week · Especial Navidad",
-  ventana: true,
-  hasta: "2026-12-09T22:00"
+  ventana: true
 };
 
 /* Guía de regalos: tarjeta en el inicio con «Ver guía» (abre el PDF) y «Compartir guía» (manda el PDF por WhatsApp).

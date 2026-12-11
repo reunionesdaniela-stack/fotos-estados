@@ -1541,16 +1541,16 @@ window.LINEAS = [
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-video-clientas.mp4",
+        "texto": "Para compartir en tu estado y con tus clientas: presenta la Green Week Especial Navidad con 35% OFF 🎄",
         "poster": "fotos/greenweek/2026-12-05-navidad-video-clientas.jpg",
         "para": "🛍️ Video para clientas",
-        "texto": "Para compartir en tu estado y con tus clientas: presenta la Green Week Especial Navidad con 35% OFF 🎄",
         "alta": "2026-12-05"
       },
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-video-vendedoras.mp4",
+        "texto": "Para tu equipo de vendedoras: les cuenta que arrancó la Green Week Especial Navidad 🎄",
         "poster": "fotos/greenweek/2026-12-05-navidad-video-vendedoras.jpg",
         "para": "💼 Video para vendedoras",
-        "texto": "Para tu equipo de vendedoras: les cuenta que arrancó la Green Week Especial Navidad 🎄",
         "alta": "2026-12-05"
       },
       {
@@ -1693,6 +1693,81 @@ window.LINEAS = [
         "archivo": "fotos/lineas/regalos-navidad/regalable-premium.jpg",
         "texto": "Regalo de Navidad · Regalable Premium «Un viaje aromático» · 4 aromatizantes x 60 ml · $22.999 promo 🎄",
         "alta": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "nombre": "Green Week - Body Splash",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/loving-dream-peonias-rosa-blan-pvwh.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/biogreen-notas-para-celebrar-6-t5c3.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/biogreen-midnight-seduction-no-qpjx.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/blue-ocean-citricos-notas-mari-c50e.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/frescura-citrica-y-floral-de-v-6p1k.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/green-week-fragancia-y-notas-3-6zel.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/green-week-coco-vainilla-y-pra-g695.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/green-week-body-splash-azul-7-ynn8.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/midnight-seduction-verano-en-o-v7c9.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/body-splash-en-oferta-de-veran-n3up.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/campana-veraniega-de-body-spla-hv8b.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/green-week-verano-con-body-spl-1nd3.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/green-week-sparkling-star-en-o-xcix.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-body-splash/coconut-bliss-frescura-de-vera-4x0w.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
       }
     ]
   }

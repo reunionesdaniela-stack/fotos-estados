@@ -1791,5 +1791,90 @@ window.LINEAS = [
         "texto": ""
       }
     ]
+  },
+  {
+    "nombre": "Green Week Navidad EXTENDIDA",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/un-pedacito-de-brasil-en-casa-euk3.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/hamsa-flowers-en-un-rincon-flo-b1u3.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/organza-en-dormitorio-intimo-c-wq3c.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/mango-y-anana-entre-hojas-trop-prgv.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/edicion-30-anos-navidad-elegan-zoe6.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/oferta-green-week-pedi-el-tuyo-83yy.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/oferta-green-week-pedi-el-tuyo-k1ep.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-v4k8.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-vo56.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-04em.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-4538.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-581b.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-abfl.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-qspz.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-q4rk.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-bnr5.jpg",
+        "texto": "",
+        "alta": "2026-12-11"
+      }
+    ]
   }
 ];

@@ -1,11 +1,19 @@
 /* POST {usuario, clave} → abre la sesión. Después de 5 intentos fallidos, esa usuaria espera 15 minutos. */
 import {json, ficha, claveOk, galletaSesion, nombreUsuaria, hashClave, salNueva} from "./_auth.js";
+import {CORREOS} from "./_usuarias.js";
+
+async function huella(t){
+  const h = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)));
+  return [...h].map(b => b.toString(16).padStart(2, "0")).join("");
+}
 
 const MAX = 5, ESPERA = 15 * 60;
 
 export async function onRequestPost({request, env}){
   let b; try{ b = await request.json(); }catch(e){ return json({error: "Pedido inválido."}, 400); }
-  const u = nombreUsuaria(b.usuario), clave = typeof b.clave === "string" ? b.clave.slice(0, 200) : "";
+  let u = nombreUsuaria(b.usuario);
+  if(u.includes("@")) u = CORREOS[await huella(u)] || u;
+  const clave = typeof b.clave === "string" ? b.clave.slice(0, 200) : "";
   if(!u || !clave) return json({error: "Escribí tu usuario y tu contraseña."}, 400);
   const clFallas = "f:" + u.slice(0, 40), fallas = +(await env.ADMIN_KV.get(clFallas)) || 0;
   if(fallas >= MAX) return json({error: "Demasiados intentos. Esperá 15 minutos y probá de nuevo."}, 429);

@@ -33,3 +33,14 @@ export const USUARIAS = {
     "hash": "jByeUHq/PDguROuoHqp/kDU3n6Puk4uuBHnAh6Pbbk4="
   }
 };
+
+/* También pueden entrar escribiendo su email en «Usuario». Acá va solo la huella (SHA-256) del email en minúsculas,
+   no el email, porque el repositorio es público. */
+export const CORREOS = {
+  "1098553f32e7a972dd445f1814792d557162062ee71b65ed78ce03c943a211ee": "agostina",
+  "bc156e4bd0fc4a1f25b937a2adcb4c5c224d4706bada158dfac9ecf00c96eed7": "angela",
+  "47a64a78e42e2de16721084c88373483eb8fd2e3d63891383e56260bfef25697": "lourdes",
+  "bcfda20edb00868e5ceeac1f87fbdc2f4a7a446da15aca44d282aec56e9ec1ec": "valeria",
+  "7992ee4ac82f9918e76608a1d52cd87fb5a5e2d851e8e4c3881a0811c87b965f": "alejandra",
+  "9026dae3b6f62c60157cfa7aadd6d7d7973c7719699dfb030c309130e4ddac37": "biopedidos",
+};

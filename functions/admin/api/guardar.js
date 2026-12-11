@@ -109,7 +109,7 @@ export async function onRequestPost({request, env, data}){
       const ref = await gh("git/ref/heads/main"), padre = await gh("git/commits/" + ref.object.sha);
       const arbol = await gh("git/trees", "POST", {base_tree: padre.tree.sha, tree: blobs});
       const nuevo = await gh("git/commits", "POST", {message: "Panel: cambios de " + data.email, tree: arbol.sha, parents: [ref.object.sha],
-        author: {name: data.email, email: data.email, date: new Date().toISOString()}});
+        author: {name: "Panel · " + data.usuaria, email: "panel-biogreen@users.noreply.github.com", date: new Date().toISOString()}});
       try{ await gh("git/refs/heads/main", "PATCH", {sha: nuevo.sha}); return json({ok: true, commit: nuevo.sha}); }
       catch(e){ if(e.status !== 422 || intento >= 1) throw e; }
     }

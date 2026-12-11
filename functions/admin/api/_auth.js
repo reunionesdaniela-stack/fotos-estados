@@ -1,7 +1,8 @@
 /* Usuario y contraseña del panel de administradoras.
    - Las usuarias están en _usuarias.js con una contraseña PROVISORIA (solo el «hash», nunca la contraseña).
      En el primer ingreso cada una elige su contraseña, que se guarda en Cloudflare KV (variable ADMIN_KV), no en GitHub.
-   - Para resetear a alguien: cambiar su hash en _usuarias.js y subir su número «v». Para sacarla: borrarla de _usuarias.js.
+   - La administradora principal (principal: true en _usuarias.js) puede sumar, resetear y sacar usuarias desde el panel
+     (se guarda en KV: «p:» provisoria nueva, «x:» dada de baja, «e:» huella del email). También se puede a mano en _usuarias.js.
    - La sesión es una galleta firmada (dura 30 días). Cambiar la contraseña cierra las otras sesiones. */
 import {USUARIAS} from "./_usuarias.js";
 
@@ -23,18 +24,37 @@ export const salNueva = () => b64(crypto.getRandomValues(new Uint8Array(16)));
 
 export const nombreUsuaria = u => String(u || "").trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
+// el registro de una usuaria (su contraseña provisoria): el de _usuarias.js, o el de KV «p:» si la sumaron
+// o la resetearon desde el panel (gana el número «v» más alto). «x:» = la sacaron desde el panel.
+export async function registro(env, u){
+  if(!/^[a-z0-9]{2,20}$/.test(u) || await env.ADMIN_KV.get("x:" + u)) return null;
+  const repo = USUARIAS[u], kvp = await env.ADMIN_KV.get("p:" + u, "json");
+  if(kvp && (!repo || kvp.v >= repo.v)) return {...kvp, principal: !!(repo && repo.principal) || !!kvp.principal};
+  return repo || null;
+}
+
 // la ficha vigente: la de KV si ya eligió su contraseña (y no la resetearon después), si no la provisoria
 export async function ficha(env, u){
-  const repo = USUARIAS[u]; if(!repo) return null;
-  const kv = await env.ADMIN_KV.get("u:" + u, "json");
-  if(kv && kv.v >= repo.v) return {u, sal: kv.sal, hash: kv.hash, iter: kv.iter || ITER, provisoria: false, sv: kv.sv};
-  return {u, sal: repo.sal, hash: repo.hash, iter: repo.iter || ITER, provisoria: true, sv: "r" + repo.v};
+  const base = await registro(env, u); if(!base) return null;
+  const kv = await env.ADMIN_KV.get("u:" + u, "json"), principal = !!base.principal;
+  if(kv && kv.v >= base.v) return {u, v: base.v, principal, sal: kv.sal, hash: kv.hash, iter: kv.iter || ITER, provisoria: false, sv: kv.sv};
+  return {u, v: base.v, principal, sal: base.sal, hash: base.hash, iter: base.iter || ITER, provisoria: true, sv: "r" + base.v};
 }
 export async function claveOk(f, clave){ return igual(await hashClave(String(clave || ""), f.sal, f.iter), f.hash); }
-export async function guardarClave(env, u, clave){
+export async function guardarClave(env, f, clave){
   const sal = salNueva(), sv = b64u(crypto.getRandomValues(new Uint8Array(9)));
-  await env.ADMIN_KV.put("u:" + u, JSON.stringify({v: USUARIAS[u].v, sal, hash: await hashClave(clave, sal), iter: ITER, sv, f: new Date().toISOString()}));
+  await env.ADMIN_KV.put("u:" + f.u, JSON.stringify({v: f.v, sal, hash: await hashClave(clave, sal), iter: ITER, sv, f: new Date().toISOString()}));
   return sv;
+}
+
+// contraseña provisoria al azar (4-4-4, sin letras que se confunden)
+export function claveProvisoria(){
+  const abc = "abcdefghijkmnpqrstuvwxyz23456789", r = crypto.getRandomValues(new Uint8Array(12));
+  return [...r].map((x, i) => (i && i % 4 === 0 ? "-" : "") + abc[x % abc.length]).join("");
+}
+export async function huella(t){
+  const h = new Uint8Array(await crypto.subtle.digest("SHA-256", enc.encode(t)));
+  return [...h].map(b => b.toString(16).padStart(2, "0")).join("");
 }
 
 // galleta de sesión firmada con una llave al azar que se crea sola y queda guardada en KV (nunca sale del servidor)

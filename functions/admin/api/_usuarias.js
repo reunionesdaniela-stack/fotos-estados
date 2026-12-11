@@ -1,8 +1,9 @@
 /* Usuarias del panel. Acá NO hay contraseñas: solo el hash de la contraseña provisoria del primer ingreso.
    Para resetear a una usuaria: poner un hash nuevo y subir «v» (v: 2, 3…). Para sacarla: borrar su renglón.
-   Para sumar una: pedirle a Claude que genere su renglón con una contraseña provisoria. */
+   Para sumar una: desde el panel (la administradora principal, «principal: true») o pidiéndole a Claude su renglón. */
 export const USUARIAS = {
   "agostina": {
+    "principal": true,
     "v": 1,
     "sal": "IlvCcHuFbYTIvQDiVSKhuA==",
     "hash": "bwZ2JiZzKElXHlce+pBnWt96r0HoV/d2Z5fIXPqADrk="

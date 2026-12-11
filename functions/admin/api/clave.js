@@ -9,6 +9,6 @@ export async function onRequestPost({request, env, data}){
   const f = await ficha(env, data.usuaria);
   if(!f || !(await claveOk(f, b.actual))) return json({error: "La contraseña actual no es correcta."}, 401);
   if(await claveOk(f, nueva)) return json({error: "Elegí una contraseña distinta de la anterior."}, 400);
-  f.sv = await guardarClave(env, data.usuaria, nueva);
+  f.sv = await guardarClave(env, f, nueva);
   return json({ok: true}, 200, {"set-cookie": await galletaSesion(env, f)});
 }

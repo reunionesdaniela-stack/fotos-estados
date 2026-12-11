@@ -445,9 +445,31 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 .ventana .v-titulo{font-size:23px;line-height:1.2;margin:4px 4px 12px;text-align:center}
 .ventana button.compartir.ir-av,.destacado .acc .ir-av{font-size:21px;min-height:60px}
 .destacado .acc .ir-av{min-height:44px;font-size:16px}
+/* aviso corto arriba (ANUNCIO en aviso.js) */
+.anuncio{display:flex;gap:10px;align-items:flex-start;background:#FFF6D8;color:#2B2306;border:2px solid #E2B93B;border-radius:14px;padding:10px 14px;margin:0 0 16px;font-size:17px;font-weight:700;line-height:1.35}
+.anuncio::before{content:"📣";font-size:20px;line-height:1.2}
+/* vista previa desde el panel */
+.vp-banda{position:sticky;top:0;z-index:50;background:#7A4B00;color:#fff;text-align:center;font-weight:800;font-size:15px;padding:8px 12px}
+/* calendario */
+.cal-mes{font-size:20px;margin:22px 0 10px;text-transform:capitalize}
+.cal-ev{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px;margin:0 0 12px}
+.cal-ev.hoy{border-color:var(--leaf);box-shadow:0 0 0 3px var(--soft)}
+.cal-dia{text-align:center;background:var(--soft);color:var(--leaf-dark);border-radius:14px;padding:8px 4px;align-self:start}
+.cal-dia b{display:block;font-size:28px;line-height:1}
+.cal-dia span{font-size:14px;font-weight:700;text-transform:capitalize}
+.cal-ev h3{font-size:19px;margin:0 0 4px;line-height:1.25}
+.cal-ev .cal-cuando{margin:0 0 6px;color:var(--muted);font-size:16px;font-weight:700}
+.cal-ev .cal-det{margin:0 0 10px;font-size:17px;white-space:pre-line}
+.cal-ev .cal-etq{display:inline-block;font-size:13px;font-weight:800;background:var(--soft);color:var(--leaf-dark);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0}
+.cal-ev .cal-etq.ya{background:#FCE4EC;color:#AD1457}
+.cal-acc{display:flex;flex-wrap:wrap;gap:8px}
+.cal-acc a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid var(--leaf);color:var(--leaf-dark);background:var(--surface)}
+.cal-acc a.ir{background:var(--leaf);color:var(--leaf-ink)}
+.hay-evento{display:inline-block;width:max-content;max-width:100%;font-size:13px;font-weight:800;background:var(--soft);color:var(--leaf-dark);border-radius:999px;padding:2px 10px;margin:4px 0 2px}
 </style>
 </head>
 <body>
+<div class="vp-banda" id="vista-previa" hidden>👀 VISTA PREVIA · así se va a ver. Todavía no está publicado.</div>
 <main class="wrap">
   <div class="vista" id="v-inicio">
     <header class="hero">
@@ -455,6 +477,7 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       <h1>Tu negocio Biogreen</h1>
     </header>
 
+    <p class="anuncio" id="anuncio" role="note" hidden></p>
     <div class="carrusel" id="carrusel" aria-label="Avisos">
       <div class="destacado" id="destacado" hidden></div>
       <div class="destacado oferta" id="oferta" hidden></div>
@@ -735,6 +758,11 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
     <a class="boton-grande" href="#calculadora">CALCULÁ TU GANANCIA</a>
   </div>
 
+  <div class="vista" id="v-calendario">
+    <div class="cab"><h1>Calendario</h1><p class="sub">Reuniones, capacitaciones y fechas importantes.</p></div>
+    <div id="calendario"></div>
+  </div>
+
   <div class="vista" id="v-precios">
     <div class="cab"><h1>Tus precios</h1><p class="sub">Elegí tu categoría y a quién le vendés: vas a ver cuánto te cuesta cada producto, a cuánto venderlo y cuánto ganás.</p></div>
     <section class="tarjeta">
@@ -991,8 +1019,20 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 <script src="posteos.js"></script>
 <script src="kits.js"></script>
 <script src="aviso.js"></script>
+<script src="calendario.js"></script>
+<script>
+// vista previa desde el panel de administradoras: usa los datos que todavía no se publicaron
+if(/[?&]vista-previa\b/.test(location.search)){
+  let d = null;
+  try{ d = window.opener && window.opener.VISTA_PREVIA && JSON.parse(JSON.stringify(window.opener.VISTA_PREVIA)); }catch(e){}
+  try{ if(!d){ const g = JSON.parse(localStorage.getItem("vista-previa") || "null"); if(g && Date.now() - g.t < 6 * 3600e3) d = g.datos; } }catch(e){}
+  if(d) Object.assign(window, d);
+  document.getElementById("vista-previa").hidden = false;
+}
+</script>
 <script>
 const S = window.SEMANA || {fotos: []};
+if(S.hasta && new Date() >= new Date(S.hasta)) S.mostrar = false; // «hasta»: la sección se oculta sola después de esa fecha
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ICONO = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>`;
@@ -1097,6 +1137,43 @@ $("#semana-fotos").innerHTML = S.fotos.length ? S.fotos.map((f, i) => fotoHTML(f
 try{ if(localStorage.getItem("admin-biogreen") === "1") $("#admin-link").hidden = false; }catch(e){}
 
 // secciones: la portada las lista y cada sección muestra las otras al final
+// calendario (window.CALENDARIO en calendario.js): los eventos que ya pasaron no se muestran
+const HOY0 = new Date(); HOY0.setHours(0, 0, 0, 0);
+const EVENTOS = (window.CALENDARIO || []).filter(e => e && e.fecha && new Date(e.fecha + "T00:00") >= HOY0)
+  .sort((a, b) => (a.fecha + (a.hora || "")).localeCompare(b.fecha + (b.hora || "")));
+const diaDe = e => new Date(e.fecha + "T00:00");
+const cuandoCorto = e => { const d = Math.round((diaDe(e) - HOY0) / 864e5);
+  return d === 0 ? "Hoy" : d === 1 ? "Mañana" : diaDe(e).toLocaleDateString("es-AR", {weekday: "short", day: "numeric", month: "short"}); };
+const PROXIMO = EVENTOS[0] ? `${cuandoCorto(EVENTOS[0])}${EVENTOS[0].hora ? " " + EVENTOS[0].hora : ""} · ${EVENTOS[0].titulo}` : "";
+{
+  const gcal = e => {
+    const f = e.fecha.replace(/-/g, ""), sig = new Date(diaDe(e).getTime() + 864e5), f2 = sig.getFullYear() + String(sig.getMonth() + 1).padStart(2, "0") + String(sig.getDate()).padStart(2, "0");
+    let fechas = f + "/" + f2;
+    if(e.hora){ const [h, m] = e.hora.split(":").map(Number), h2 = String(Math.min(h + 1, 23)).padStart(2, "0"); fechas = `${f}T${e.hora.replace(":", "")}00/${f}T${h2}${String(m).padStart(2, "0")}00`; }
+    return "https://calendar.google.com/calendar/render?" + new URLSearchParams({action: "TEMPLATE", text: e.titulo || "Biogreen", dates: fechas, ctz: "America/Argentina/Buenos_Aires", details: [e.detalle, e.link].filter(Boolean).join("\n\n")});
+  };
+  let mes = "";
+  $("#calendario").innerHTML = EVENTOS.length ? EVENTOS.map(e => {
+    const d = diaDe(e), m = d.toLocaleDateString("es-AR", {month: "long", year: "numeric"}), dif = Math.round((d - HOY0) / 864e5);
+    const cab = m !== mes ? `<h2 class="cal-mes">${esc(m)}</h2>` : ""; mes = m;
+    return cab + `<article class="cal-ev${dif === 0 ? " hoy" : ""}">
+      <div class="cal-dia"><b>${d.getDate()}</b><span>${esc(d.toLocaleDateString("es-AR", {weekday: "short"}).replace(".", ""))}</span></div>
+      <div>
+        ${dif === 0 ? `<span class="cal-etq ya">HOY</span>` : dif === 1 ? `<span class="cal-etq ya">MAÑANA</span>` : ""}${e.para && e.para !== "Todas" ? `<span class="cal-etq">Para ${esc(e.para.toLowerCase())}</span>` : ""}
+        <h3>${esc(e.titulo)}</h3>
+        <p class="cal-cuando">${esc(d.toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"}))}${e.hora ? ` · ${esc(e.hora)} h` : ""}</p>
+        ${e.detalle ? `<p class="cal-det">${esc(e.detalle)}</p>` : ""}
+        <div class="cal-acc">${e.link ? `<a class="ir" href="${esc(e.link)}" target="_blank" rel="noopener">${/zoom|meet\.google/i.test(e.link) ? "Entrar a la reunión ›" : "Ver más ›"}</a>` : ""}<a href="${esc(gcal(e))}" target="_blank" rel="noopener">📅 Agendar</a></div>
+      </div>
+    </article>`;
+  }).join("") : `<p class="vacio">Por ahora no hay fechas cargadas. Volvé a mirar más adelante 🌿</p>`;
+}
+// aviso corto arriba de todo (window.ANUNCIO en aviso.js)
+{
+  const A = window.ANUNCIO;
+  if(A && A.mostrar !== false && A.texto && (!A.hasta || new Date() < new Date(A.hasta))){ $("#anuncio").textContent = A.texto; $("#anuncio").hidden = false; }
+}
+
 const SECCIONES = [
   {v: "fotos", grupo: "Para vender todos los días", ico: "📸", nombre: "Fotos para estados", desc: "Novedades y fotos listas para tu WhatsApp."},
   {v: "posteos", ico: "📲", nombre: "Posteos para redes sociales", corto: "Posteos", desc: "Posteos de Biogreen listos para tus redes."},
@@ -1104,13 +1181,14 @@ const SECCIONES = [
   {v: "pedido", grupo: "Tu negocio en cada ciclo", ico: "🧾", nombre: "Planilla de venta", desc: "Anotá lo que vendiste: tus puntos, cuánto pagás y cuánto ganás. Y guardá a tus clientas para volver a venderles."},
   {v: "precios", ico: "🏷️", nombre: "Tus precios", desc: "Tu costo, el precio de venta y tu ganancia en cada producto."},
   {v: "desafios", ico: "🏆", nombre: "Desafíos", desc: "Los premios vigentes por tu venta del ciclo."},
+  {v: "calendario", ico: "📅", nombre: "Calendario", desc: "Reuniones, capacitaciones y fechas importantes."},
   {v: "primeros", grupo: "Para empezar y crecer", ico: "🌱", nombre: "Primeros pasos", desc: "Todo lo que necesitás saber para empezar."},
   {v: "incorporaciones", ico: "🤝", nombre: "Incorporaciones", desc: "Cómo sumar gente nueva a tu equipo, paso a paso."},
   {v: "calculadora", ico: "🧮", nombre: "Calculá tu ganancia", desc: "Descubrí cuánto podés ganar por ciclo."}
 ];
-const ICONOS = {"📸": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-4.5-4.5L6 21\"/>", "📲": "<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2.5\"/><path d=\"M11 18h2\"/>", "📖": "<path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/>", "🧾": "<path d=\"M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z\"/><path d=\"M14 2v6h6\"/><path d=\"M8 13h8M8 17h5\"/>", "🏷️": "<path d=\"M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.2\"/>", "🏆": "<path d=\"M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18\"/><path d=\"M6 3h12v6a6 6 0 0 1-12 0z\"/><path d=\"M12 15v4M8 22h8M10 19h4\"/>", "🌱": "<path d=\"M12 21v-9\"/><path d=\"M12 12c0-4 3-7 8-7 0 5-3 7-8 7z\"/><path d=\"M12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 5.5 7 5.5z\"/>", "🤝": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 21v-1.5A5.5 5.5 0 0 1 8 14h2a5.5 5.5 0 0 1 5.5 5.5V21\"/><path d=\"M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.2a5.5 5.5 0 0 1 3 4.8V21\"/>", "🧮": "<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><path d=\"M8 6h8\"/><path d=\"M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 15v4\"/>"};
+const ICONOS = {"📸": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-4.5-4.5L6 21\"/>", "📲": "<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2.5\"/><path d=\"M11 18h2\"/>", "📖": "<path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/>", "🧾": "<path d=\"M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z\"/><path d=\"M14 2v6h6\"/><path d=\"M8 13h8M8 17h5\"/>", "🏷️": "<path d=\"M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.2\"/>", "🏆": "<path d=\"M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18\"/><path d=\"M6 3h12v6a6 6 0 0 1-12 0z\"/><path d=\"M12 15v4M8 22h8M10 19h4\"/>", "🌱": "<path d=\"M12 21v-9\"/><path d=\"M12 12c0-4 3-7 8-7 0 5-3 7-8 7z\"/><path d=\"M12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 5.5 7 5.5z\"/>", "🤝": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 21v-1.5A5.5 5.5 0 0 1 8 14h2a5.5 5.5 0 0 1 5.5 5.5V21\"/><path d=\"M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.2a5.5 5.5 0 0 1 3 4.8V21\"/>", "📅": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/><path d=\"M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01\"/>", "🧮": "<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><path d=\"M8 6h8\"/><path d=\"M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 15v4\"/>"};
 const svgIco = e => `<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS[e] || ""}</svg>`;
-const itemMenu = s => `<a href="#${s.v}"><span class="ico">${svgIco(s.ico)}</span><span class="txt"><b>${s.nombre}</b>${s.v === "fotos" && NUEVAS ? `<span class="hay-nuevas">✨ ${NUEVAS} ${NUEVAS === 1 ? "placa nueva" : "placas nuevas"}</span>` : ""}<small>${s.desc}</small></span><span class="flecha"></span></a>`;
+const itemMenu = s => `<a href="#${s.v}"><span class="ico">${svgIco(s.ico)}</span><span class="txt"><b>${s.nombre}</b>${s.v === "fotos" && NUEVAS ? `<span class="hay-nuevas">✨ ${NUEVAS} ${NUEVAS === 1 ? "placa nueva" : "placas nuevas"}</span>` : ""}${s.v === "calendario" && PROXIMO ? `<span class="hay-evento">📅 ${esc(PROXIMO)}</span>` : ""}<small>${s.desc}</small></span><span class="flecha"></span></a>`;
 $("#v-inicio .menu").innerHTML = SECCIONES.map(s => (s.grupo ? `<h3 class="grupo-menu">${s.grupo}</h3>` : "") + itemMenu(s)).join("");
 SECCIONES.forEach(s => $("#v-" + s.v).insertAdjacentHTML("beforeend", `<section class="seguir"><h2>Seguí con…</h2><nav class="menu">${SECCIONES.filter(o => o !== s).map(itemMenu).join("")}</nav></section>`));
 
@@ -1307,7 +1385,7 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     <summary><span>${esc(nombre)}</span><span class="cant">${ps.length ? ps.length + (ps.length === 1 ? " posteo" : " posteos") : "Pronto"}</span></summary>
     <div class="linea-cuerpo">${lista(ps, vacio)}</div>
   </details>`;
-  const grupos = P.ciclo.grupos || (P.ciclo.posteos ? [{nombre: "Posteos", posteos: P.ciclo.posteos}] : []);
+  const grupos = (P.ciclo.grupos || (P.ciclo.posteos ? [{nombre: "Posteos", posteos: P.ciclo.posteos}] : [])).filter(g => !g.hasta || new Date() < new Date(g.hasta));
   $("#pos-ciclo").innerHTML = grupos.length ? `<p class="pista">Tocá un lanzamiento para ver sus posteos.</p>` + grupos.map(g => desplegable(g.nombre, g.posteos, "Pronto vas a encontrar acá estos posteos.")).join("")
     : `<p class="pista">Pronto vas a encontrar acá los posteos de este ciclo.</p>`;
   $("#pos-lineas").innerHTML = P.lineas.map(l => desplegable(l.nombre, l.posteos, "Pronto vas a encontrar posteos de esta línea acá.")).join("");

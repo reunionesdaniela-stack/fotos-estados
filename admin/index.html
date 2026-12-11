@@ -86,6 +86,44 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
 .facil .agregar{min-height:76px;font-size:20px}
 .otra{width:100%;margin-top:10px;min-height:48px;border-radius:14px;border:2px solid var(--leaf);background:var(--surface);color:var(--leaf-dark);font:inherit;font-size:17px;font-weight:800;cursor:pointer}
 .item textarea.falta{border-color:#E2B93B;background:#FFF8E1}
+.pestanas{flex-wrap:wrap}
+.pestanas button{flex:1 1 30%;font-size:15px}
+.vence{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.vence label{font-weight:800;font-size:16px;margin:0}
+.vence input[type=date]{width:auto;flex:1 1 170px}
+.vence .sin{font:inherit;font-size:15px;font-weight:700;color:var(--leaf-dark);background:none;border:0;text-decoration:underline;cursor:pointer;padding:4px 0}
+.vence small{flex-basis:100%;color:var(--muted);font-size:14px}
+.ver-previa{width:100%;min-height:48px;margin-bottom:8px;border-radius:14px;border:2px solid var(--leaf);background:var(--surface);color:var(--leaf-dark);font:inherit;font-size:18px;font-weight:800;cursor:pointer}
+.cartel{position:relative}
+.cartel h2{display:flex;align-items:center;gap:8px}
+.cartel .que{color:var(--muted);font-size:15px;margin:-4px 0 6px}
+.cartel.apagado>*:not(h2):not(.que):not(.interruptor){opacity:.45}
+.cartel .img-cartel{display:flex;gap:12px;align-items:center;margin-top:10px}
+.cartel .img-cartel img{width:84px;height:84px;object-fit:cover;border-radius:12px;background:var(--line)}
+.cartel .img-cartel label{flex:1;margin:0;min-height:48px;font-size:16px}
+.ev{display:block}
+.ev .fila{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ev input[type=time]{width:100%;font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 12px}
+.ev.paso-ya{opacity:.6}
+.ev .ya{font-size:12px;font-weight:800;background:#FCE4EC;color:#AD1457;border-radius:999px;padding:2px 8px;margin-left:6px}
+.hist{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.hist:first-child{border-top:0}
+.hist b{font-size:16px}
+.hist p{margin:0;font-size:16px;grid-column:1}
+.hist small{color:var(--muted);font-size:14px;grid-column:1}
+.hist button{grid-column:2;grid-row:1/span 3;font:inherit;font-size:15px;font-weight:800;border-radius:10px;border:2px solid var(--peligro);background:var(--surface);color:var(--peligro);padding:8px 12px;cursor:pointer}
+.hist .hecho{grid-column:2;grid-row:1/span 3;font-size:13px;color:var(--muted)}
+.us{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.us:first-child{border-top:0}
+.us b{font-size:18px}
+.us small{color:var(--muted);font-size:14px;grid-column:1}
+.us .acc{grid-column:2;grid-row:1/span 2;display:flex;flex-direction:column;gap:6px}
+.us .acc button{font:inherit;font-size:14px;font-weight:700;border-radius:10px;border:2px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 10px;cursor:pointer}
+.us .acc button.quitar{color:var(--peligro)}
+.clave-nueva{background:var(--soft);border-radius:14px;padding:14px;margin-top:14px}
+.clave-nueva code{display:block;font-size:24px;font-weight:800;letter-spacing:1px;margin:6px 0 10px;user-select:all}
+.clave-nueva .fila{display:flex;gap:8px;flex-wrap:wrap}
+.clave-nueva .fila button,.clave-nueva .fila a{flex:1;text-align:center;min-height:44px;border-radius:12px;border:2px solid var(--leaf);background:var(--surface);color:var(--leaf-dark);font:inherit;font-size:16px;font-weight:800;text-decoration:none;display:flex;align-items:center;justify-content:center;cursor:pointer}
 </style>
 </head>
 <body>
@@ -131,8 +169,12 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
       <button type="button" class="opcion" data-ir="lineas"><span class="e">📸</span><span><b>Placas de productos</b><small>Fotos para estados, dentro de su línea (Dermaelia, Bebé, Perfumes…)</small></span></button>
       <button type="button" class="opcion" data-ir="semana"><span class="e">🗓️</span><span><b>Fotos de la semana</b><small>Combos, promos o novedades de esta semana</small></span></button>
       <button type="button" class="opcion" data-ir="posteos"><span class="e">📲</span><span><b>Posteos para redes</b><small>Feed, historias o reels, con su texto para copiar</small></span></button>
+      <button type="button" class="opcion" data-ir="avisos"><span class="e">📣</span><span><b>Carteles y avisos</b><small>La oferta de la semana, el cartel del inicio y el mensaje corto de arriba</small></span></button>
+      <button type="button" class="opcion" data-ir="calendario"><span class="e">📅</span><span><b>Calendario</b><small>Reuniones, capacitaciones y fechas importantes</small></span></button>
     </div>
     <button type="button" class="enlace" data-ir="editar">✏️ Ordenar, cambiar o quitar algo que ya está</button>
+    <button type="button" class="enlace" data-ir="historial" style="margin-top:12px">🕘 Ver los últimos cambios (y deshacer)</button>
+    <button type="button" class="enlace" data-ir="usuarias" id="ir-usuarias" style="margin-top:12px" hidden>👥 Administradoras: sumar, resetear contraseña o sacar</button>
   </section>
 
   <section id="elegir" hidden>
@@ -148,6 +190,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
       <button type="button" data-ed="semana" aria-pressed="true">Fotos de la semana</button>
       <button type="button" data-ed="lineas" aria-pressed="false">Estados por línea</button>
       <button type="button" data-ed="posteos" aria-pressed="false">Posteos</button>
+      <button type="button" data-ed="avisos" aria-pressed="false">Carteles</button>
+      <button type="button" data-ed="calendario" aria-pressed="false">Calendario</button>
     </div>
 
     <section id="ed-semana">
@@ -160,10 +204,11 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
         <label class="campo" for="se-desde">Desde</label>
         <input type="date" id="se-desde">
       </div>
+<div class="tarjeta vence" id="se-vence"><label for="se-hasta">⏰ Se muestra hasta el</label><input type="date" id="se-hasta"><button type="button" class="sin" data-sin="se-hasta">Sin fecha</button><small>Opcional. Al terminar ese día, las fotos de la semana se sacan solas de la página.</small></div>
       <div class="tarjeta">
         <h2>Fotos</h2>
         <div id="se-lista"></div>
-        <label class="agregar">+ Agregar fotos<input type="file" id="se-sumar" accept="image/*" multiple></label>
+        <label class="agregar">+ Agregar fotos o videos<input type="file" id="se-sumar" accept="image/*,video/mp4" multiple></label>
         <button type="button" class="vaciar solo-editar" id="se-vaciar">Quitar todas las fotos</button>
       </div>
     </section>
@@ -178,10 +223,11 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
           <button type="button" class="vaciar" id="li-quitar">Quitar esta línea</button>
         </div>
       </div>
+<div class="tarjeta vence" id="li-vence"><label for="li-hasta">⏰ Se muestra hasta el</label><input type="date" id="li-hasta"><button type="button" class="sin" data-sin="li-hasta">Sin fecha</button><small>Opcional. Al terminar ese día, la línea entera se saca sola (ideal para promos y Green Week).</small></div>
       <div class="tarjeta" id="li-fotos">
         <h2>Fotos</h2>
         <div id="li-lista"></div>
-        <label class="agregar">+ Agregar fotos<input type="file" id="li-sumar" accept="image/*" multiple></label>
+        <label class="agregar">+ Agregar fotos o videos<input type="file" id="li-sumar" accept="image/*,video/mp4" multiple></label>
       </div>
     </section>
 
@@ -199,16 +245,53 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf)}
           <input type="text" id="po-vigencia" placeholder="Lanzamientos del catálogo de noviembre 🌿">
         </div>
       </div>
+<div class="tarjeta vence" id="po-vence"><label for="po-hasta">⏰ Se muestra hasta el</label><input type="date" id="po-hasta"><button type="button" class="sin" data-sin="po-hasta">Sin fecha</button><small>Opcional. Al terminar ese día, este lanzamiento se saca solo de la página.</small></div>
       <div class="tarjeta">
         <h2>Posteos</h2>
         <div id="po-lista"></div>
         <label class="agregar">+ Agregar posteos<input type="file" id="po-sumar" accept="image/*,video/mp4" multiple></label>
       </div>
     </section>
+
+    <section id="ed-avisos" hidden><div id="av-lista"></div></section>
+
+    <section id="ed-calendario" hidden>
+      <div class="tarjeta">
+        <h2>Fechas</h2>
+        <p class="sub" style="margin:-4px 0 6px">Las que ya pasaron se ocultan solas de la página.</p>
+        <div id="ca-lista"></div>
+        <button type="button" class="agregar" id="ca-sumar">+ Agregar una fecha</button>
+        <button type="button" class="vaciar" id="ca-limpiar" hidden>Quitar las que ya pasaron</button>
+      </div>
+    </section>
   </div>
+
+  <section id="historial" hidden>
+    <button type="button" class="atras" data-ir="inicio">‹ Volver</button>
+    <h2 class="pregunta">Últimos cambios</h2>
+    <p class="sub">Los cambios hechos desde el panel se pueden deshacer. Las fotos que se habían subido quedan guardadas.</p>
+    <div class="tarjeta" id="hi-lista"><p class="vacio">Cargando…</p></div>
+  </section>
+
+  <section id="usuarias" hidden>
+    <button type="button" class="atras" data-ir="inicio">‹ Volver</button>
+    <h2 class="pregunta">Administradoras</h2>
+    <div class="tarjeta" id="us-lista"><p class="vacio">Cargando…</p></div>
+    <form class="tarjeta" id="us-sumar">
+      <h2>Sumar una administradora</h2>
+      <label class="campo" for="us-usuario">Usuario <span style="font-weight:400">(una palabra, por ej. «maria»)</span></label>
+      <input type="text" id="us-usuario" autocapitalize="none" spellcheck="false" autocomplete="off" required>
+      <label class="campo" for="us-email">Email <span style="font-weight:400">(opcional: así también puede entrar con su email)</span></label>
+      <input type="text" id="us-email" inputmode="email" autocapitalize="none" spellcheck="false" autocomplete="off">
+      <p class="error-acceso" id="us-error" role="alert" hidden></p>
+      <button type="submit" class="otra">Sumarla</button>
+    </form>
+    <div class="clave-nueva" id="us-clave" hidden></div>
+  </section>
 </main>
 
 <div class="barra" id="barra" hidden><div class="in">
+  <button type="button" class="ver-previa" id="ver-previa" hidden>👀 Ver cómo queda antes de publicar</button>
   <button type="button" class="publicar" id="publicar" disabled>PUBLICAR CAMBIOS</button>
   <p class="estado" id="estado" role="status">No hay cambios sin publicar.</p>
   <button type="button" class="otra" id="otra" data-ir="inicio" hidden>Subir algo más</button>
@@ -220,22 +303,28 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const FORMATO = {feed: "Feed", historia: "Historia", reel: "Reel"};
 const MAX_VIDEO = 20 * 1024 * 1024;
 
-let semana, posteos, lineas, destino = "g0", linea = 0;
+let semana, posteos, lineas, avisos, calendario, destino = "g0", linea = 0, principal = false;
 let facil = false; // modo fácil: se ven solo las fotos nuevas, sin ordenar ni renombrar
 const seVe = f => !facil || pendientes.has(f.archivo);
 const vacioFacil = (n, que) => `<p class="vacio">Tocá <b>«+ ${que}»</b> y elegí las fotos de tu celular.${n ? `<br><small>(Ya hay ${n} publicadas acá; para ordenarlas o quitarlas, volvé y entrá en «Ordenar, cambiar o quitar».)</small>` : ""}</p>`;
-const cambios = {semana: false, posteos: false, lineas: false};
+const cambios = {semana: false, posteos: false, lineas: false, avisos: false, calendario: false};
 const pendientes = new Map(); // ruta → {blob, url}: fotos nuevas que todavía no se publicaron
 const locales = new Map();    // ruta → url: fotos ya publicadas en esta visita (la página tarda un minuto en tenerlas)
 
 const avisar = (texto, clase = "") => { const e = $("#estado"); e.textContent = texto; e.className = "estado " + clase; };
-const hayCambios = () => cambios.semana || cambios.posteos || cambios.lineas;
-const marcar = que => { cambios[que] = true; $("#publicar").disabled = false; $("#otra").hidden = true; $("#barra").hidden = false; avisar("Tenés cambios sin publicar."); };
+const hayCambios = () => Object.values(cambios).some(Boolean);
+const marcar = que => { cambios[que] = true; $("#publicar").disabled = false; $("#ver-previa").hidden = false; $("#otra").hidden = true; $("#barra").hidden = false; avisar("Tenés cambios sin publicar."); };
 const ver = ruta => pendientes.get(ruta)?.url || locales.get(ruta) || "../" + ruta;
 const esVideo = ruta => /\.mp4$/i.test(ruta);
 
 // nombres de archivo: fotos/semana/2026-10-29-promo-x7k2.jpg · fotos/posteos/feed-promo-x7k2.jpg
-const hoy = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const fechaLocal = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+const hoy = () => fechaLocal(new Date());
+// «hasta» se guarda como el momento en que deja de verse (el día siguiente a las 00:00); el campo muestra el último día que se ve
+const hastaAInput = h => { if(!h) return ""; const d = new Date(h.length === 10 ? h + "T00:00" : h); if(isNaN(d)) return ""; if(/T00:00$/.test(h)) d.setDate(d.getDate() - 1); return fechaLocal(d); };
+const inputAHasta = v => { if(!v) return ""; const d = new Date(v + "T00:00"); d.setDate(d.getDate() + 1); return fechaLocal(d) + "T00:00"; };
+const vencido = h => !!h && new Date() >= new Date(h);
+const miniHTML = (f, lazy) => /\.mp4$/i.test(f.archivo) && !f.poster ? `<video class="mini" src="${esc(ver(f.archivo))}" muted playsinline preload="metadata"></video>` : `<img class="mini" src="${esc(ver(f.poster || f.archivo))}" alt=""${lazy ? ` loading="lazy"` : ""}>`;
 const slug = nombre => nombre.replace(/\.[^.]+$/, "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 30) || "foto";
 const azar = () => Math.random().toString(36).slice(2, 6).replace(/[^a-z0-9]/g, "x").padEnd(4, "0");
 
@@ -251,6 +340,23 @@ async function achicar(file){
   return {blob, vertical: img.naturalHeight / img.naturalWidth >= 1.5};
 }
 
+// portada de un video: un cuadro del primer segundo, en JPEG
+async function portada(file){
+  const url = URL.createObjectURL(file), v = document.createElement("video");
+  v.muted = true; v.playsInline = true; v.preload = "auto"; v.src = url;
+  try{
+    await new Promise((ok, mal) => { v.onloadeddata = ok; v.onerror = mal; setTimeout(mal, 8000); });
+    v.currentTime = Math.min(1, (v.duration || 2) / 2);
+    await new Promise((ok, mal) => { v.onseeked = ok; setTimeout(mal, 8000); });
+    const k = Math.min(1, 1080 / Math.max(v.videoWidth, v.videoHeight)), c = document.createElement("canvas");
+    c.width = Math.round(v.videoWidth * k); c.height = Math.round(v.videoHeight * k);
+    c.getContext("2d").drawImage(v, 0, 0, c.width, c.height);
+    const blob = await new Promise(ok => c.toBlob(ok, "image/jpeg", 0.85));
+    if(!blob) throw new Error("portada");
+    return blob;
+  }finally{ URL.revokeObjectURL(url); }
+}
+
 const aBase64 = blob => new Promise((ok, mal) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(",")[1]); r.onerror = mal; r.readAsDataURL(blob); });
 
 // ---------- fotos de la semana ----------
@@ -259,11 +365,12 @@ function pintarSemana(){
   $("#se-titulo").value = semana.titulo || "";
   $("#se-texto").value = semana.texto || "";
   $("#se-desde").value = semana.desde || "";
+  $("#se-hasta").value = hastaAInput(semana.hasta);
   $("#se-lista").innerHTML = facil && !semana.fotos.some(seVe) ? vacioFacil(semana.fotos.length, "Agregar fotos") : semana.fotos.length ? semana.fotos.map((f, i) => !seVe(f) ? "" : `
     <article class="item" data-i="${i}">
-      <img class="mini" src="${esc(ver(f.archivo))}" alt="">
+      ${miniHTML(f)}
       <div>
-        <span class="num">${facil ? "Foto nueva" : `Foto ${i + 1}`}</span>${pendientes.has(f.archivo) && !facil ? `<span class="nuevo">Nueva</span>` : ""}
+        <span class="num">${facil ? (/\.mp4$/i.test(f.archivo) ? "Video nuevo" : "Foto nueva") : `${/\.mp4$/i.test(f.archivo) ? "Video" : "Foto"} ${i + 1}`}</span>${pendientes.has(f.archivo) && !facil ? `<span class="nuevo">Nueva</span>` : ""}
         <textarea data-campo="texto" placeholder="Texto que va debajo de la foto (opcional)">${esc(f.texto)}</textarea>
         <div class="acciones">
           <button type="button" data-mover="-1" aria-label="Subir" ${i ? "" : "disabled"}>↑</button>
@@ -281,15 +388,16 @@ function pintarLineas(){
   if(!lineas[linea]) linea = 0;
   $("#li-destino").innerHTML = lineas.map((l, i) => `<option value="${i}">${esc(l.nombre)} (${l.fotos.length})</option>`).join("") + `<option value="nuevo">+ Nueva línea…</option>`;
   $("#li-destino").value = lineas.length ? linea : "nuevo";
-  $("#li-datos").hidden = $("#li-fotos").hidden = !lineas.length;
+  $("#li-datos").hidden = $("#li-fotos").hidden = $("#li-vence").hidden = !lineas.length;
   if(!lineas.length) return;
   $("#li-nombre").value = lineas[linea].nombre;
+  $("#li-hasta").value = hastaAInput(lineas[linea].hasta);
   const fs = fotosLinea();
   $("#li-lista").innerHTML = facil && !fs.some(seVe) ? vacioFacil(fs.length, "Agregar fotos") : fs.length ? fs.map((f, i) => !seVe(f) ? "" : `
     <article class="item" data-i="${i}">
-      <img class="mini" src="${esc(ver(f.poster || f.archivo))}" alt="" loading="lazy">
+      ${miniHTML(f, true)}
       <div>
-        <span class="num">${facil ? "Placa nueva" : `${/\.mp4$/i.test(f.archivo) ? "Video" : "Foto"} ${i + 1}`}</span>${f.para ? ` <span class="nuevo">${esc(f.para)}</span>` : ""}${pendientes.has(f.archivo) && !facil ? `<span class="nuevo">Nueva</span>` : ""}
+        <span class="num">${facil ? (/\.mp4$/i.test(f.archivo) ? "Video nuevo" : "Placa nueva") : `${/\.mp4$/i.test(f.archivo) ? "Video" : "Foto"} ${i + 1}`}</span>${f.para ? ` <span class="nuevo">${esc(f.para)}</span>` : ""}${pendientes.has(f.archivo) && !facil ? `<span class="nuevo">Nueva</span>` : ""}
         <textarea data-campo="texto" placeholder="Producto · presentación · precio (ej.: Difusor Lavanda · 250 ml $39.299)"${facil && !(f.texto || "").trim() ? ` class="falta"` : ""}>${esc(f.texto)}</textarea>
         <div class="acciones">
           <button type="button" data-mover="-1" aria-label="Subir" ${i ? "" : "disabled"}>↑</button>
@@ -312,7 +420,8 @@ function pintarPosteos(){
   $("#po-destino").innerHTML = `<optgroup label="Lanzamientos del ciclo">${posteos.ciclo.grupos.map((g, i) => opcion("g" + i, g)).join("")}<option value="nuevo">+ Nuevo lanzamiento…</option></optgroup>` +
     `<optgroup label="Por línea">${posteos.lineas.map((l, i) => opcion("l" + i, l)).join("")}</optgroup>`;
   $("#po-destino").value = destino;
-  $("#po-ciclo").hidden = destino[0] !== "g";
+  $("#po-ciclo").hidden = $("#po-vence").hidden = destino[0] !== "g";
+  if(destino[0] === "g") $("#po-hasta").value = hastaAInput(posteos.ciclo.grupos[+destino.slice(1)].hasta);
   if(destino[0] === "g") $("#po-grupo").value = posteos.ciclo.grupos[+destino.slice(1)].nombre || "";
   $("#po-titulo").value = posteos.ciclo.titulo || "";
   $("#po-vigencia").value = posteos.ciclo.vigencia || "";
@@ -345,7 +454,7 @@ function conectarLista(sel, que, lista, pintar){
     const b = e.target.closest("button"), it = e.target.closest(".item"); if(!b || !it) return;
     const l = lista(), i = +it.dataset.i;
     if(b.dataset.mover){ const j = i + +b.dataset.mover; [l[i], l[j]] = [l[j], l[i]]; }
-    else if("quitar" in b.dataset){ if(!confirm("¿Quitar esta de la lista?")) return; const [fuera] = l.splice(i, 1); pendientes.delete(fuera.archivo); }
+    else if("quitar" in b.dataset){ if(!confirm("¿Quitar esta de la lista?")) return; const [fuera] = l.splice(i, 1); pendientes.delete(fuera.archivo); if(fuera.poster) pendientes.delete(fuera.poster); }
     else return;
     marcar(que); pintar();
   });
@@ -355,11 +464,17 @@ async function sumar(files, que){
   for(const file of files){
     try{
       if(/^video\//.test(file.type)){
-        if(que !== "posteos") continue;
+        if(!/mp4$/i.test(file.type) && !/\.mp4$/i.test(file.name)){ alert(`«${file.name}» no es un video .mp4. Guardalo como MP4 (o mandalo por WhatsApp y descargalo) y probá de nuevo.`); continue; }
         if(file.size > MAX_VIDEO){ alert(`«${file.name}» pesa más de 20 MB. Achicalo antes de subirlo.`); continue; }
-        const ruta = `fotos/posteos/reel-${slug(file.name)}-${azar()}.mp4`;
-        pendientes.set(ruta, {blob: file, url: URL.createObjectURL(file)});
-        listaPosteos().push({archivo: ruta, formato: "reel"});
+        const nombre = slug(file.name) + "-" + azar();
+        const base = que === "semana" ? `fotos/semana/${hoy()}-${nombre}` : que === "lineas" ? `fotos/lineas/${slug(lineas[linea].nombre).replace(/^linea-/, "") || "linea"}/${nombre}` : `fotos/posteos/reel-${nombre}`;
+        pendientes.set(base + ".mp4", {blob: file, url: URL.createObjectURL(file)});
+        if(que === "posteos") listaPosteos().push({archivo: base + ".mp4", formato: "reel"});
+        else{
+          const o = {archivo: base + ".mp4", texto: ""};
+          try{ const pb = await portada(file); pendientes.set(base + ".jpg", {blob: pb, url: URL.createObjectURL(pb)}); o.poster = base + ".jpg"; }catch(e){}
+          (que === "semana" ? semana.fotos : fotosLinea()).push(o);
+        }
       }else{
         const {blob, vertical} = await achicar(file);
         const ruta = que === "semana" ? `fotos/semana/${hoy()}-${slug(file.name)}-${azar()}.jpg`
@@ -379,22 +494,29 @@ async function sumar(files, que){
 // ---------- publicar ----------
 async function publicar(){
   const sinTexto = lineas.flatMap(l => l.fotos).filter(f => pendientes.has(f.archivo) && !(f.texto || "").trim()).length;
+  if(cambios.calendario){
+    const mal = calendario.findIndex(e => !(e.titulo || "").trim() || !e.fecha || (e.link && !/^https:\/\/\S+$/.test(e.link)));
+    if(mal >= 0){ ir("calendario"); alert(`Revisá la fecha ${mal + 1} del calendario: le falta el título o la fecha, o el link no empieza con https://`); return; }
+  }
   if(sinTexto && !confirm(`${sinTexto === 1 ? "Hay 1 placa nueva" : `Hay ${sinTexto} placas nuevas`} sin texto (producto y precio). ¿Publicar igual?`)) return;
   const boton = $("#publicar"); boton.disabled = true; avisar("Publicando… no cierres la página.");
   try{
-    const usadas = [...semana.fotos, ...lineas.flatMap(l => l.fotos), ...posteos.ciclo.grupos.flatMap(g => g.posteos), ...posteos.lineas.flatMap(l => l.posteos)].map(f => f.archivo);
+    const usadas = [...semana.fotos, ...lineas.flatMap(l => l.fotos), ...posteos.ciclo.grupos.flatMap(g => g.posteos), ...posteos.lineas.flatMap(l => l.posteos)].flatMap(f => [f.archivo, f.poster])
+      .concat(Object.values(avisos).map(a => a && a.imagen));
     const archivos = [];
     for(const [ruta, p] of pendientes) if(usadas.includes(ruta)) archivos.push({ruta, base64: await aBase64(p.blob)});
-    const cuerpo = {archivos};
+    const cuerpo = {archivos, resumen: resumen()};
     if(cambios.semana) cuerpo.semana = semana;
     if(cambios.posteos) cuerpo.posteos = posteos;
     if(cambios.lineas) cuerpo.lineas = lineas;
+    if(cambios.avisos) cuerpo.avisos = avisos;
+    if(cambios.calendario) cuerpo.calendario = calendario;
     const r = await fetch("api/guardar", {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify(cuerpo), credentials: "same-origin"});
     const res = await r.json().catch(() => ({error: "Tu sesión venció. Recargá la página para volver a entrar (lo que no publicaste se pierde)."}));
     if(!r.ok || !res.ok) throw new Error(res.error || "No se pudo publicar.");
     for(const [ruta, p] of pendientes) locales.set(ruta, p.url);
-    pendientes.clear(); cambios.semana = cambios.posteos = cambios.lineas = false;
-    pintarSemana(); pintarLineas(); pintarPosteos();
+    pendientes.clear(); for(const k in cambios) cambios[k] = false; $("#ver-previa").hidden = true;
+    pintarSemana(); pintarLineas(); pintarPosteos(); pintarAvisos(); pintarCalendario();
     avisar("¡Listo! En un minuto está en la página. 🌿", "ok"); $("#otra").hidden = false;
   }catch(e){
     boton.disabled = false; avisar(e.message, "error");
@@ -414,15 +536,20 @@ async function arrancar(){
   if(!r || !r.ok){ $("#mensaje").textContent = res.error || "No se pudo abrir el panel."; $("#quien").textContent = "Solo para administradoras autorizadas."; return; }
   try{ localStorage.setItem("admin-biogreen", "1"); }catch(e){}
   semana = leerJS(res.semana, "SEMANA") || {};
-  semana = {mostrar: semana.mostrar !== false, titulo: semana.titulo || "", texto: semana.texto || "", desde: semana.desde || "", fotos: semana.fotos || []};
+  semana = {mostrar: semana.mostrar !== false, titulo: semana.titulo || "", texto: semana.texto || "", desde: semana.desde || "", ...(semana.hasta ? {hasta: semana.hasta} : {}), fotos: semana.fotos || []};
   posteos = leerJS(res.posteos, "POSTEOS") || {};
   const ciclo = posteos.ciclo || {};
   // formato viejo (una sola lista en el ciclo): pasa a ser un lanzamiento, igual que como lo muestra la página
   posteos = {ciclo: {titulo: ciclo.titulo || "", vigencia: ciclo.vigencia || "", grupos: ciclo.grupos || (ciclo.posteos && ciclo.posteos.length ? [{nombre: "Posteos", posteos: ciclo.posteos}] : [])}, lineas: posteos.lineas || []};
   lineas = (leerJS(res.lineas || "", "LINEAS") || []).map(l => ({nombre: l.nombre || "", ...(l.hasta ? {hasta: l.hasta} : {}), fotos: l.fotos || []}));
+  const w = {}; try{ new Function("window", res.aviso || "")(w); }catch(e){}
+  avisos = {aviso: w.AVISO || null, oferta: w.OFERTA || null, guia: w.GUIA || null, anuncio: w.ANUNCIO || {mostrar: false, texto: ""}};
+  calendario = (leerJS(res.calendario || "", "CALENDARIO") || []).map(e => ({...e}));
+  principal = !!res.principal; $("#ir-usuarias").hidden = !principal;
+  for(const k in cambios) cambios[k] = false; pendientes.clear();
   $("#quien").textContent = "Entraste como " + res.email; $("#sesion-acc").hidden = false; $("#ingreso").hidden = $("#nueva-clave").hidden = true;
   $("#mensaje").hidden = true;
-  pintarSemana(); pintarLineas(); pintarPosteos(); ir("inicio");
+  pintarSemana(); pintarLineas(); pintarPosteos(); pintarAvisos(); pintarCalendario(); ir("inicio");
 }
 
 // ---------- ingreso con usuario y contraseña ----------
@@ -482,7 +609,7 @@ arrancar();
 
 const verEditor = ed => {
   document.querySelectorAll(".pestanas button").forEach(x => x.setAttribute("aria-pressed", x.dataset.ed === ed));
-  for(const e of ["semana", "lineas", "posteos"]) $("#ed-" + e).hidden = e !== ed;
+  for(const e of ["semana", "lineas", "posteos", "avisos", "calendario"]) $("#ed-" + e).hidden = e !== ed;
 };
 document.querySelectorAll(".pestanas button").forEach(b => b.onclick = () => verEditor(b.dataset.ed));
 
@@ -495,13 +622,21 @@ const GRUPOS_LINEAS = [
   ["🤝 Promos, Navidad y equipo", /.*/]
 ];
 const opcionHTML = (valor, nombre, n, unidad) => `<button type="button" class="opcion chica" data-valor="${valor}"><span><b>${esc(nombre)}</b></span><span class="cant">${n} ${unidad}</span></button>`;
-function pantalla(id){ for(const x of ["asistente", "elegir", "panel"]) $("#" + x).hidden = x !== id; scrollTo(0, 0); }
+function pantalla(id){ for(const x of ["asistente", "elegir", "panel", "historial", "usuarias"]) $("#" + x).hidden = x !== id; scrollTo(0, 0); }
 function ir(a){
   facil = a !== "editar"; document.body.classList.toggle("facil", facil);
   $("#barra").hidden = !(a === "editar" || hayCambios()); $("#otra").hidden = true;
   if(!hayCambios()) avisar("No hay cambios sin publicar.");
   if(a === "inicio") return pantalla("asistente");
   if(a === "editar"){ $("#paso").hidden = true; pintarSemana(); pintarLineas(); pintarPosteos(); verEditor("lineas"); return pantalla("panel"); }
+  if(a === "avisos" || a === "calendario"){
+    facil = false; document.body.classList.remove("facil");
+    paso(a === "avisos" ? `📣 <b>Carteles y avisos</b><br>Prendé o apagá cada cartel, cambiá el texto o la imagen y elegí hasta cuándo se muestra.`
+      : `📅 <b>Calendario</b><br>Cargá la fecha, la hora y el título. Si es por Zoom o Meet, pegá el link.`);
+    a === "avisos" ? pintarAvisos() : pintarCalendario(); verEditor(a); pantalla("panel"); $("#barra").hidden = false; return;
+  }
+  if(a === "historial"){ $("#barra").hidden = true; pantalla("historial"); return cargarHistorial(); }
+  if(a === "usuarias"){ $("#barra").hidden = true; pantalla("usuarias"); return cargarUsuarias(); }
   if(a === "semana"){
     paso(`🗓️ <b>Fotos de la semana</b><br>Elegí las fotos y, si querés, escribí un texto debajo de cada una.`);
     pintarSemana(); verEditor("semana"); pantalla("panel"); $("#barra").hidden = false; $("#se-sumar").click(); return;
@@ -582,6 +717,211 @@ $("#po-vigencia").oninput = e => { posteos.ciclo.vigencia = e.target.value; marc
 $("#po-sumar").onchange = e => { sumar([...e.target.files], "posteos"); e.target.value = ""; };
 conectarLista("#se-lista", "semana", () => semana.fotos, pintarSemana);
 conectarLista("#po-lista", "posteos", listaPosteos, pintarPosteos);
+// ---------- «hasta cuándo se muestra» ----------
+function ponerHasta(id, v){
+  const o = id === "se-hasta" ? semana : id === "li-hasta" ? lineas[linea] : posteos.ciclo.grupos[+destino.slice(1)];
+  if(!o) return;
+  if(v && vencido(v) && !confirm("Esa fecha ya pasó: se va a sacar de la página apenas publiques. ¿Seguro?")){ $("#" + id).value = hastaAInput(o.hasta); return; }
+  if(v) o.hasta = v; else delete o.hasta;
+  marcar(id === "se-hasta" ? "semana" : id === "li-hasta" ? "lineas" : "posteos");
+}
+for(const id of ["se-hasta", "li-hasta", "po-hasta"]) $("#" + id).onchange = e => ponerHasta(id, inputAHasta(e.target.value));
+document.querySelectorAll("[data-sin]").forEach(b => b.onclick = () => { $("#" + b.dataset.sin).value = ""; ponerHasta(b.dataset.sin, ""); });
+
+// ---------- resumen para el historial ----------
+function resumen(){
+  const nuevas = l => l.filter(f => pendientes.has(f.archivo)).length, partes = [];
+  if(cambios.lineas){
+    const con = lineas.map(l => [l.nombre, nuevas(l.fotos)]).filter(([, n]) => n);
+    partes.push(con.length ? "Placas: " + con.map(([n, k]) => `${n} (+${k})`).join(", ") : "Placas por línea");
+  }
+  if(cambios.semana){ const n = nuevas(semana.fotos); partes.push("Fotos de la semana" + (n ? ` (+${n})` : "")); }
+  if(cambios.posteos){ const n = nuevas([...posteos.ciclo.grupos.flatMap(g => g.posteos), ...posteos.lineas.flatMap(l => l.posteos)]); partes.push("Posteos" + (n ? ` (+${n})` : "")); }
+  if(cambios.avisos) partes.push("Carteles y avisos");
+  if(cambios.calendario) partes.push("Calendario");
+  return partes.join("; ");
+}
+
+// ---------- vista previa: abre la página con los cambios sin publicar ----------
+$("#ver-previa").onclick = () => {
+  const mapa = o => JSON.parse(JSON.stringify(o), (k, v) => typeof v === "string" && (pendientes.has(v) || locales.has(v)) ? ver(v) : v);
+  const L = mapa(lineas), hoyS = hoy();
+  lineas.forEach((l, i) => l.fotos.forEach((f, j) => { if(pendientes.has(f.archivo)) L[i].fotos[j].alta = hoyS; }));
+  window.VISTA_PREVIA = {SEMANA: mapa(semana), LINEAS: L, POSTEOS: mapa(posteos), CALENDARIO: calendario,
+    ...(avisos.aviso ? {AVISO: mapa(avisos.aviso)} : {}), ...(avisos.oferta ? {OFERTA: mapa(avisos.oferta)} : {}), ...(avisos.guia ? {GUIA: avisos.guia} : {}), ANUNCIO: avisos.anuncio};
+  const ed = document.querySelector(".pestanas [aria-pressed=true]")?.dataset.ed;
+  const hash = $("#panel").hidden ? "" : {semana: "#fotos", lineas: "#fotos", posteos: "#posteos", calendario: "#calendario"}[ed] || "";
+  try{ localStorage.setItem("vista-previa", JSON.stringify({t: Date.now(), datos: window.VISTA_PREVIA})); }catch(e){}
+  window.open("../?vista-previa=1" + hash, "vista-previa");
+};
+
+// ---------- carteles y avisos (aviso.js) ----------
+const DESTINOS = [["#fotos|sec-semana", "Fotos de la semana"], ["#fotos|", "Fotos para estados"], ["#posteos|", "Posteos"], ["#calendario|", "Calendario"], ["#desafios|", "Desafíos"], ["#catalogo|", "Catálogo"]];
+function campo(a, k, nombre, valor, tipo = "text", extra = ""){
+  const id = `av-${a}-${k}`;
+  return `<label class="campo" for="${id}">${nombre}</label>` + (tipo === "textarea"
+    ? `<textarea id="${id}" data-a="${a}" data-k="${k}" rows="2"${extra}>${esc(valor)}</textarea>`
+    : `<input type="${tipo}" id="${id}" data-a="${a}" data-k="${k}" value="${esc(valor)}"${extra}>`);
+}
+const venceHTML = (a, h) => `<div class="vence" style="margin-top:12px"><label for="av-${a}-hasta">⏰ Se muestra hasta el</label><input type="date" id="av-${a}-hasta" data-a="${a}" data-k="hasta" value="${hastaAInput(h)}"><button type="button" class="sin" data-a="${a}" data-sinav>Sin fecha</button>${vencido(h) ? `<small>⚠️ Esa fecha ya pasó: hoy no se ve en la página.</small>` : ""}</div>`;
+const imgHTML = (a, ruta) => `<div class="img-cartel">${ruta ? `<img src="${esc(ver(ruta))}" alt="">` : ""}<label class="agregar">${ruta ? "Cambiar imagen" : "+ Poner imagen"}<input type="file" accept="image/*" data-a="${a}" data-img></label></div>`;
+const prendido = (a, o, texto) => `<label class="interruptor"><input type="checkbox" data-a="${a}" data-k="mostrar" ${o.mostrar !== false ? "checked" : ""}> ${texto}</label>`;
+function pintarAvisos(){
+  if(!avisos) return;
+  const {aviso: A, oferta: O, guia: G, anuncio: N} = avisos, t = [];
+  t.push(`<div class="tarjeta cartel${N.mostrar !== false && N.texto ? "" : " apagado"}"><h2>📣 Mensaje corto arriba</h2><p class="que">Una frase en amarillo arriba de todo. Por ejemplo: «El cierre de pedidos es el jueves a las 12».</p>
+    ${prendido("anuncio", N, "Mostrarlo")}${campo("anuncio", "texto", "Mensaje", N.texto || "", "text", ` maxlength="200"`)}${venceHTML("anuncio", N.hasta)}</div>`);
+  if(O) t.push(`<div class="tarjeta cartel${O.mostrar !== false ? "" : " apagado"}"><h2>🟢 Ofertas de la semana</h2><p class="que">Tarjeta verde del inicio que lleva a una línea de fotos.</p>
+    ${prendido("oferta", O, "Mostrarla")}${campo("oferta", "etiqueta", "Etiqueta chiquita", O.etiqueta || "")}${campo("oferta", "titulo", "Título", O.titulo || "")}${campo("oferta", "texto", "Texto", O.texto || "", "textarea")}
+    ${campo("oferta", "boton", "Texto del botón", O.boton || "")}
+    <label class="campo" for="av-oferta-linea">Al tocarla, abre la línea</label><select id="av-oferta-linea" data-a="oferta" data-k="linea">${lineas.map(l => `<option ${l.nombre === O.linea ? "selected" : ""}>${esc(l.nombre)}</option>`).join("")}${lineas.some(l => l.nombre === O.linea) ? "" : `<option selected>${esc(O.linea || "")}</option>`}</select>
+    <label class="interruptor" style="margin-top:12px"><input type="checkbox" data-a="oferta" data-k="ventana" ${O.ventana ? "checked" : ""}> También como ventana al abrir la página</label>
+    ${imgHTML("oferta", O.imagen)}${venceHTML("oferta", O.hasta)}</div>`);
+  if(A){
+    const dest = A.boton ? `${A.boton.ir || ""}|${A.boton.abrir || ""}` : "";
+    t.push(`<div class="tarjeta cartel${A.mostrar !== false ? "" : " apagado"}"><h2>⭐ Cartel destacado</h2><p class="que">Tarjeta amarilla del inicio. También sale como ventana al abrir la página.</p>
+    ${prendido("aviso", A, "Mostrarlo")}${campo("aviso", "etiqueta", "Etiqueta chiquita", A.etiqueta || "")}${campo("aviso", "titulo", "Título", A.titulo || "")}${campo("aviso", "texto", "Texto", A.texto || "", "textarea")}
+    <label class="campo" for="av-aviso-dest">El botón</label><select id="av-aviso-dest" data-a="aviso" data-k="destino"><option value="">Compartir la imagen</option>${DESTINOS.map(([v, n]) => `<option value="${v}" ${v === dest || v === dest + "" ? "selected" : ""}>Lleva a: ${n}</option>`).join("")}</select>
+    ${A.boton ? campo("aviso", "botonTexto", "Texto del botón", A.boton.texto || "") : ""}
+    <label class="campo" for="av-aviso-cada">La ventana sale</label><select id="av-aviso-cada" data-a="aviso" data-k="cada"><option value="dia" ${A.cada !== "semana" ? "selected" : ""}>Una vez por día</option><option value="semana" ${A.cada === "semana" ? "selected" : ""}>Una vez por semana</option></select>
+    ${imgHTML("aviso", A.imagen)}${venceHTML("aviso", A.hasta)}</div>`);
+  }
+  if(G) t.push(`<div class="tarjeta cartel${G.mostrar !== false ? "" : " apagado"}"><h2>📘 Guía (PDF)</h2><p class="que">Tarjeta con «Ver guía» y «Compartir guía». Para cambiar el PDF, pedíselo a Daniela.</p>
+    ${prendido("guia", G, "Mostrarla")}${campo("guia", "etiqueta", "Etiqueta chiquita", G.etiqueta || "")}${campo("guia", "titulo", "Título", G.titulo || "")}${campo("guia", "texto", "Texto", G.texto || "", "textarea")}${venceHTML("guia", G.hasta)}</div>`);
+  $("#av-lista").innerHTML = t.join("");
+}
+$("#av-lista").addEventListener("change", async e => {
+  const el = e.target, a = el.dataset.a; if(!a) return;
+  const o = avisos[a];
+  if("img" in el.dataset){
+    const file = el.files[0]; el.value = ""; if(!file) return;
+    try{ const {blob} = await achicar(file), ruta = `fotos/avisos/${hoy()}-${slug(file.name)}-${azar()}.jpg`;
+      if(o.imagen && pendientes.has(o.imagen)) pendientes.delete(o.imagen);
+      pendientes.set(ruta, {blob, url: URL.createObjectURL(blob)}); o.imagen = ruta; }
+    catch(err){ return alert(`No se pudo leer «${file.name}». Probá con otra foto.`); }
+  }else if(el.dataset.k === "mostrar") o.mostrar = el.checked;
+  else if(el.dataset.k === "ventana") o.ventana = el.checked;
+  else if(el.dataset.k === "hasta"){ const v = inputAHasta(el.value); if(v) o.hasta = v; else delete o.hasta; }
+  else if(el.dataset.k === "destino"){
+    if(!el.value) delete o.boton;
+    else{ const [ir, abrir] = el.value.split("|"); o.boton = {texto: (o.boton && o.boton.texto) || "Ver", ir, ...(abrir ? {abrir} : {})}; }
+  }else return; // los textos se guardan con «input»
+  marcar("avisos"); pintarAvisos();
+});
+$("#av-lista").addEventListener("input", e => {
+  const el = e.target, a = el.dataset.a, k = el.dataset.k; if(!a || !k || el.type === "checkbox" || el.type === "date" || el.tagName === "SELECT") return;
+  if(k === "botonTexto") avisos[a].boton.texto = el.value; else avisos[a][k] = el.value;
+  if(a === "anuncio" && k === "texto" && el.value.trim() && avisos.anuncio.mostrar === false){ // si escribe el mensaje, se prende solo
+    avisos.anuncio.mostrar = true; const c = el.closest(".cartel"); c.classList.remove("apagado"); c.querySelector("[data-k=mostrar]").checked = true; }
+  marcar("avisos");
+});
+$("#av-lista").addEventListener("click", e => { const b = e.target.closest("[data-sinav]"); if(!b) return; delete avisos[b.dataset.a].hasta; marcar("avisos"); pintarAvisos(); });
+
+// ---------- calendario (calendario.js) ----------
+const PARA = ["Todas", "Líderes", "Directoras"];
+function pintarCalendario(){
+  if(!calendario) return;
+  const pasada = e => e.fecha && e.fecha < hoy();
+  $("#ca-lista").innerHTML = calendario.length ? calendario.map((e, i) => `
+    <article class="item ev${pasada(e) ? " paso-ya" : ""}" data-i="${i}">
+      <span class="num">Fecha ${i + 1}</span>${pasada(e) ? `<span class="ya">Ya pasó</span>` : ""}
+      <div class="fila"><div><label class="campo" for="ca-f${i}">Día</label><input type="date" id="ca-f${i}" data-k="fecha" value="${esc(e.fecha || "")}"></div>
+      <div><label class="campo" for="ca-h${i}">Hora (opcional)</label><input type="time" id="ca-h${i}" data-k="hora" value="${esc(e.hora || "")}"></div></div>
+      <label class="campo" for="ca-t${i}">Título</label><input type="text" id="ca-t${i}" data-k="titulo" value="${esc(e.titulo || "")}" placeholder="Reunión de equipo por Zoom" maxlength="140">
+      <label class="campo" for="ca-d${i}">Detalle (opcional)</label><textarea id="ca-d${i}" data-k="detalle" rows="2" placeholder="De qué se trata, quién la da, qué hay que llevar…">${esc(e.detalle || "")}</textarea>
+      <label class="campo" for="ca-l${i}">Link de Zoom, Meet o más info (opcional)</label><input type="text" id="ca-l${i}" data-k="link" inputmode="url" autocapitalize="none" value="${esc(e.link || "")}" placeholder="https://…">
+      <label class="campo" for="ca-p${i}">Para</label><select id="ca-p${i}" data-k="para">${PARA.map(p => `<option ${p === (e.para || "Todas") ? "selected" : ""}>${p}</option>`).join("")}</select>
+      <div class="acciones"><button type="button" class="quitar" data-quitar>Quitar</button></div>
+    </article>`).join("") : `<p class="vacio">Todavía no hay fechas. Tocá «+ Agregar una fecha».</p>`;
+  $("#ca-limpiar").hidden = !calendario.some(pasada);
+}
+$("#ca-lista").addEventListener("input", e => {
+  const it = e.target.closest(".item"), k = e.target.dataset.k; if(!it || !k) return;
+  const ev = calendario[+it.dataset.i], v = e.target.value.trim();
+  if(v) ev[k] = k === "titulo" || k === "detalle" ? e.target.value : v; else delete ev[k];
+  marcar("calendario");
+});
+$("#ca-lista").addEventListener("change", e => { if(e.target.dataset.k === "fecha") pintarCalendario(); });
+$("#ca-lista").addEventListener("click", e => {
+  const b = e.target.closest("[data-quitar]"), it = e.target.closest(".item"); if(!b || !it) return;
+  if(!confirm("¿Quitar esta fecha del calendario?")) return;
+  calendario.splice(+it.dataset.i, 1); marcar("calendario"); pintarCalendario();
+});
+$("#ca-sumar").onclick = () => {
+  calendario.push({fecha: hoy(), titulo: "", para: "Todas"}); marcar("calendario"); pintarCalendario();
+  const t = $(`#ca-t${calendario.length - 1}`); t.scrollIntoView({block: "center"}); t.focus();
+};
+$("#ca-limpiar").onclick = () => { calendario = calendario.filter(e => !(e.fecha && e.fecha < hoy())); marcar("calendario"); pintarCalendario(); };
+
+// ---------- historial y deshacer ----------
+async function cargarHistorial(){
+  const caja = $("#hi-lista"); caja.innerHTML = `<p class="vacio">Cargando…</p>`;
+  try{
+    const r = await fetch("api/historial", {credentials: "same-origin", cache: "no-store"}), res = await r.json();
+    if(!r.ok) throw new Error(res.error || "No se pudo leer el historial.");
+    caja.innerHTML = res.cambios.map(c => {
+      const f = new Date(c.fecha).toLocaleString("es-AR", {weekday: "short", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit"});
+      return `<div class="hist"><b>${esc(c.quien)}</b><p>${esc(c.mensaje)}</p><small>${esc(f)}</small>${c.panel && !c.deshecho ? `<button type="button" data-deshacer="${c.sha}">Deshacer</button>` : ""}</div>`;
+    }).join("") || `<p class="vacio">No hay cambios.</p>`;
+  }catch(e){ caja.innerHTML = `<p class="vacio">${esc(e.message)}</p>`; }
+}
+$("#hi-lista").addEventListener("click", async e => {
+  const b = e.target.closest("[data-deshacer]"); if(!b) return;
+  if(hayCambios()) return alert("Primero publicá (o descartá) los cambios que tenés sin publicar.");
+  const fila = b.closest(".hist");
+  if(!confirm(`¿Deshacer este cambio?\n\n${fila.querySelector("p").textContent}\n\nLa página vuelve a como estaba antes.`)) return;
+  b.disabled = true; b.textContent = "Deshaciendo…";
+  try{
+    const [r, res] = await postear("deshacer", {sha: b.dataset.deshacer});
+    if(!r.ok) throw new Error(res.error || "No se pudo deshacer.");
+    await arrancar(); avisar("¡Listo! Se deshizo el cambio. En un minuto se ve en la página. 🌿", "ok"); $("#barra").hidden = false; $("#publicar").disabled = true;
+    ir("historial");
+  }catch(err){ alert(err.message); b.disabled = false; b.textContent = "Deshacer"; }
+});
+
+// ---------- administradoras (solo la principal) ----------
+async function cargarUsuarias(){
+  const caja = $("#us-lista"); caja.innerHTML = `<p class="vacio">Cargando…</p>`; $("#us-clave").hidden = true;
+  try{
+    const r = await fetch("api/usuarias", {credentials: "same-origin", cache: "no-store"}), res = await r.json();
+    if(!r.ok) throw new Error(res.error || "No se pudo leer la lista.");
+    caja.innerHTML = res.usuarias.map(u => {
+      const ult = u.ultimo ? "Último ingreso: " + new Date(u.ultimo).toLocaleDateString("es-AR", {day: "numeric", month: "long"}) : "";
+      return `<div class="us"><b>${esc(u.usuario)}${u.principal ? " ⭐" : ""}</b><small>${u.activa ? "✅ Ya eligió su contraseña" : "⏳ Todavía no entró (tiene la provisoria)"}${ult ? " · " + ult : ""}</small>
+        ${u.principal ? "" : `<div class="acc"><button type="button" data-us="resetear" data-u="${esc(u.usuario)}">Nueva contraseña</button><button type="button" class="quitar" data-us="quitar" data-u="${esc(u.usuario)}">Sacar</button></div>`}</div>`;
+    }).join("");
+  }catch(e){ caja.innerHTML = `<p class="vacio">${esc(e.message)}</p>`; }
+}
+function mostrarClave(usuario, clave, nueva){
+  const link = location.origin + "/admin/";
+  const msj = `Hola! ${nueva ? "Ya podés entrar" : "Te reseteé la contraseña del"} panel de administradoras de Biogreen 🌿\n\n${link}\nUsuario: ${usuario}\nContraseña provisoria: ${clave}\n\nAl entrar te pide que elijas una tuya.`;
+  $("#us-clave").innerHTML = `<b>${nueva ? "¡Listo! Ya la sumaste." : "Contraseña nueva lista."}</b> Pasale esto a <b>${esc(usuario)}</b> por privado. Es la única vez que se muestra:
+    <code>${esc(clave)}</code><div class="fila"><button type="button" id="us-copiar">Copiar mensaje</button><a href="https://wa.me/?text=${encodeURIComponent(msj)}" target="_blank" rel="noopener">Mandar por WhatsApp</a></div>`;
+  $("#us-clave").hidden = false; $("#us-clave").scrollIntoView({block: "center"});
+  $("#us-copiar").onclick = async () => { try{ await navigator.clipboard.writeText(msj); $("#us-copiar").textContent = "¡Copiado!"; }catch(e){ prompt("Copiá el mensaje:", msj); } };
+}
+$("#us-lista").addEventListener("click", async e => {
+  const b = e.target.closest("[data-us]"); if(!b) return;
+  const u = b.dataset.u, accion = b.dataset.us;
+  if(!confirm(accion === "quitar" ? `¿Sacar a «${u}»? Ya no va a poder entrar al panel.` : `¿Darle una contraseña provisoria nueva a «${u}»? La que usa ahora deja de funcionar.`)) return;
+  b.disabled = true;
+  const [r, res] = await postear("usuarias", {accion, usuario: u}).catch(() => [{ok: false}, {error: "No hay conexión."}]);
+  if(!r.ok){ b.disabled = false; return alert(res.error || "No se pudo."); }
+  await cargarUsuarias();
+  if(res.clave) mostrarClave(u, res.clave, false);
+});
+$("#us-sumar").onsubmit = async e => {
+  e.preventDefault(); errorEn("us-error");
+  const b = $("#us-sumar button[type=submit]"); b.disabled = true;
+  try{
+    const [r, res] = await postear("usuarias", {accion: "sumar", usuario: $("#us-usuario").value, email: $("#us-email").value});
+    if(!r.ok) return errorEn("us-error", res.error || "No se pudo sumar.");
+    $("#us-usuario").value = $("#us-email").value = "";
+    await cargarUsuarias(); mostrarClave(res.usuario, res.clave, true);
+  }catch(err){ errorEn("us-error", "No hay conexión. Probá de nuevo en un rato."); }
+  finally{ b.disabled = false; }
+};
+
 $("#publicar").onclick = publicar;
 addEventListener("beforeunload", e => { if(hayCambios()){ e.preventDefault(); e.returnValue = ""; } });
 </script>

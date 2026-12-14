@@ -5,8 +5,58 @@
    placa (para compartir; placaArriba: true la pone primera) y kit (producto del desafío).
    tipo: "incorporacion" o "ventas" → en qué pestaña aparece (si falta, va en Ventas).
    pasos: ["...", "..."] → el paso a paso de cómo participar.
-   hasta: "2026-12-09T23:59" → después de esa fecha deja de mostrarse solo (vacío = sin fin). */
+   hasta: "2026-12-09T23:59" → después de esa fecha deja de mostrarse solo (vacío = sin fin).
+   pasosTitulo: "..." → otro título para la lista de pasos. Sin niveles no muestra «Premios». */
 window.DESAFIOS = [
+  {
+    tipo: "ventas",
+    titulo: "Ciclo 4 · Todo lo que suma en ventas",
+    vigencia: "Ciclo 4",
+    hasta: "2026-12-30T23:59",
+    detalle: "Lo que presentaron en el Bioencuentro nacional para el Ciclo 4.",
+    placa: "fotos/desafios/ciclo4-todo-lo-que-suma.jpg",
+    placaArriba: true,
+    pasosTitulo: "Lo que suma este ciclo",
+    pasos: [
+      "Kit de activación durante todo el ciclo.",
+      "Premio por pasar pedido en los ciclos 2, 3 y 4, o en los ciclos 3 y 4 (lo ves en el Desafío Actividad, más abajo).",
+      "GreenWeek Navidad extendida + GreenWeek Body Splash.",
+      "2da semana: preventa PL.",
+      "3ra semana: venta PL para distris y novedades en GreenWeek."
+    ]
+  },
+  {
+    tipo: "ventas",
+    titulo: "Desafío exclusivo · Coordinadoras/es y Directoras/es",
+    para: "Coordinadoras/es y Directoras/es",
+    vigencia: "Ciclo 4",
+    hasta: "2026-12-30T23:59",
+    detalle: "Crecé +200 puntos con tu grupo y ganá una gift card.",
+    unidad: "",
+    niveles: [
+      {etiqueta: "+200 puntos", premio: "Gift card."}
+    ]
+  },
+  {
+    tipo: "ventas",
+    titulo: "Impulso Verano Tandil",
+    vigencia: "Ciclo 4",
+    hasta: "2026-12-30T23:59",
+    detalle: "¡Crecé y viajá a Tandil! El Ciclo 4 es el 2do ciclo de competencia."
+  },
+  {
+    tipo: "incorporacion",
+    titulo: "Ciclo 4 · Todo lo que suma en incorporaciones",
+    vigencia: "Ciclo 4",
+    hasta: "2026-12-30T23:59",
+    detalle: "Lo que presentaron en el Bioencuentro nacional para el Ciclo 4.",
+    placa: "fotos/desafios/ciclo4-todo-lo-que-suma.jpg",
+    pasosTitulo: "Lo que suma este ciclo",
+    pasos: [
+      "Abrazo de Suavidad: ¡Sumate a Biogreen y ganá!",
+      "Stands Biogreen: premios por área y por región (lo ves en Competencias de incorporación, más abajo)."
+    ]
+  },
   {
     tipo: "incorporacion",
     titulo: "Semana de la incorporación",

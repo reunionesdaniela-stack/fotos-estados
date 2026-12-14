@@ -1331,11 +1331,11 @@ pintar();
     <summary><span>🏆 ${esc(d.titulo)}${d.hasta && new Date(d.hasta) - new Date() < 3*864e5 ? ` <span class="pronto">⏰ Termina pronto</span>` : ""}</span><span class="cant">${esc(d.vigencia)}</span></summary>
     <div class="linea-cuerpo">
       ${d.placa && d.placaArriba ? placaHTML(d) : ""}
-      <p class="nota" style="margin:0 0 4px"><b>Para:</b> ${esc(d.para)}. ${esc(d.detalle)}</p>
-      ${d.pasos && d.pasos.length ? `<h4 class="des-sub">Cómo participar</h4><ol class="des-pasos">${d.pasos.map(p => `<li>${esc(p)}</li>`).join("")}</ol>` : ""}
+      <p class="nota" style="margin:0 0 4px">${d.para ? `<b>Para:</b> ${esc(d.para)}. ` : ""}${esc(d.detalle)}</p>
+      ${d.pasos && d.pasos.length ? `<h4 class="des-sub">${esc(d.pasosTitulo || "Cómo participar")}</h4><ol class="des-pasos">${d.pasos.map(p => `<li>${esc(p)}</li>`).join("")}</ol>` : ""}
       ${d.imagen ? `<img class="des-img" src="${esc(d.imagen)}" alt="Premio del desafío ${esc(d.titulo)}" loading="lazy">` : ""}
-      <h4 class="des-sub">Premios</h4>
-      ${nivelesHTML(d.niveles, d.unidad)}
+      ${d.niveles && d.niveles.length ? `<h4 class="des-sub">Premios</h4>
+      ${nivelesHTML(d.niveles, d.unidad)}` : ""}
       ${d.kit ? `<div class="des-kit">
         <img src="${esc(d.kit.imagen)}" alt="${esc(d.kit.titulo)}" loading="lazy">
         <h4>🎁 ${esc(d.kit.titulo)}</h4>

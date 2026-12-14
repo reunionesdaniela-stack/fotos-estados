@@ -843,6 +843,26 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
     <div class="cab"><h1>Incorporaciones</h1><p class="sub">Cómo sumar gente nueva a tu equipo, paso a paso.</p></div>
     <div class="frase-oro"><span>🌿</span><p><b>Invitás a conocer, no a convencer.</b> Si la persona prueba un producto y le gusta, la mitad del trabajo ya está hecho.</p></div>
 
+    <details class="linea foco-ciclo">
+      <summary><span>🎯 Foco del ciclo</span><span class="cant">Bioencuentro</span></summary>
+      <div class="linea-cuerpo">
+        <div class="checklist" id="foco-check">
+          <p class="nota" style="margin:0">Las metas de cada ciclo para líderes, coordinadoras y directoras. Tildá las que vas cumpliendo: queda guardado en tu celular.</p>
+          <div class="progreso"><span></span></div>
+          <p class="cuenta"></p>
+          <label><input type="checkbox" data-tarea="incorporar"><span><b>Incorporar:</b> +2/3 personales por cada líder, coordinadora y directora. Nuevas distribuidoras, personales y del equipo.</span></label>
+          <label><input type="checkbox" data-tarea="reincorporar"><span><b>Reincorporar:</b> +2/3 personales, con atención en las bajas parciales de 7 a 17 ciclos.</span></label>
+          <label><input type="checkbox" data-tarea="activas"><span><b>Activas:</b> de cada 10 inactivas de 1 a 6 ciclos, recuperar 7. Aprovechá todos los días del ciclo para hacer pedidos propios o BTI.</span></label>
+          <label><input type="checkbox" data-tarea="bti"><span><b>Cuentas BTI:</b> crecer hasta lograr el doble de equipo con 50% BTI. Expansión geográfica, con nuevas y establecidas.</span></label>
+          <p class="listo">¡Foco del ciclo cumplido! 🌿</p>
+          <button type="button" class="reiniciar" id="foco-reiniciar">Empezar de nuevo el próximo ciclo</button>
+        </div>
+        <article class="foto"><span class="num">Placa del Bioencuentro · Foco ciclo a ciclo</span>
+          <img src="fotos/desafios/foco-ciclo-a-ciclo.jpg" alt="Placa Foco ciclo a ciclo del Bioencuentro" loading="lazy">
+          <button class="compartir" id="foco-compartir">COMPARTIR</button><div class="aviso" id="aviso-foco" role="status"></div></article>
+      </div>
+    </details>
+
     <h2 class="titulo-sec">La guía, paso a paso</h2>
     <p class="sub">Tocá cada parte para abrirla.</p>
     <div class="guia">
@@ -1256,6 +1276,21 @@ document.querySelectorAll("[data-copiar]").forEach(b => b.onclick = async () => 
     $("#si-check").classList.toggle("completo", n === tareas.length); };
   const guardar = () => { try{ localStorage.setItem("despues-del-si", JSON.stringify(hechas)); }catch(e){} };
   tareas.forEach(t => { t.checked = !!hechas[t.dataset.tarea]; t.onchange = () => { hechas[t.dataset.tarea] = t.checked; guardar(); progreso(); }; });
+  { // foco del ciclo: checklist que se guarda en el celular
+    const ts = document.querySelectorAll("#foco-check [data-tarea]");
+    let h = {};
+    try{ h = JSON.parse(localStorage.getItem("foco-ciclo") || "{}"); }catch(e){}
+    const prog = () => { const n = [...ts].filter(t => t.checked).length;
+      $("#foco-check .progreso span").style.width = (n / ts.length * 100) + "%";
+      $("#foco-check .cuenta").textContent = n + " de " + ts.length + " cumplidas";
+      $("#foco-check").classList.toggle("completo", n === ts.length); };
+    const guardar = () => { try{ localStorage.setItem("foco-ciclo", JSON.stringify(h)); }catch(e){} };
+    ts.forEach(t => { t.checked = !!h[t.dataset.tarea]; t.onchange = () => { h[t.dataset.tarea] = t.checked; guardar(); prog(); }; });
+    $("#foco-reiniciar").onclick = () => { h = {}; ts.forEach(t => t.checked = false); guardar(); prog(); };
+    prog();
+    const b = $("#foco-compartir"); b.innerHTML = ICONO + "COMPARTIR";
+    b.onclick = () => compartir(["fotos/desafios/foco-ciclo-a-ciclo.jpg"], $("#aviso-foco"));
+  }
   $("#si-reiniciar").onclick = () => { hechas = {}; tareas.forEach(t => t.checked = false); guardar(); progreso(); };
   progreso();
 

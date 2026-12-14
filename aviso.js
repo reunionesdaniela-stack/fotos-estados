@@ -39,3 +39,11 @@ window.GUIA = {
   tapa: "guias/guia-regalos-navidad-2026-tapa.jpg",
   hasta: "2026-12-26T00:00"
 };
+
+/* Aviso corto arriba de todo en el inicio (cartel amarillo). Para sacarlo: mostrar: false.
+   Se oculta solo después de «hasta». */
+window.ANUNCIO = {
+  mostrar: true,
+  texto: "Estamos en Ciclo 4, último ciclo del catálogo actual. Cierre oficial: 30/12.",
+  hasta: "2026-12-31T00:00"
+};

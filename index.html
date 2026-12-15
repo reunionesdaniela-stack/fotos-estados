@@ -773,9 +773,59 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
       <div class="foto des-placa"><span class="num">Video · Especial Navidad: 10 regalos resueltos</span>
         <video class="tutorial" src="videos/especial-navidad-10-regalos.mp4" poster="videos/especial-navidad-10-regalos.jpg" controls playsinline preload="none"></video>
         <div style="height:12px"></div>
-        <button class="compartir" data-src="videos/especial-navidad-10-regalos.mp4" data-aviso="est-video"><span class="ico-compartir"></span>COMPARTIR</button>
+        <button class="compartir" data-src="videos/especial-navidad-10-regalos.mp4" data-aviso="est-video">COMPARTIR</button>
         <div class="aviso" id="aviso-est-video" role="status"></div>
       </div>
+      <details class="linea" open>
+        <summary><span>🌿 Recomendados de la semana</span><span class="cant">4 productos</span></summary>
+        <div class="linea-cuerpo">
+          <div class="foto des-placa"><span class="num">La placa de los 4</span>
+            <img src="fotos/estrategias/recomendados-semana.jpg" alt="La placa de los 4" loading="lazy">
+            <div style="height:12px"></div>
+            <button class="compartir" data-src="fotos/estrategias/recomendados-semana.jpg" data-aviso="est-reco">COMPARTIR</button>
+            <div class="aviso" id="aviso-est-reco" role="status"></div>
+          </div>
+          <div class="msjs"><div class="msj"><small>Texto para acompañar</small><p style="white-space:pre-line">🌿✨RECOMENDADOS DE LA SEMANA‼✨
+4 productos con propósito para perfumar y disfrutar cada espacio de una manera especial. 💚
+
+🚗 Tu auto
+🏡 Tu hogar
+🌸 Tus ambientes
+🍃 Tu bienestar
+
+¡Pequeños detalles que hacen más agradables nuestros días!
+Tenés tu favorito? 😍
+¡Consultame y te cuento! 
+CONSULTA X LAS PROMOS COMPRANDO MAS DE 2 PRODUCTOS 💚</p><button type="button" data-copiar>COPIAR</button></div></div>
+          <h4 class="des-sub">Para compartir de a uno</h4>
+          <div class="foto des-placa"><span class="num">Aromatizante de Automóvil Pomelo y Neroli 100 ml · $9.699</span>
+            <img src="fotos/estrategias/auto-pomelo-neroli-100.jpg" alt="Aromatizante de Automóvil Pomelo y Neroli 100 ml · $9.699" loading="lazy">
+            <div style="height:12px"></div>
+            <button class="compartir" data-src="fotos/estrategias/auto-pomelo-neroli-100.jpg" data-aviso="est-p1">COMPARTIR</button>
+            <div class="aviso" id="aviso-est-p1" role="status"></div>
+          </div>
+          <div class="foto des-placa"><span class="num">Aromatizante de Ambientes Capullos de Lino 500 ml · $20.999 · gatillo $999</span>
+            <img src="fotos/estrategias/capullos-de-lino-500.jpg" alt="Aromatizante de Ambientes Capullos de Lino 500 ml · $20.999 · gatillo $999" loading="lazy">
+            <div style="height:12px"></div>
+            <button class="compartir" data-src="fotos/estrategias/capullos-de-lino-500.jpg" data-aviso="est-p2">COMPARTIR</button>
+            <div class="aviso" id="aviso-est-p2" role="status"></div>
+          </div>
+          <div class="foto des-placa"><span class="num">Aromatizante de Ambientes 30 Años 330 ml · $22.899 · incluye gatillo</span>
+            <img src="fotos/estrategias/aromatizante-30-anos-330.jpg" alt="Aromatizante de Ambientes 30 Años 330 ml · $22.899 · incluye gatillo" loading="lazy">
+            <div style="height:12px"></div>
+            <button class="compartir" data-src="fotos/estrategias/aromatizante-30-anos-330.jpg" data-aviso="est-p3">COMPARTIR</button>
+            <div class="aviso" id="aviso-est-p3" role="status"></div>
+          </div>
+          <div class="foto des-placa"><span class="num">Tea Tree Blend de Aceites Esenciales 10 ml · $28.799</span>
+            <img src="fotos/estrategias/tea-tree-blend.jpg" alt="Tea Tree Blend de Aceites Esenciales 10 ml · $28.799" loading="lazy">
+            <div style="height:12px"></div>
+            <button class="compartir" data-src="fotos/estrategias/tea-tree-blend.jpg" data-aviso="est-p4">COMPARTIR</button>
+            <div class="aviso" id="aviso-est-p4" role="status"></div>
+          </div>
+          <button class="compartir" data-srcs="fotos/estrategias/auto-pomelo-neroli-100.jpg,fotos/estrategias/capullos-de-lino-500.jpg,fotos/estrategias/aromatizante-30-anos-330.jpg,fotos/estrategias/tea-tree-blend.jpg" data-aviso="est-los4">COMPARTIR LOS 4</button>
+          <div class="aviso" id="aviso-est-los4" role="status"></div>
+        </div>
+      </details>
       <details class="linea" open>
         <summary><span>🛍️ Qué hacer para vender más</span><span class="cant">Ciclo 4</span></summary>
         <div class="linea-cuerpo">
@@ -1871,9 +1921,10 @@ document.querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick =
     tabs.forEach(o => o.setAttribute("aria-selected", o === b ? "true" : "false"));
     document.querySelectorAll("[data-est-panel]").forEach(p => p.hidden = p.dataset.estPanel !== b.dataset.estTab);
   });
-  document.querySelectorAll("#v-estrategias button.compartir[data-src]").forEach(b => {
-    b.innerHTML = ICONO + "COMPARTIR";
-    b.onclick = () => compartir([b.dataset.src], $("#aviso-" + b.dataset.aviso));
+  document.querySelectorAll("#v-estrategias button.compartir").forEach(b => {
+    const archivos = b.dataset.srcs ? b.dataset.srcs.split(",") : [b.dataset.src];
+    b.innerHTML = ICONO + b.textContent;
+    b.onclick = () => compartir(archivos, $("#aviso-" + b.dataset.aviso));
   });
 }
 

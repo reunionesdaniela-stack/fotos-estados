@@ -19,7 +19,7 @@ window.DESAFIOS = [
     placaArriba: true,
     pasosTitulo: "Lo que suma este ciclo",
     pasos: [
-      "Kit de activación durante todo el ciclo.",
+      "Kit Activación (KT 45437) durante todo el ciclo: lo ves en Incorporaciones, en Los kits vigentes.",
       "Premio por pasar pedido en los ciclos 2, 3 y 4, o en los ciclos 3 y 4 (lo ves en el Desafío Actividad, más abajo).",
       "GreenWeek Navidad extendida + GreenWeek Body Splash.",
       "2da semana: preventa PL.",
@@ -28,15 +28,24 @@ window.DESAFIOS = [
   },
   {
     tipo: "ventas",
-    titulo: "Desafío exclusivo · Coordinadoras/es y Directoras/es",
+    titulo: "Programa especial Ciclo 4 · Directoras y Coordinadoras",
     para: "Coordinadoras/es y Directoras/es",
     vigencia: "Ciclo 4",
     hasta: "2026-12-30T23:59",
-    detalle: "Crecé +200 puntos con tu grupo y ganá una gift card.",
+    detalle: "Programa especial Ciclo 4, tu desafío de verano: crecé +200 puntos con tu grupo y ganá una gift card.",
+    pasosTitulo: "Cómo funciona",
+    pasos: [
+      "Tu desafío: crecé +200 puntos con tu grupo personal/directo. Se mide contra tu Ciclo 1 (en pocos casos, ciclo 2 o 3).",
+      "Requisitos: cumplí la incorporación personal mínima del ciclo y mantené el nivel de tus Líderes Plata y Oro del ciclo 1.",
+      "Si vos y tu equipo también crecen, ganás más: tu comisión puede crecer de +10% a +25% o más, gracias al crecimiento de tu 1ª, 2ª y 3ª línea.",
+      "Ejemplo ilustrativo de una Directora con una comisión de $1.000.000 por ciclo: gift card de $300.000, más $100.000 si la comisión crece 10% o $250.000 si crece 25%. Hasta $550.000 en el ciclo. Hacé la cuenta con tu comisión real."
+    ],
     unidad: "",
     niveles: [
-      {etiqueta: "+200 puntos", premio: "Gift card."}
-    ]
+      {etiqueta: "Directoras", premio: "Gift card de $300.000."},
+      {etiqueta: "Coordinadoras", premio: "Gift card de $150.000."}
+    ],
+    placa: ["fotos/desafios/ciclo4-programa-especial-1.jpg", "fotos/desafios/ciclo4-programa-especial-2.jpg", "fotos/desafios/ciclo4-programa-especial-3.jpg"]
   },
   {
     tipo: "ventas",

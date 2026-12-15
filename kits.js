@@ -42,6 +42,11 @@ window.KITS = {
        trae: [{grupo: "Incluye", items: ["Kit Reposición (catálogo y plumín AMO)", "Aromatizante Mango & Ananá 240 ml", "Gatillo transparente", "Tiras olfativas", "Bolsa Biogreen gris"]}]},
       {nombre: "Kit promocional", pronto: true}
     ]},
+    {titulo: "Para reactivar · Ciclo 4", kits: [
+      {nombre: "Kit Activación", codigo: "KT 45437", imagen: "fotos/kits/kit-activacion-45437.jpg", precio: "$46.399,20",
+       trae: [{grupo: "Incluye", items: ["Aromatizante de Automóvil Pomelo y Neroli 100 ml", "Aromatizante de Ambientes Capullos de Lino 500 ml", "Aromatizante de Ambientes 30 Años 330 ml", "Tea Tree Blend de Aceites Esenciales 10 ml", "Plumín CREO 1,8 ml", "Perfumero 30 Años 1,8 ml"]}],
+       nota: "Tu costo: $46.399,20. Precio de venta al público: $82.396. Ganás $35.996."}
+    ]},
     {titulo: "Para tener a mano", kits: [
       {nombre: "Kit Reposición", codigo: "X00269", imagen: "fotos/kits/reposicion.jpg", precio: "$5.599",
        trae: [{grupo: "Incluye", items: ["Catálogo", "Plumín AMO"]}]},

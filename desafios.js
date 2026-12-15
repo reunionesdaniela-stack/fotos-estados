@@ -2,7 +2,8 @@
    la vigencia y los niveles (desde cuántos puntos, el premio y cuánto vale).
    El de venta personal usa los premios de negocio.js, así sus valores siguen al punto.
    Opcionales: unidad (si no son puntos), etiqueta en cada nivel, imagen del premio,
-   placa (para compartir, una o varias: ["a.jpg", "b.jpg"]; placaArriba: true la pone primera) y kit (producto del desafío).
+   placa (para compartir, una o varias: ["a.jpg", "b.jpg"]; placaArriba: true la pone primera;
+   placaRotulos: ["", "Propuesta de la empresa"] → una aclaración arriba de cada placa) y kit (producto del desafío).
    tipo: "incorporacion" o "ventas" → en qué pestaña aparece (si falta, va en Ventas).
    pasos: ["...", "..."] → el paso a paso de cómo participar.
    hasta: "2026-12-09T23:59" → después de esa fecha deja de mostrarse solo (vacío = sin fin).
@@ -65,6 +66,7 @@ window.DESAFIOS = [
     hasta: "2026-12-30T23:59",
     detalle: "Durante todo el Ciclo 4, quien se incorpora y hace su primer pedido se lleva de regalo un Agua para Ropa Abrazo de Suavidad (500 ml) y el nuevo catálogo. Válido hasta el 30 de diciembre.",
     placa: ["fotos/desafios/ciclo4-sumate-abrazo-de-suavidad.jpg", "fotos/desafios/ciclo4-sumate-y-gana.jpg"],
+    placaRotulos: ["", "Propuesta de la empresa"],
     placaArriba: true,
     pasos: [
       "Invitá a alguien a sumarse a Biogreen durante el Ciclo 4.",

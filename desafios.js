@@ -2,7 +2,7 @@
    la vigencia y los niveles (desde cuántos puntos, el premio y cuánto vale).
    El de venta personal usa los premios de negocio.js, así sus valores siguen al punto.
    Opcionales: unidad (si no son puntos), etiqueta en cada nivel, imagen del premio,
-   placa (para compartir; placaArriba: true la pone primera) y kit (producto del desafío).
+   placa (para compartir, una o varias: ["a.jpg", "b.jpg"]; placaArriba: true la pone primera) y kit (producto del desafío).
    tipo: "incorporacion" o "ventas" → en qué pestaña aparece (si falta, va en Ventas).
    pasos: ["...", "..."] → el paso a paso de cómo participar.
    hasta: "2026-12-09T23:59" → después de esa fecha deja de mostrarse solo (vacío = sin fin).
@@ -63,14 +63,15 @@ window.DESAFIOS = [
     para: "Las personas que se incorporan en el Ciclo 4",
     vigencia: "Ciclo 4",
     hasta: "2026-12-30T23:59",
-    detalle: "Incorporándose y haciendo su primer pedido, se llevan de regalo un Agua para Ropa Abrazo de Suavidad (500 ml) y el nuevo catálogo. Válido hasta el 30 de diciembre.",
-    placa: "fotos/desafios/ciclo4-sumate-abrazo-de-suavidad.jpg",
+    detalle: "Durante todo el Ciclo 4, quien se incorpora y hace su primer pedido se lleva de regalo un Agua para Ropa Abrazo de Suavidad (500 ml) y el nuevo catálogo. Válido hasta el 30 de diciembre.",
+    placa: ["fotos/desafios/ciclo4-sumate-abrazo-de-suavidad.jpg", "fotos/desafios/ciclo4-sumate-y-gana.jpg"],
     placaArriba: true,
     pasos: [
-      "Invitá a alguien a sumarse a Biogreen en este Ciclo 4.",
+      "Invitá a alguien a sumarse a Biogreen durante el Ciclo 4.",
       "Acompañala a hacer su primer pedido.",
-      "Se lleva de regalo 1 Agua para Ropa Abrazo de Suavidad (500 ml) y el nuevo catálogo.",
-      "Compartí la placa en tus estados para invitar."
+      "Se lleva de regalo 1 Agua para Ropa Abrazo de Suavidad 500 ml, sin gatillo (valor de venta al público $22.199), y el nuevo catálogo.",
+      "El regalo le llega con su pedido del Ciclo 5.",
+      "Compartí las placas en tus estados para invitar."
     ]
   },
   {

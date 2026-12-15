@@ -1358,11 +1358,11 @@ pintar();
   $("#premios-lista").innerHTML = nivelesHTML(NG.premios);
   const D = (window.DESAFIOS || []).filter(d => !d.hasta || new Date() < new Date(d.hasta));
   const tipoDe = d => d.tipo === "incorporacion" ? "incorporacion" : "ventas";
-  const placaHTML = d => (id => `<div class="foto des-placa"><span class="num">Placa del desafío</span>
-        <img src="${esc(d.placa)}" alt="Placa del desafío ${esc(d.titulo)}" loading="lazy">
+  const placaHTML = d => [].concat(d.placa).map((src, i, todas) => (id => `<div class="foto des-placa"><span class="num">Placa del desafío${todas.length > 1 ? ` · ${i + 1} de ${todas.length}` : ""}</span>
+        <img src="${esc(src)}" alt="Placa del desafío ${esc(d.titulo)}${todas.length > 1 ? ` (${i + 1})` : ""}" loading="lazy">
         <div style="height:12px"></div>
-        <button class="compartir" data-src="${esc(d.placa)}" data-aviso="${id}">${ICONO}COMPARTIR</button>
-        <div class="aviso" id="aviso-${id}" role="status"></div></div>`)(nAviso++);
+        <button class="compartir" data-src="${esc(src)}" data-aviso="${id}">${ICONO}COMPARTIR</button>
+        <div class="aviso" id="aviso-${id}" role="status"></div></div>`)(nAviso++)).join("");
   const desHTML = lista => lista.length ? lista.map(d => `<details class="linea">
     <summary><span>🏆 ${esc(d.titulo)}${d.hasta && new Date(d.hasta) - new Date() < 3*864e5 ? ` <span class="pronto">⏰ Termina pronto</span>` : ""}</span><span class="cant">${esc(d.vigencia)}</span></summary>
     <div class="linea-cuerpo">

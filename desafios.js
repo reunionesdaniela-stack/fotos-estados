@@ -191,3 +191,16 @@ window.DESAFIOS = [
     ]
   }
 ];
+
+/* Plan del ciclo: tarjeta arriba de todo en Desafíos, con «Ver plan» (abre el PDF) y «Compartir plan».
+   Para sacarla: mostrar: false. Se oculta sola después de «hasta». */
+window.PLAN_CICLO = {
+  mostrar: true,
+  etiqueta: "Ciclo 4",
+  titulo: "Plan de acción hasta el cierre",
+  texto: "Las prioridades en orden y qué hacer cada día, del 16 al 30/12, para incorporaciones y ventas.",
+  pdf: "guias/plan-de-accion-ciclo-4.pdf",
+  nombre: "Plan-de-accion-Ciclo-4-Biogreen.pdf",
+  tapa: "guias/plan-de-accion-ciclo-4-tapa.jpg",
+  hasta: "2026-12-31T00:00"
+};

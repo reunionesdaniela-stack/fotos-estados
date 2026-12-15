@@ -451,6 +451,8 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 .anuncio{display:flex;gap:10px;align-items:flex-start;background:#FFF6D8;color:#2B2306;border:2px solid #E2B93B;border-radius:14px;padding:10px 14px;margin:0 0 16px;font-size:17px;font-weight:700;line-height:1.35}
 .anuncio::before{content:"📣";font-size:20px;line-height:1.2}
 .anuncio[hidden]{display:none}
+.video-ciclo{margin:0 0 16px}
+.video-ciclo[hidden]{display:none}
 /* vista previa desde el panel */
 .vp-banda{position:sticky;top:0;z-index:50;background:#7A4B00;color:#fff;text-align:center;font-weight:800;font-size:15px;padding:8px 12px}
 /* calendario */
@@ -481,6 +483,7 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
     </header>
 
     <p class="anuncio" id="anuncio" role="note" hidden></p>
+    <div class="foto des-placa video-ciclo" id="video-ciclo" hidden></div>
     <div class="carrusel" id="carrusel" aria-label="Avisos">
       <div class="destacado" id="destacado" hidden></div>
       <div class="destacado oferta" id="oferta" hidden></div>
@@ -1296,6 +1299,17 @@ const PROXIMO = EVENTOS[0] ? `${cuandoCorto(EVENTOS[0])}${EVENTOS[0].hora ? " " 
 {
   const A = window.ANUNCIO;
   if(A && A.mostrar !== false && A.texto && (!A.hasta || new Date() < new Date(A.hasta))){ $("#anuncio").textContent = A.texto; $("#anuncio").hidden = false; }
+}
+// video debajo del cartel del ciclo (window.VIDEO_CICLO en aviso.js)
+{
+  const V = window.VIDEO_CICLO, d = $("#video-ciclo");
+  if(V && V.mostrar !== false && V.video && (!V.hasta || new Date() < new Date(V.hasta))){
+    d.innerHTML = `<span class="num">${esc(V.titulo || "Video")}</span>
+      <video class="tutorial" src="${esc(V.video)}" ${V.poster ? `poster="${esc(V.poster)}"` : ""} controls playsinline preload="none"></video>
+      <button class="compartir" type="button">${ICONO}COMPARTIR VIDEO</button><div class="aviso" id="aviso-video-ciclo" role="status"></div>`;
+    d.querySelector("button.compartir").onclick = () => compartir([V.video], $("#aviso-video-ciclo"));
+    d.hidden = false;
+  }
 }
 
 const SECCIONES = [

@@ -47,3 +47,13 @@ window.ANUNCIO = {
   texto: "Estamos en Ciclo 4. Particularidad: último ciclo del catálogo actual. Cierre oficial: 30/12. Consultar cierre con cada director.",
   hasta: "2026-12-31T00:00"
 };
+
+/* Video debajo del cartel del ciclo, al comienzo del inicio, con botón para compartirlo.
+   Para sacarlo: mostrar: false. Se oculta solo después de «hasta». */
+window.VIDEO_CICLO = {
+  mostrar: true,
+  titulo: "Video reincorporación",
+  video: "videos/video-reincorporacion.mp4",
+  poster: "videos/video-reincorporacion.jpg",
+  hasta: "2026-12-31T00:00"
+};

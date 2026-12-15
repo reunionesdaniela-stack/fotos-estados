@@ -53,8 +53,24 @@ window.DESAFIOS = [
     placa: "fotos/desafios/ciclo4-todo-lo-que-suma.jpg",
     pasosTitulo: "Lo que suma este ciclo",
     pasos: [
-      "Abrazo de Suavidad: ¡Sumate a Biogreen y ganá!",
+      "Abrazo de Suavidad: ¡Sumate a Biogreen y ganá! (lo ves más abajo, con la placa para compartir).",
       "Stands Biogreen: premios por área y por región (lo ves en Competencias de incorporación, más abajo)."
+    ]
+  },
+  {
+    tipo: "incorporacion",
+    titulo: "Sumate a Biogreen en este Ciclo 4 · Abrazo de Suavidad",
+    para: "Las personas que se incorporan en el Ciclo 4",
+    vigencia: "Ciclo 4",
+    hasta: "2026-12-30T23:59",
+    detalle: "Incorporándose y haciendo su primer pedido, se llevan de regalo un Agua para Ropa Abrazo de Suavidad (500 ml) y el nuevo catálogo. Válido hasta el 30 de diciembre.",
+    placa: "fotos/desafios/ciclo4-sumate-abrazo-de-suavidad.jpg",
+    placaArriba: true,
+    pasos: [
+      "Invitá a alguien a sumarse a Biogreen en este Ciclo 4.",
+      "Acompañala a hacer su primer pedido.",
+      "Se lleva de regalo 1 Agua para Ropa Abrazo de Suavidad (500 ml) y el nuevo catálogo.",
+      "Compartí la placa en tus estados para invitar."
     ]
   },
   {

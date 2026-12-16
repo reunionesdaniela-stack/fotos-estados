@@ -98,7 +98,7 @@ window.DESAFIOS = [
         "Volvé a tus clientas: escribile a quien te compró en el Ciclo 3.",
         "El regalo abre la puerta: quien se suma en el Ciclo 4 se lleva el Abrazo de Suavidad.",
         "Mostrá el negocio: con el kit de activación se ve la ganancia, hasta $42.957 por kit.",
-        "Publicá todos los días: una historia por día con producto, precio y cómo pedirte."
+        {texto: "Publicá todos los días: una historia por día con producto, precio y cómo pedirte.", link: "#posteos", linkTexto: "Ir a Posteos para redes"}
       ], nota: "Consultá tu plan de objetivos con tu patrocinante o tu gerente de negocios. ¡Nos vemos en Tandil!"}
     ]
   },

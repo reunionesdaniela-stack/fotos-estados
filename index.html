@@ -334,6 +334,7 @@ a.herra:active{background:var(--soft)}
 .des-pasos li::before{content:counter(paso);position:absolute;left:0;top:7px;width:28px;height:28px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:900;display:grid;place-items:center;font-size:15px}
 ul.des-pasos li::before{content:"";width:10px;height:10px;top:15px;left:9px}
 .placa-titulo{display:block;font-size:20px;font-weight:900;line-height:1.25}
+.des-link{display:inline-block;margin-top:4px;font-weight:800;color:var(--leaf-dark);white-space:nowrap}
 .pronto{display:inline-block;font-size:.72em;font-weight:700;background:#fde8d4;color:#9a4a0c;border-radius:999px;padding:2px 8px;margin-left:4px;vertical-align:middle;white-space:nowrap}
 .des-img{display:block;width:auto;max-width:100%;max-height:440px;height:auto;border-radius:12px;margin:8px auto 4px}
 .des-kit{border-top:1px solid var(--line);padding:12px 0 4px}
@@ -1554,7 +1555,8 @@ pintar();
       return tit + `<table class="des-tabla"><thead><tr><th></th>${sc.columnas.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${sc.filas.map((f, r) => `<tr><th scope="row">${esc(f)}</th>${sc.columnas.map((c, k) => `<td><input type="number" inputmode="numeric" min="0" aria-label="${esc(f)}, ${esc(c)}" data-celda="des-tabla-${esc(sc.clave)}-${r}-${k}" value="${esc(guardado(`des-tabla-${sc.clave}-${r}-${k}`))}"></td>`).join("")}</tr>`).join("")}</tbody></table>` + nota;
     }
     const tag = sc.tipo === "ol" ? "ol" : "ul";
-    return tit + `<${tag} class="des-pasos">${sc.items.map(it => `<li>${esc(it)}</li>`).join("")}</${tag}>` + nota;
+    const item = it => typeof it === "string" ? esc(it) : `${esc(it.texto)}${it.link && /^#[a-z-]+$/.test(it.link) ? ` <a class="des-link" href="${it.link}">${esc(it.linkTexto || "Ver")} →</a>` : ""}`;
+    return tit + `<${tag} class="des-pasos">${sc.items.map(it => `<li>${item(it)}</li>`).join("")}</${tag}>` + nota;
   };
   const desHTML = lista => lista.length ? lista.map(d => `<details class="linea">
     <summary><span>🏆 ${esc(d.titulo)}${d.hasta && new Date(d.hasta) - new Date() < 3*864e5 ? ` <span class="pronto">⏰ Termina pronto</span>` : ""}</span><span class="cant">${esc(d.vigencia)}</span></summary>

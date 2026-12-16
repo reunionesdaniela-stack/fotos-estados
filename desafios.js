@@ -52,7 +52,8 @@ window.DESAFIOS = [
     titulo: "Impulso Verano Tandil",
     vigencia: "Ciclo 3 al 8",
     detalle: "¡Crecé y viajá a Tandil! El programa va del Ciclo 3 al Ciclo 8, y el Ciclo 4 es el 2do ciclo de competencia.",
-    placa: "fotos/desafios/impulso-verano-tandil.jpg",
+    placa: ["fotos/desafios/impulso-verano-tandil.jpg", "fotos/desafios/tandil-repechaje-ciclo4.png"],
+    placaTitulos: ["", "Aún estás a tiempo de comenzar"],
     placaArriba: true,
     secciones: [
       {titulo: "Requisitos para líderes", tipo: "ul", items: [

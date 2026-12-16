@@ -332,6 +332,7 @@ a.herra:active{background:var(--soft)}
 .des-pasos li{counter-increment:paso;position:relative;padding:8px 0 8px 40px;font-size:16px;line-height:1.35;border-bottom:1px solid var(--line)}
 .des-pasos li:last-child{border-bottom:0}
 .des-pasos li::before{content:counter(paso);position:absolute;left:0;top:7px;width:28px;height:28px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:900;display:grid;place-items:center;font-size:15px}
+ul.des-pasos li::before{content:"";width:10px;height:10px;top:15px;left:9px}
 .pronto{display:inline-block;font-size:.72em;font-weight:700;background:#fde8d4;color:#9a4a0c;border-radius:999px;padding:2px 8px;margin-left:4px;vertical-align:middle;white-space:nowrap}
 .des-img{display:block;width:auto;max-width:100%;max-height:440px;height:auto;border-radius:12px;margin:8px auto 4px}
 .des-kit{border-top:1px solid var(--line);padding:12px 0 4px}
@@ -451,6 +452,15 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 .anuncio{display:flex;gap:10px;align-items:flex-start;background:#FFF6D8;color:#2B2306;border:2px solid #E2B93B;border-radius:14px;padding:10px 14px;margin:0 0 16px;font-size:17px;font-weight:700;line-height:1.35}
 .anuncio::before{content:"📣";font-size:20px;line-height:1.2}
 .anuncio[hidden]{display:none}
+.des-check{list-style:none;padding:0;margin:0}
+.des-check li{margin:0 0 8px}
+.des-check label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;line-height:1.35}
+.des-check input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--leaf)}
+.des-check input:checked + span{color:var(--muted);text-decoration:line-through}
+.des-tabla{width:100%;border-collapse:collapse;font-size:.95em}
+.des-tabla th,.des-tabla td{border:1px solid var(--line);padding:6px;text-align:left}
+.des-tabla thead th{background:var(--soft);font-size:.85em}
+.des-tabla input{width:100%;box-sizing:border-box;padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit}
 .video-ciclo{margin:0 0 16px}
 .video-ciclo[hidden]{display:none}
 /* vista previa desde el panel */
@@ -1530,12 +1540,28 @@ pintar();
         <div style="height:12px"></div>
         <button class="compartir" data-src="${esc(src)}" data-aviso="${id}">${ICONO}COMPARTIR</button>
         <div class="aviso" id="aviso-${id}" role="status"></div></div>`)(nAviso++)).join("");
+  // secciones extra de un desafío: listas, chequeo diario y tabla de semanas (se guardan en este celular)
+  const hoy = () => new Date().toLocaleDateString("sv-SE");
+  const guardado = k => { try{ return localStorage.getItem(k) || ""; }catch(e){ return ""; } };
+  const seccionHTML = sc => {
+    const tit = `<h4 class="des-sub">${esc(sc.titulo)}</h4>`, nota = sc.nota ? `<p class="nota" style="margin:4px 0 0">${esc(sc.nota)}</p>` : "";
+    if(sc.tipo === "check"){
+      const hechos = sc.items.filter((_, i) => guardado(`des-check-${sc.clave}-${hoy()}-${i}`) === "1").length;
+      return tit + `<p class="nota des-check-cuenta" data-clave="${esc(sc.clave)}" style="margin:0 0 6px">Hoy llevás <b>${hechos} de ${sc.items.length}</b>. Se vacía solo cada día.</p><ul class="des-check">${sc.items.map((it, i) => `<li><label><input type="checkbox" data-check="${esc(sc.clave)}" data-i="${i}" ${guardado(`des-check-${sc.clave}-${hoy()}-${i}`) === "1" ? "checked" : ""}><span>${esc(it)}</span></label></li>`).join("")}</ul>` + nota;
+    }
+    if(sc.tipo === "semanas"){
+      return tit + `<table class="des-tabla"><thead><tr><th></th>${sc.columnas.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${sc.filas.map((f, r) => `<tr><th scope="row">${esc(f)}</th>${sc.columnas.map((c, k) => `<td><input type="number" inputmode="numeric" min="0" aria-label="${esc(f)}, ${esc(c)}" data-celda="des-tabla-${esc(sc.clave)}-${r}-${k}" value="${esc(guardado(`des-tabla-${sc.clave}-${r}-${k}`))}"></td>`).join("")}</tr>`).join("")}</tbody></table>` + nota;
+    }
+    const tag = sc.tipo === "ol" ? "ol" : "ul";
+    return tit + `<${tag} class="des-pasos">${sc.items.map(it => `<li>${esc(it)}</li>`).join("")}</${tag}>` + nota;
+  };
   const desHTML = lista => lista.length ? lista.map(d => `<details class="linea">
     <summary><span>🏆 ${esc(d.titulo)}${d.hasta && new Date(d.hasta) - new Date() < 3*864e5 ? ` <span class="pronto">⏰ Termina pronto</span>` : ""}</span><span class="cant">${esc(d.vigencia)}</span></summary>
     <div class="linea-cuerpo">
       ${d.placa && d.placaArriba ? placaHTML(d) : ""}
       <p class="nota" style="margin:0 0 4px">${d.para ? `<b>Para:</b> ${esc(d.para)}. ` : ""}${esc(d.detalle)}</p>
       ${d.pasos && d.pasos.length ? `<h4 class="des-sub">${esc(d.pasosTitulo || "Cómo participar")}</h4><ol class="des-pasos">${d.pasos.map(p => `<li>${esc(p)}</li>`).join("")}</ol>` : ""}
+      ${(d.secciones || []).map(seccionHTML).join("")}
       ${d.imagen ? `<img class="des-img" src="${esc(d.imagen)}" alt="Premio del desafío ${esc(d.titulo)}" loading="lazy">` : ""}
       ${d.niveles && d.niveles.length ? `<h4 class="des-sub">Premios</h4>
       ${nivelesHTML(d.niveles, d.unidad)}` : ""}
@@ -1556,6 +1582,12 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     tabs.forEach(b => b.setAttribute("aria-selected", b.dataset.desTab === tipo));
     $("#desafios").innerHTML = desHTML(D.filter(d => tipoDe(d) === tipo));
     $("#desafios").querySelectorAll("button.compartir[data-src]").forEach(b => b.onclick = () => compartir([b.dataset.src], $("#aviso-" + b.dataset.aviso)));
+    $("#desafios").querySelectorAll("input[data-check]").forEach(c => c.onchange = () => {
+      try{ localStorage.setItem(`des-check-${c.dataset.check}-${hoy()}-${c.dataset.i}`, c.checked ? "1" : "0"); }catch(e){}
+      const todos = $("#desafios").querySelectorAll(`input[data-check="${c.dataset.check}"]`), n = [...todos].filter(x => x.checked).length;
+      const cuenta = $("#desafios").querySelector(`.des-check-cuenta[data-clave="${c.dataset.check}"] b`); if(cuenta) cuenta.textContent = `${n} de ${todos.length}`;
+    });
+    $("#desafios").querySelectorAll("input[data-celda]").forEach(c => c.oninput = () => { try{ localStorage.setItem(c.dataset.celda, c.value); }catch(e){} });
   };
   tabs.forEach(b => b.onclick = () => verDesafios(b.dataset.desTab));
   verDesafios(D.some(d => tipoDe(d) === "incorporacion") && !D.some(d => tipoDe(d) === "ventas") ? "incorporacion" : "ventas");

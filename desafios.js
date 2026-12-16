@@ -50,9 +50,56 @@ window.DESAFIOS = [
   {
     tipo: "ventas",
     titulo: "Impulso Verano Tandil",
-    vigencia: "Ciclo 4",
-    hasta: "2026-12-30T23:59",
-    detalle: "¡Crecé y viajá a Tandil! El Ciclo 4 es el 2do ciclo de competencia."
+    vigencia: "Ciclo 3 al 8",
+    detalle: "¡Crecé y viajá a Tandil! El programa va del Ciclo 3 al Ciclo 8, y el Ciclo 4 es el 2do ciclo de competencia.",
+    placa: "fotos/desafios/impulso-verano-tandil.jpg",
+    placaArriba: true,
+    secciones: [
+      {titulo: "Requisitos para líderes", tipo: "ul", items: [
+        "Crecé cada ciclo sobre tu base: Líder Plata +30 pts, Líder Oro +35 pts y Coordinadora +45 pts por ciclo.",
+        "Tu base es tu puntaje de cierre del Ciclo 1.",
+        "Al menos 1 incorporación personal en cada ciclo, del Ciclo 3 al Ciclo 8.",
+        "Al Ciclo 8 tenés que llegar a tu total acumulado, sin bajar de categoría."
+      ]},
+      {titulo: "Requisitos para distribuidoras (pueden sumarse hasta el Ciclo 5)", tipo: "ol", items: [
+        "Llegá a Coordinadora: 250 pts al cierre del Ciclo 8.",
+        "Incorporá: al menos 1 incorporación personal en cada ciclo.",
+        "Sin decrecer: ningún ciclo por debajo del anterior.",
+        "Acumulá 600 pts desde tu ciclo de ingreso hasta el Ciclo 8."
+      ]},
+      {titulo: "¿Un ciclo quedó corto? Se recupera", tipo: "ul", items: [
+        "Los puntos que te faltaron se suman al objetivo del ciclo siguiente. Ejemplo: si tu objetivo era 135 y te faltaron 10, tu nuevo objetivo es 145.",
+        "Los puntos se compensan entre ciclos, siempre que al Ciclo 8 llegues a tu total acumulado y no bajes de categoría.",
+        "La incorporación de cada ciclo no se compensa. La excepción es el Ciclo 4: quien hizo los puntos del Ciclo 3 pero le faltó la incorporación tiene repechaje."
+      ]},
+      {titulo: "Hoja de ruta del Ciclo 4 (3 semanas)", tipo: "ol", items: [
+        "Mirá tu objetivo del Ciclo 4 en tu placa.",
+        "Restale lo que ya facturaste.",
+        "Dividilo por 3 semanas (y por 6 días).",
+        "Anotá tu meta de cada semana acá abajo."
+      ]},
+      {titulo: "Mis semanas del Ciclo 4", tipo: "semanas", clave: "tandil-c4", columnas: ["Meta pts", "Hice", "Incorp."], filas: ["10 al 16/12", "17 al 23/12", "24 al 30/12"], nota: "Lo que escribís queda guardado en este celular."},
+      {titulo: "Todos los días", tipo: "check", clave: "tandil", items: [
+        "5 contactos nuevos o clientas para recomprar.",
+        "2 muestras de aroma (plumín, perfumero).",
+        "1 invitación a sumarse a Biogreen.",
+        "1 historia en redes con un producto.",
+        "Anotar ventas y puntos del día."
+      ]},
+      {titulo: "Tus herramientas del Ciclo 4 (10 al 30/12)", tipo: "ul", items: [
+        "Regalo para incorporar: quien se suma en el Ciclo 4 se lleva el Agua para Ropa Abrazo de Suavidad 500 ml (valor al público $22.199, sin gatillo). Se entrega con su pedido del Ciclo 5.",
+        "Kit Activación KT 45437, 6 productos: aromatizante de auto, Capullos de Lino, Ambientes 30 Años, Tea Tree, plumín CREO y perfumero 30 Años.",
+        "Kit Activación, pagás y ganás: Líder Plata paga $43.151 y gana $39.245; Líder Oro paga $41.759 y gana $40.637; Coordinadora paga $39.439 y gana $42.957. Vigente del 10 al 30 de diciembre inclusive."
+      ]},
+      {titulo: "Tips para sumar puntos e incorporar", tipo: "ol", items: [
+        "Regalos de fin de año: combos de aromas para Navidad (empresas, docentes, amigas).",
+        "Hacé que lo prueben: llevá plumines y perfumeros.",
+        "Volvé a tus clientas: escribile a quien te compró en el Ciclo 3.",
+        "El regalo abre la puerta: quien se suma en el Ciclo 4 se lleva el Abrazo de Suavidad.",
+        "Mostrá el negocio: con el kit de activación se ve la ganancia, hasta $42.957 por kit.",
+        "Publicá todos los días: una historia por día con producto, precio y cómo pedirte."
+      ], nota: "Consultá tu plan de objetivos con tu patrocinante o tu gerente de negocios. ¡Nos vemos en Tandil!"}
+    ]
   },
   {
     tipo: "incorporacion",

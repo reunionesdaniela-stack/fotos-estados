@@ -123,12 +123,13 @@ window.DESAFIOS = [
     detalle: "Durante todo el Ciclo 4, quien se incorpora se lleva de regalo un Agua para Ropa Abrazo de Suavidad (500 ml). Válido hasta el 30 de diciembre.",
     placa: ["fotos/desafios/ciclo4-sumate-abrazo-de-suavidad.jpg", "fotos/desafios/ciclo4-sumate-y-gana.jpg"],
     placaRotulos: ["", "Propuesta de la empresa"],
+    placaTitulos: ["Idea sugerida · No es oficial de la empresa", "Oficial de empresa"],
     placaArriba: true,
     pasos: [
       "Invitá a alguien a sumarse a Biogreen durante el Ciclo 4.",
       "Acompañala a hacer su primer pedido.",
-      "Con la placa 1: se lleva el Agua para Ropa Abrazo de Suavidad (500 ml) y el nuevo catálogo.",
-      "Con la placa 2, propuesta de la empresa: se lleva el Agua para Ropa Abrazo de Suavidad 500 ml, sin gatillo (valor de venta al público $22.199). No lleva el nuevo catálogo. El regalo le llega con su pedido del Ciclo 5.",
+      "Con la placa 1 (idea sugerida, no es oficial de la empresa): se lleva el Agua para Ropa Abrazo de Suavidad (500 ml) y el nuevo catálogo.",
+      "Con la placa 2 (oficial de empresa): se lleva el Agua para Ropa Abrazo de Suavidad 500 ml, sin gatillo (valor de venta al público $22.199). No lleva el nuevo catálogo. El regalo le llega con su pedido del Ciclo 5.",
       "Compartí en tus estados la placa que vayas a usar."
     ]
   },

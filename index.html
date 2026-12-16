@@ -333,6 +333,7 @@ a.herra:active{background:var(--soft)}
 .des-pasos li:last-child{border-bottom:0}
 .des-pasos li::before{content:counter(paso);position:absolute;left:0;top:7px;width:28px;height:28px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:900;display:grid;place-items:center;font-size:15px}
 ul.des-pasos li::before{content:"";width:10px;height:10px;top:15px;left:9px}
+.placa-titulo{display:block;font-size:20px;font-weight:900;line-height:1.25}
 .pronto{display:inline-block;font-size:.72em;font-weight:700;background:#fde8d4;color:#9a4a0c;border-radius:999px;padding:2px 8px;margin-left:4px;vertical-align:middle;white-space:nowrap}
 .des-img{display:block;width:auto;max-width:100%;max-height:440px;height:auto;border-radius:12px;margin:8px auto 4px}
 .des-kit{border-top:1px solid var(--line);padding:12px 0 4px}
@@ -1535,7 +1536,7 @@ pintar();
   $("#premios-lista").innerHTML = nivelesHTML(NG.premios);
   const D = (window.DESAFIOS || []).filter(d => !d.hasta || new Date() < new Date(d.hasta));
   const tipoDe = d => d.tipo === "incorporacion" ? "incorporacion" : "ventas";
-  const placaHTML = d => [].concat(d.placa).map((src, i, todas) => (id => `<div class="foto des-placa"><span class="num">Placa del desafío${todas.length > 1 ? ` · ${i + 1} de ${todas.length}` : ""}${(d.placaRotulos || [])[i] ? ` · ${esc(d.placaRotulos[i])}` : ""}</span>
+  const placaHTML = d => [].concat(d.placa).map((src, i, todas) => (id => `<div class="foto des-placa">${(d.placaTitulos || [])[i] ? `<span class="num placa-titulo">${esc(d.placaTitulos[i])}</span>` : `<span class="num">Placa del desafío${todas.length > 1 ? ` · ${i + 1} de ${todas.length}` : ""}${(d.placaRotulos || [])[i] ? ` · ${esc(d.placaRotulos[i])}` : ""}</span>`}
         <img src="${esc(src)}" alt="Placa del desafío ${esc(d.titulo)}${todas.length > 1 ? ` (${i + 1})` : ""}" loading="lazy">
         <div style="height:12px"></div>
         <button class="compartir" data-src="${esc(src)}" data-aviso="${id}">${ICONO}COMPARTIR</button>

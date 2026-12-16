@@ -1555,7 +1555,8 @@ pintar();
       return tit + `<table class="des-tabla"><thead><tr><th></th>${sc.columnas.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${sc.filas.map((f, r) => `<tr><th scope="row">${esc(f)}</th>${sc.columnas.map((c, k) => `<td><input type="number" inputmode="numeric" min="0" aria-label="${esc(f)}, ${esc(c)}" data-celda="des-tabla-${esc(sc.clave)}-${r}-${k}" value="${esc(guardado(`des-tabla-${sc.clave}-${r}-${k}`))}"></td>`).join("")}</tr>`).join("")}</tbody></table>` + nota;
     }
     const tag = sc.tipo === "ol" ? "ol" : "ul";
-    const item = it => typeof it === "string" ? esc(it) : `${esc(it.texto)}${it.link && /^#[a-z-]+$/.test(it.link) ? ` <a class="des-link" href="${it.link}">${esc(it.linkTexto || "Ver")} →</a>` : ""}`;
+    const enlace = l => l.link && /^#[a-z-]+$/.test(l.link) ? `<a class="des-link" href="${l.link}"${l.abrir ? ` data-abrir="${esc(l.abrir)}"` : ""}>${esc(l.linkTexto || "Ver")} →</a>` : "";
+    const item = it => typeof it === "string" ? esc(it) : `${esc(it.texto)}${[].concat(it.links || it).map(enlace).filter(Boolean).map(a => `<br>${a}`).join("")}`;
     return tit + `<${tag} class="des-pasos">${sc.items.map(it => `<li>${item(it)}</li>`).join("")}</${tag}>` + nota;
   };
   const desHTML = lista => lista.length ? lista.map(d => `<details class="linea">
@@ -1652,6 +1653,12 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     if(palabras.length) c.innerHTML = total ? `${total} ${total === 1 ? "posteo" : "posteos"} de <b>${esc(txt)}</b>` : `No encontramos posteos de <b>${esc(txt)}</b>. Probá con otra palabra.`;
   };
   $("#pos-buscar").addEventListener("input", filtrar);
+  // un enlace con data-abrir="nombre" lleva a Posteos y abre esa sección (por ejemplo, Incorporaciones)
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[data-abrir]"); if(!a) return;
+    const d = [...document.querySelectorAll("#v-posteos details.pos-linea")].find(x => x.dataset.nombre.startsWith(norm(a.dataset.abrir)));
+    if(d) setTimeout(() => { d.open = true; d.scrollIntoView({block: "start"}); window.scrollBy(0, -80); }, 150);
+  });
   document.querySelectorAll(".formatos button").forEach(b => b.onclick = () => {
     document.querySelectorAll(".formatos button").forEach(x => x.setAttribute("aria-pressed", x === b));
     formato = b.dataset.formato; filtrar();

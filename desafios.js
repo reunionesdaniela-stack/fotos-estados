@@ -21,9 +21,8 @@ window.DESAFIOS = [
     pasos: [
       "Kit Activación (KT 45437) durante todo el ciclo: lo ves en Incorporaciones, en Los kits vigentes.",
       "Premio por pasar pedido en los ciclos 2, 3 y 4, o en los ciclos 3 y 4 (lo ves en el Desafío Actividad, más abajo).",
-      "GreenWeek Navidad extendida + GreenWeek Body Splash.",
       "2da semana: preventa PL.",
-      "3ra semana: venta PL para distris y novedades en GreenWeek."
+      "3ra semana: venta PL para distris."
     ]
   },
   {

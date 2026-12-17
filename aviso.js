@@ -17,14 +17,15 @@ window.AVISO = {
    ventana: true → además sale como ventana al abrir la página, una vez por día.
    Se oculta sola después de «hasta». Para sacarla antes: mostrar: false. */
 window.OFERTA = {
-  mostrar: false,
-  etiqueta: "Ofertas de la semana",
-  titulo: "Green Week Especial Navidad",
-  texto: "35% OFF en aromatizantes y difusores seleccionados 🎄",
-  imagen: "fotos/greenweek/2026-12-05-navidad-banner.jpg",
-  boton: "Ver ofertas",
-  linea: "Green Week · Especial Navidad",
-  ventana: true
+  mostrar: true,
+  etiqueta: "Green Week",
+  titulo: "Green Week Glicinas & Violetas",
+  texto: "35% OFF en aromatizantes de ambientes, difusor de aromas y recarga 💜",
+  imagen: "fotos/lineas/green-week-glicinas-violetas/2026-12-17-green-week-oficial.jpg",
+  boton: "Ver fotos",
+  linea: "Green Week · Glicinas & Violetas",
+  ventana: true,
+  hasta: "2026-12-23T00:00"
 };
 
 /* Guía de regalos: tarjeta en el inicio con «Ver guía» (abre el PDF) y «Compartir guía» (manda el PDF por WhatsApp).

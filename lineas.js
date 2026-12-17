@@ -1635,27 +1635,32 @@ window.LINEAS = [
     "hasta": "2026-12-23T00:00",
     "fotos": [
       {
-        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-green-week-3-productos.jpg",
+        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-green-week-oficial.jpg",
+        "texto": "Green Week Glicinas & Violetas 💜 35% OFF en aromatizantes de ambientes, difusor de aromas y recarga · Válido: consultá con tu patrocinante",
+        "alta": "2026-12-17"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-green-week-3-productos-v2.jpg",
         "texto": "Green Week Glicinas & Violetas · 35% OFF · Aromatizante 240 ml $9.399 · Recarga difusor 100 ml $15.799 · Difusor 100 ml $23.199 💜 · Válido: consultá con tu patrocinante",
         "alta": "2026-12-17"
       },
       {
-        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-aromatizante-glicinas-240.jpg",
+        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-aromatizante-glicinas-240-v2.jpg",
         "texto": "Green Week · Aromatizante de Ambientes Glicinas & Violetas 240 ml · $9.399 (antes $14.399) · 35% OFF 💜 · Válido: consultá con tu patrocinante",
         "alta": "2026-12-17"
       },
       {
-        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-recarga-difusor-glicinas-100.jpg",
+        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-recarga-difusor-glicinas-100-v2.jpg",
         "texto": "Green Week · Recarga Difusor Glicinas & Violetas 100 ml · $15.799 (antes $24.199) · 35% OFF 💜 · Válido: consultá con tu patrocinante",
         "alta": "2026-12-17"
       },
       {
-        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-difusor-glicinas-100.jpg",
+        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-difusor-glicinas-100-v2.jpg",
         "texto": "Green Week · Difusor de Aromas Glicinas & Violetas 100 ml · $23.199 (antes $35.599) · 35% OFF 💜 · Válido: consultá con tu patrocinante",
         "alta": "2026-12-17"
       },
       {
-        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-green-week-costos.jpg",
+        "archivo": "fotos/lineas/green-week-glicinas-violetas/2026-12-17-green-week-costos-v2.jpg",
         "texto": "Green Week Glicinas & Violetas · Costos por categoría, códigos y puntos (para tu equipo) · Válido: consultá con tu patrocinante",
         "para": "👩‍💼 Para tu equipo",
         "alta": "2026-12-17"

@@ -1532,6 +1532,7 @@ window.LINEAS = [
   },
   {
     "nombre": "Green Week · Especial Navidad",
+    "hasta": "2026-12-17T00:00",
     "fotos": [
       {
         "archivo": "fotos/greenweek/2026-12-05-navidad-banner.jpg",
@@ -1634,6 +1635,11 @@ window.LINEAS = [
     "hasta": "2026-12-26T00:00",
     "fotos": [
       {
+        "archivo": "fotos/lineas/regalos-navidad/arbol-regalos-biogreen.jpg",
+        "texto": "Esta Navidad, regalá Biogreen 🎄 Regalos con aroma para todos los gustos. ¡Pedime el tuyo! 🎁",
+        "alta": "2026-12-17"
+      },
+      {
         "archivo": "fotos/lineas/regalos-navidad/lampara-negra-praline.jpg",
         "texto": "Regalo de Navidad · Lámpara Catalítica Negra + aromatizante Praliné & Rosa China · $83.999 promo 🎄",
         "alta": "2026-12-07"
@@ -1732,6 +1738,7 @@ window.LINEAS = [
   },
   {
     "nombre": "Green Week - Body Splash",
+    "hasta": "2026-12-17T00:00",
     "fotos": [
       {
         "archivo": "fotos/lineas/green-week-body-splash/2026-12-11-green-week-body-splash-video-v3.mp4",
@@ -1800,6 +1807,7 @@ window.LINEAS = [
   },
   {
     "nombre": "Green Week Navidad EXTENDIDA",
+    "hasta": "2026-12-17T00:00",
     "fotos": [
       {
         "archivo": "fotos/lineas/green-week-navidad-extendida/un-pedacito-de-brasil-en-casa-euk3.jpg",

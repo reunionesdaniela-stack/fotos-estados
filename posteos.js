@@ -303,11 +303,6 @@ window.POSTEOS = {
       "nombre": "Navidad 🎄",
       "posteos": [
         {
-          "archivo": "fotos/posteos/reel-whatsapp-video-2026-12-05-at-0-afg2.mp4",
-          "formato": "historia",
-          "texto": "Green Week Navidad - Por tiempo LIMITADO"
-        },
-        {
           "archivo": "fotos/posteos/lineas/navidad-esta-navidad.jpg",
           "formato": "feed",
           "texto": "Esta Navidad… que tu casa huela a encuentro 🎄\n\n#Biogreen #Navidad"

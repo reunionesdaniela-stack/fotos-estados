@@ -17,7 +17,7 @@ window.AVISO = {
    ventana: true → además sale como ventana al abrir la página, una vez por día.
    Se oculta sola después de «hasta». Para sacarla antes: mostrar: false. */
 window.OFERTA = {
-  mostrar: true,
+  mostrar: false,
   etiqueta: "Ofertas de la semana",
   titulo: "Green Week Especial Navidad",
   texto: "35% OFF en aromatizantes y difusores seleccionados 🎄",

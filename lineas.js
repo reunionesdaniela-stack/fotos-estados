@@ -1672,7 +1672,7 @@ window.LINEAS = [
     "hasta": "2026-12-26T00:00",
     "fotos": [
       {
-        "archivo": "fotos/lineas/regalos-navidad/arbol-regalos-biogreen.jpg",
+        "archivo": "fotos/lineas/regalos-navidad/arbol-regalos-biogreen-v2.jpg",
         "texto": "Esta Navidad, regalá Biogreen 🎄 Regalos con aroma para todos los gustos. ¡Pedime el tuyo! 🎁",
         "alta": "2026-12-17"
       },

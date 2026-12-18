@@ -1677,36 +1677,6 @@ window.LINEAS = [
         "alta": "2026-12-17"
       },
       {
-        "archivo": "fotos/lineas/regalos-navidad/lampara-negra-praline.jpg",
-        "texto": "Regalo de Navidad · Lámpara Catalítica Negra + aromatizante Praliné & Rosa China · $83.999 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/lampara-negra-cedro.jpg",
-        "texto": "Regalo de Navidad · Lámpara Catalítica Negra + aromatizante Cedro & Jazmín · $83.999 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/lampara-negra-lima-menta.jpg",
-        "texto": "Regalo de Navidad · Lámpara Catalítica Negra + aromatizante Lima & Menta · $83.999 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/lampara-blanca-verbena.jpg",
-        "texto": "Regalo de Navidad · Lámpara Catalítica Blanca + aromatizante Verbena & Petitgrain · $83.999 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/lampara-blanca-papaya.jpg",
-        "texto": "Regalo de Navidad · Lámpara Catalítica Blanca + aromatizante Papaya & Frambuesa · $83.999 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/lampara-blanca-glicinas.jpg",
-        "texto": "Regalo de Navidad · Lámpara Catalítica Blanca + aromatizante Glicinas & Violetas · $83.999 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
         "archivo": "fotos/lineas/regalos-navidad/difusor-ultrasonico.jpg",
         "texto": "Regalo de Navidad · Difusor Ultrasónico + 2 aromatizantes para hornillo (Equilibrio y Energía) · $88.999 promo 🎄",
         "alta": "2026-12-07"

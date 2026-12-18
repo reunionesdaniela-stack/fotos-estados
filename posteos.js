@@ -77,6 +77,7 @@ window.POSTEOS = {
       },
       {
         "nombre": "Lámparas Catalíticas ✨",
+        "hasta": "2026-12-18T00:00",
         "posteos": [
           {
             "archivo": "fotos/posteos/lanz-cata-portada.jpg",

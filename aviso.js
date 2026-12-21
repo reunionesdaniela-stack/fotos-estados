@@ -52,7 +52,7 @@ window.ANUNCIO = {
 /* Video debajo del cartel del ciclo, al comienzo del inicio, con botón para compartirlo.
    Para sacarlo: mostrar: false. Se oculta solo después de «hasta». */
 window.VIDEO_CICLO = {
-  mostrar: true,
+  mostrar: false,
   titulo: "Video reincorporación",
   video: "videos/video-reincorporacion.mp4",
   poster: "videos/video-reincorporacion.jpg",

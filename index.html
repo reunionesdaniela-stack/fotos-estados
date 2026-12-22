@@ -2186,5 +2186,22 @@ tarjetaPDF(window.PLAN_CICLO, $("#plan-ciclo"), "🗓️", "Plan");
   $("#multi-limpiar").onclick = () => { elegidas.clear(); $("#multi-aviso").classList.remove("ver"); pintar(); };
 }
 </script>
+<script>
+/* Se actualiza sola: el acceso guardado en la pantalla del celular a veces queda con la versión vieja.
+   Al volver a abrirla, revisa si la página cambió y, si cambió, la recarga. */
+(function(){
+  const url = location.pathname + "?chequeo=";
+  const leer = () => fetch(url + Date.now(), {cache: "no-store"}).then(r => r.ok ? r.text() : null).catch(() => null);
+  let base = null, revisando = false;
+  setTimeout(() => leer().then(t => { base = t; }), 4000);
+  const revisar = () => {
+    if(document.visibilityState !== "visible" || base === null || revisando) return;
+    revisando = true;
+    leer().then(t => { revisando = false; if(t && t !== base) location.reload(); });
+  };
+  document.addEventListener("visibilitychange", revisar);
+  window.addEventListener("pageshow", e => { if(e.persisted) revisar(); });
+})();
+</script>
 </body>
 </html>

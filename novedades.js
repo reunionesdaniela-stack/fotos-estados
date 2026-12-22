@@ -24,7 +24,6 @@ window.NOVEDADES = {
     {archivo: "fotos/lanzamientos/frutos-rojos-2.jpg", texto: "Frutos Rojos · transformá tus espacios con una explosión de notas frutales 🍓"},
     {archivo: "fotos/lanzamientos/frutos-rojos-precios.jpg", texto: "Frutos Rojos · 500 ml $17.499 y 240 ml $10.399 (lanzamiento, 30% OFF) 🍓"},
     {archivo: "fotos/lanzamientos/frutos-rojos-500-precio.jpg", texto: "Frutos Rojos · aromatizante repuesto 500 ml · lanzamiento $17.499 (antes $24.999, 30% OFF) 🍓"},
-    {archivo: "fotos/lanzamientos/recargas-armonizacion-fe-de-erratas.jpg", texto: "Fe de erratas Biogreen · el precio correcto de las Recargas para Difusor es $33.699 c/u (1,55 pts), como figura en el catálogo 🌿"},
     {archivo: "fotos/lanzamientos/recargas-armonizacion-historia.jpg", texto: "¡Nuevos! Sets recarga para difusor · Esencias de Armonización 🌿"},
     {archivo: "fotos/lanzamientos/recargas-armonizacion-1.jpg", texto: "Esencias de Armonización · armonizar tus espacios es armonizar tu vida 🌿"},
     {archivo: "fotos/lanzamientos/recargas-armonizacion-precio-1-v2.jpg", texto: "Recarga de difusor 150 ml con varillas · Purificación, Equilibrio y Protección · $33.699 c/u · 1,55 pts 🌿"},

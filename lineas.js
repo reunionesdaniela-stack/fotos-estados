@@ -1638,6 +1638,46 @@ window.LINEAS = [
         "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-green-week-esenciales-240.jpg",
         "texto": "Green Week Esenciales 240 ml 🧡 35% OFF · $9.399 c/u (antes $14.399) · Capullos de Lino, Jengibre Limón & Rosas, Papaya & Frambuesa, Lima & Menta, Coco & Avellanas, Cedro & Jazmín y Verbena & Petitgrain · No incluyen gatillos",
         "alta": "2026-12-24"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-coco-avellanas.jpg",
+        "texto": "Green Week · Aromatizante de Ambientes Coco & Avellanas · dulce, fresco y gourmand 🥥 · 240 ml · $9.399 (antes $14.399) · 35% OFF · No incluye gatillo",
+        "alta": "2026-12-24"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-papaya-frambuesa.jpg",
+        "texto": "Green Week · Aromatizante de Ambientes Papaya & Frambuesa · frutal, dulce y fresco 🍓 · 240 ml · $9.399 (antes $14.399) · 35% OFF · No incluye gatillo",
+        "alta": "2026-12-24"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-lima-menta.jpg",
+        "texto": "Green Week · Aromatizante de Ambientes Lima & Menta · brinda energía 🍋 · 240 ml · $9.399 (antes $14.399) · 35% OFF · No incluye gatillo",
+        "alta": "2026-12-24"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-cedro-jazmin.jpg",
+        "texto": "Green Week · Aromatizante de Ambientes Cedro & Jazmín · floral amaderado, calidez y elegancia 🤍 · 240 ml · $9.399 (antes $14.399) · 35% OFF · No incluye gatillo",
+        "alta": "2026-12-24"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-verbena-petitgrain.jpg",
+        "texto": "Green Week · Aromatizante de Ambientes Verbena & Petitgrain · cítrico, verde y fresco 🌿 · 240 ml · $9.399 (antes $14.399) · 35% OFF · No incluye gatillo",
+        "alta": "2026-12-24"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-jengibre-limon-rosas.jpg",
+        "texto": "Green Week · Aromatizante de Ambientes Jengibre, Limón & Rosas · cítrico y chispeante 🍋 · 240 ml · $9.399 (antes $14.399) · 35% OFF · No incluye gatillo",
+        "alta": "2026-12-24"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-capullos-de-lino.jpg",
+        "texto": "Green Week · Aromatizante de Ambientes Capullos de Lino · olorcito a limpio 💜 · 240 ml · $9.399 (antes $14.399) · 35% OFF · No incluye gatillo",
+        "alta": "2026-12-24"
+      },
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-los-7-aromas.jpg",
+        "texto": "Green Week Línea Esenciales 🧡 Los 7 aromas de 240 ml a $9.399 c/u (antes $14.399) · 35% OFF · No incluyen gatillos. ¡Pedime el tuyo!",
+        "alta": "2026-12-24"
       }
     ]
   },

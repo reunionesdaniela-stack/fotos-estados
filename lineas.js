@@ -1631,6 +1631,17 @@ window.LINEAS = [
     ]
   },
   {
+    "nombre": "Green Week · Esenciales 240 ml",
+    "hasta": "2026-12-30T00:00",
+    "fotos": [
+      {
+        "archivo": "fotos/lineas/green-week-esenciales/2026-12-24-green-week-esenciales-240.jpg",
+        "texto": "Green Week Esenciales 240 ml 🧡 35% OFF · $9.399 c/u (antes $14.399) · Capullos de Lino, Jengibre Limón & Rosas, Papaya & Frambuesa, Lima & Menta, Coco & Avellanas, Cedro & Jazmín y Verbena & Petitgrain · No incluyen gatillos",
+        "alta": "2026-12-24"
+      }
+    ]
+  },
+  {
     "nombre": "Green Week · Glicinas & Violetas",
     "hasta": "2026-12-23T00:00",
     "fotos": [

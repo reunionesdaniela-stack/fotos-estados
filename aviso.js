@@ -19,13 +19,13 @@ window.AVISO = {
 window.OFERTA = {
   mostrar: true,
   etiqueta: "Green Week",
-  titulo: "Green Week Glicinas & Violetas",
-  texto: "35% OFF en aromatizantes de ambientes, difusor de aromas y recarga 💜",
-  imagen: "fotos/lineas/green-week-glicinas-violetas/2026-12-17-green-week-oficial.jpg",
-  boton: "Ver fotos",
-  linea: "Green Week · Glicinas & Violetas",
+  titulo: "Green Week Esenciales 240 ml",
+  texto: "35% OFF: $9.399 c/u en los 7 aromas de la Línea Esenciales (no incluyen gatillos) 🧡",
+  imagen: "fotos/lineas/green-week-esenciales/2026-12-24-green-week-esenciales-240.jpg",
+  boton: "Ver foto",
+  linea: "Green Week · Esenciales 240 ml",
   ventana: true,
-  hasta: "2026-12-23T00:00"
+  hasta: "2026-12-30T00:00"
 };
 
 /* Guía de regalos: tarjeta en el inicio con «Ver guía» (abre el PDF) y «Compartir guía» (manda el PDF por WhatsApp).

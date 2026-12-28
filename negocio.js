@@ -1,8 +1,8 @@
 /* Números del negocio para la calculadora (de la planilla de cálculo de ganancias).
    Si cambia el valor del punto, alcanza con cambiar precioPublico: el resto se calcula solo.
    factor = la parte del precio de catálogo que paga cada categoría por punto. */
-const PUNTO = 20999;              // 1 punto = $20.999 a precio de catálogo
-const ESENCIAL_240 = 12499;       // Esencial 240 ml a precio de catálogo (el de 500 ml vale 1 punto)
+const PUNTO = 21799;              // 1 punto = $21.799 a precio de catálogo
+const ESENCIAL_240 = 12999;       // Esencial 240 ml a precio de catálogo (el de 500 ml vale 1 punto)
 const compra = factor => Math.round(PUNTO * factor * 100) / 100;
 window.NEGOCIO = {
   precioPublico: PUNTO,

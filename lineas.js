@@ -9,67 +9,67 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/esenciales/capullos-de-lino.jpg",
-        "texto": "Capullos de Lino · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Capullos de Lino · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/glicinas-y-violetas.jpg",
-        "texto": "Glicinas & Violetas · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Glicinas & Violetas · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/lavanda.jpg",
-        "texto": "Lavanda · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Lavanda · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/nardos-y-magnolias.jpg",
-        "texto": "Nardos & Magnolias · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Nardos & Magnolias · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/asarina.jpg",
-        "texto": "Asarina · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Asarina · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/cedro-y-jazmin.jpg",
-        "texto": "Cedro & Jazmín · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Cedro & Jazmín · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/peonias-y-oud.jpg",
-        "texto": "Peonías & Oud · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Peonías & Oud · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/jengibre-limon-y-rosas.jpg",
-        "texto": "Jengibre, Limón & Rosas · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Jengibre, Limón & Rosas · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/praline-y-rosa-china.jpg",
-        "texto": "Praliné & Rosa China · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Praliné & Rosa China · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/vainilla-y-caramelo.jpg",
-        "texto": "Vainilla & Caramelo · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Vainilla & Caramelo · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/coco-y-avellanas.jpg",
-        "texto": "Coco & Avellanas · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Coco & Avellanas · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/lima-y-menta.jpg",
-        "texto": "Lima & Menta · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Lima & Menta · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/verbena-y-petitgrain.jpg",
-        "texto": "Verbena & Petitgrain · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Verbena & Petitgrain · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/te-verde-y-cedron.jpg",
-        "texto": "Té Verde & Cedrón · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Té Verde & Cedrón · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/mango-y-anana.jpg",
-        "texto": "Mango & Ananá · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Mango & Ananá · 500 ml $21.799 · 240 ml $12.999 🌿"
       },
       {
         "archivo": "fotos/lineas/esenciales/papaya-y-frambuesa.jpg",
-        "texto": "Papaya & Frambuesa · 500 ml $20.999 · 240 ml $12.499 🌿"
+        "texto": "Papaya & Frambuesa · 500 ml $21.799 · 240 ml $12.999 🌿"
       }
     ]
   },
@@ -78,42 +78,42 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/esenciales/difusor-capullos-de-lino.jpg",
-        "texto": "Capullos de Lino · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "texto": "Capullos de Lino · Difusor 100 ml $32.299 · Recarga $21.899 🌿",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/difusor-glicinas-y-violetas.jpg",
-        "texto": "Glicinas & Violetas · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "texto": "Glicinas & Violetas · Difusor 100 ml $32.299 · Recarga $21.899 🌿",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/difusor-nardos-y-magnolias.jpg",
-        "texto": "Nardos & Magnolias · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "texto": "Nardos & Magnolias · Difusor 100 ml $32.299 · Recarga $21.899 🌿",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/difusor-jengibre-limon-y-rosas.jpg",
-        "texto": "Jengibre, Limón & Rosas · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "texto": "Jengibre, Limón & Rosas · Difusor 100 ml $32.299 · Recarga $21.899 🌿",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/difusor-vainilla-y-caramelo.jpg",
-        "texto": "Vainilla & Caramelo · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "texto": "Vainilla & Caramelo · Difusor 100 ml $32.299 · Recarga $21.899 🌿",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/difusor-lima-y-menta.jpg",
-        "texto": "Lima & Menta · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "texto": "Lima & Menta · Difusor 100 ml $32.299 · Recarga $21.899 🌿",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/difusor-te-verde-y-cedron.jpg",
-        "texto": "Té Verde & Cedrón · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "texto": "Té Verde & Cedrón · Difusor 100 ml $32.299 · Recarga $21.899 🌿",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/esenciales/difusor-papaya-y-frambuesa.jpg",
-        "texto": "Papaya & Frambuesa · Difusor 100 ml $30.999 · Recarga $20.999 🌿",
+        "texto": "Papaya & Frambuesa · Difusor 100 ml $32.299 · Recarga $21.899 🌿",
         "alta": "2026-12-07"
       }
     ]
@@ -123,111 +123,111 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/botica/biofeet.jpg",
-        "texto": "Spray Biofeet 100 ml · $23.499 🌱"
+        "texto": "Spray Biofeet 100 ml · $24.399 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/biofree.jpg",
-        "texto": "Spray Biofree 100 ml · $28.499 🌱"
+        "texto": "Spray Biofree 100 ml · $29.599 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/bioaliv.jpg",
-        "texto": "Spray Bioaliv 100 ml · $46.799 🌱"
+        "texto": "Spray Bioaliv 100 ml · $48.599 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/biocalm.jpg",
-        "texto": "Spray Biocalm 100 ml · $20.499 🌱"
+        "texto": "Spray Biocalm 100 ml · $21.299 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/jabon-liquido-naranja.jpg",
-        "texto": "Jabón Líquido Naranja 250 ml · con bomba $22.899 · repuesto $20.699 🌱"
+        "texto": "Jabón Líquido Naranja 250 ml · con bomba $23.799 · repuesto $21.499 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/roll-on-dulces-suenos.jpg",
-        "texto": "Aceite corporal Dulces Sueños 10 ml · $22.999 🌱"
+        "texto": "Aceite corporal Dulces Sueños 10 ml · $23.899 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/roll-on-alivio.jpg",
-        "texto": "Aceite corporal Alivio 10 ml · $22.999 🌱"
+        "texto": "Aceite corporal Alivio 10 ml · $23.899 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/roll-on-seduccion.jpg",
-        "texto": "Aceite corporal Seducción 10 ml · $22.999 🌱"
+        "texto": "Aceite corporal Seducción 10 ml · $23.899 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/roll-on-vitalidad.jpg",
-        "texto": "Aceite corporal Vitalidad 10 ml · $22.999 🌱"
+        "texto": "Aceite corporal Vitalidad 10 ml · $23.899 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/roll-on-claridad.jpg",
-        "texto": "Aceite corporal Claridad 10 ml · $22.999 🌱"
+        "texto": "Aceite corporal Claridad 10 ml · $23.899 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/oleo-35.jpg",
-        "texto": "Óleo 35+ · blend 10 ml $28.499 🌱"
+        "texto": "Óleo 35+ · blend 10 ml $29.599 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/tea-tree-tomillo-oregano.jpg",
-        "texto": "Tea Tree, Tomillo & Orégano · blend 10 ml $28.799 🌱"
+        "texto": "Tea Tree, Tomillo & Orégano · blend 10 ml $29.999 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/aceite-lavanda.jpg",
-        "texto": "Aceite esencial de Lavanda 10 ml · $35.699 🌱"
+        "texto": "Aceite esencial de Lavanda 10 ml · $36.999 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/aceite-eucalipto.jpg",
-        "texto": "Aceite esencial de Eucalipto 10 ml · $24.499 🌱"
+        "texto": "Aceite esencial de Eucalipto 10 ml · $25.499 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/aceite-enebro.jpg",
-        "texto": "Aceite esencial de Enebro 10 ml · $35.999 (30% OFF) 🌱"
+        "texto": "Aceite esencial de Enebro 10 ml · $46.799 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/anfora.jpg",
-        "texto": "Ánfora para Aromaterapia · $5.299 🌱"
+        "texto": "Ánfora para Aromaterapia · $5.499 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/aceite-naranja.jpg",
-        "texto": "Aceite esencial de Naranja 10 ml · $19.499 🌱"
+        "texto": "Aceite esencial de Naranja 10 ml · $20.299 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/aceite-limon.jpg",
-        "texto": "Aceite esencial de Limón 10 ml · $15.699 (30% OFF) 🌱"
+        "texto": "Aceite esencial de Limón 10 ml · $20.299 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/aceite-romero.jpg",
-        "texto": "Aceite esencial de Romero 10 ml · $24.899 🌱"
+        "texto": "Aceite esencial de Romero 10 ml · $25.899 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/aceite-menta.jpg",
-        "texto": "Aceite esencial de Menta 10 ml · $24.499 🌱"
+        "texto": "Aceite esencial de Menta 10 ml · $25.499 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/aceite-almendras-dulces.jpg",
-        "texto": "Aceite Puro de Almendras Dulces 55 ml · $35.699 🌱"
+        "texto": "Aceite Puro de Almendras Dulces 55 ml · $36.999 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/crema-manos-almendras.jpg",
-        "texto": "Crema Manos y Uñas Almendras Dulces 75 ml · $18.999 🌱"
+        "texto": "Crema Manos y Uñas Almendras Dulces 75 ml · $19.799 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/exfoliante-almendras.jpg",
-        "texto": "Exfoliante Manos y Cuerpo Almendras Dulces 100 ml · $18.999 🌱"
+        "texto": "Exfoliante Manos y Cuerpo Almendras Dulces 100 ml · $19.799 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/emulsion-almendras.jpg",
-        "texto": "Emulsión Corporal Almendras Dulces 200 ml · $25.499 🌱"
+        "texto": "Emulsión Corporal Almendras Dulces 200 ml · $26.499 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/emulsion-lavanda.jpg",
-        "texto": "Emulsión Corporal Lavanda 200 ml · $20.499 (30% OFF) 🌱"
+        "texto": "Emulsión Corporal Lavanda 200 ml · $26.499 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/crema-manos-lavanda.jpg",
-        "texto": "Crema Manos y Uñas Lavanda 75 ml · $18.999 🌱"
+        "texto": "Crema Manos y Uñas Lavanda 75 ml · $19.799 🌱"
       },
       {
         "archivo": "fotos/lineas/botica/emulsion-enebro.jpg",
-        "texto": "Emulsión Corporal Enebro 100 ml · $32.499 🌱"
+        "texto": "Emulsión Corporal Enebro 100 ml · $33.799 🌱"
       }
     ]
   },
@@ -236,72 +236,72 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/dermaelia/gel-limpieza.jpg",
-        "texto": "Gel de Limpieza sin sulfatos Dermaelia · purifica y equilibra · todo tipo de piel · 95 ml $22.999 ✨",
+        "texto": "Gel de Limpieza sin sulfatos Dermaelia · purifica y equilibra · todo tipo de piel · 95 ml $23.899 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/gel-limpieza-2.jpg",
-        "texto": "Gel de Limpieza sin sulfatos Dermaelia · purifica y equilibra · todo tipo de piel · 95 ml $22.999 ✨",
+        "texto": "Gel de Limpieza sin sulfatos Dermaelia · purifica y equilibra · todo tipo de piel · 95 ml $23.899 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/emulsion-limpieza.jpg",
-        "texto": "Emulsión de Limpieza Dermaelia · desmaquilla y suaviza · apta piel sensible · 95 ml $23.799 ✨",
+        "texto": "Emulsión de Limpieza Dermaelia · desmaquilla y suaviza · apta piel sensible · 95 ml $24.699 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/emulsion-limpieza-2.jpg",
-        "texto": "Emulsión de Limpieza Dermaelia · desmaquilla y suaviza · apta piel sensible · 95 ml $23.799 ✨",
+        "texto": "Emulsión de Limpieza Dermaelia · desmaquilla y suaviza · apta piel sensible · 95 ml $24.699 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/desmaquillante-bifasico.jpg",
-        "texto": "Desmaquillante Bifásico Dermaelia · desmaquilla y suaviza · ojos, labios y rostro · 100 ml $24.699 ✨",
+        "texto": "Desmaquillante Bifásico Dermaelia · desmaquilla y suaviza · ojos, labios y rostro · 100 ml $25.699 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/exfoliante-facial.jpg",
-        "texto": "Exfoliante Facial Dermaelia · ilumina y suaviza · con partículas de arroz · 50 ml $25.499 ✨",
+        "texto": "Exfoliante Facial Dermaelia · ilumina y suaviza · con partículas de arroz · 50 ml $26.499 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/exfoliante-facial-2.jpg",
-        "texto": "Exfoliante Facial Dermaelia · ilumina y suaviza · con partículas de arroz · 50 ml $25.499 ✨",
+        "texto": "Exfoliante Facial Dermaelia · ilumina y suaviza · con partículas de arroz · 50 ml $26.499 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/hidratante-dia-secas.jpg",
-        "texto": "Hidratante Día FPS 25 Dermaelia · pieles normales a secas · nutre y repara · 50 ml $30.999 ✨",
+        "texto": "Hidratante Día FPS 25 Dermaelia · pieles normales a secas · nutre y repara · 50 ml $32.299 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/hidratante-dia-secas-2.jpg",
-        "texto": "Hidratante Día FPS 25 Dermaelia · pieles normales a secas · nutre y repara · 50 ml $30.999 ✨",
+        "texto": "Hidratante Día FPS 25 Dermaelia · pieles normales a secas · nutre y repara · 50 ml $32.299 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/hidratante-dia-mixtas.jpg",
-        "texto": "Hidratante Día FPS 25 Dermaelia · pieles mixtas a oleosas · equilibra y matifica · 50 ml $30.999 ✨",
+        "texto": "Hidratante Día FPS 25 Dermaelia · pieles mixtas a oleosas · equilibra y matifica · 50 ml $32.299 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/hidratante-dia-mixtas-2.jpg",
-        "texto": "Hidratante Día FPS 25 Dermaelia · pieles mixtas a oleosas · equilibra y matifica · 50 ml $30.999 ✨",
+        "texto": "Hidratante Día FPS 25 Dermaelia · pieles mixtas a oleosas · equilibra y matifica · 50 ml $32.299 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/hidratante-noche.jpg",
-        "texto": "Hidratante Noche Dermaelia · regenera y reafirma · todo tipo de piel · 50 ml $30.999 ✨",
+        "texto": "Hidratante Noche Dermaelia · regenera y reafirma · todo tipo de piel · 50 ml $32.299 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/hidratante-noche-2.jpg",
-        "texto": "Hidratante Noche Dermaelia · regenera y reafirma · todo tipo de piel · 50 ml $30.999 ✨",
+        "texto": "Hidratante Noche Dermaelia · regenera y reafirma · todo tipo de piel · 50 ml $32.299 ✨",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/dermaelia/serum-contorno-ojos.jpg",
-        "texto": "Serum & Contorno de Ojos Dermaelia · hidrata y revitaliza · 30 ml $44.699 ✨",
+        "texto": "Serum & Contorno de Ojos Dermaelia · hidrata y revitaliza · 30 ml $46.499 ✨",
         "alta": "2026-12-07"
       }
     ]
@@ -311,99 +311,99 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/be-masculinas/01-ysl.jpg",
-        "texto": "BE inspirado en Y de Yves Saint Laurent · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Y de Yves Saint Laurent · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/02-212-men.jpg",
-        "texto": "BE inspirado en 212 Men de Carolina Herrera · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en 212 Men de Carolina Herrera · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/03-212-sexy.jpg",
-        "texto": "BE inspirado en 212 Sexy Men de Carolina Herrera · Eau de Parfum 60 ml $28.999 (30% OFF) 🖤"
+        "texto": "BE inspirado en 212 Sexy Men de Carolina Herrera · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/04-212-vip.jpg",
-        "texto": "BE inspirado en 212 VIP Men de Carolina Herrera · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en 212 VIP Men de Carolina Herrera · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/05-acqua-di-gio.jpg",
-        "texto": "BE inspirado en Acqua di Giò de Giorgio Armani · Eau de Parfum 60 ml $28.999 (30% OFF) 🖤"
+        "texto": "BE inspirado en Acqua di Giò de Giorgio Armani · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/06-acqua-di-gio-profondo.jpg",
-        "texto": "BE inspirado en Acqua di Giò Profondo de Giorgio Armani · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Acqua di Giò Profondo de Giorgio Armani · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/07-ch-men.jpg",
-        "texto": "BE inspirado en Carolina Herrera Men · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Carolina Herrera Men · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/08-boss.jpg",
-        "texto": "BE inspirado en Boss de Hugo Boss · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Boss de Hugo Boss · Eau de Parfum 60 ml $29.999 (30% OFF) 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/09-boss-bottled-absolu.jpg",
-        "texto": "BE inspirado en Boss Bottled Absolu de Hugo Boss · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Boss Bottled Absolu de Hugo Boss · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/10-invictus.jpg",
-        "texto": "BE inspirado en Invictus de Paco Rabanne · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Invictus de Paco Rabanne · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/11-invictus-intense.jpg",
-        "texto": "BE inspirado en Invictus Intense de Paco Rabanne · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Invictus Intense de Paco Rabanne · Eau de Parfum 60 ml $29.999 (30% OFF) 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/12-bad-boy.jpg",
-        "texto": "BE inspirado en Bad Boy de Carolina Herrera · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Bad Boy de Carolina Herrera · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/13-kenzo-pour-homme.jpg",
-        "texto": "BE inspirado en Kenzo pour Homme · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Kenzo pour Homme · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/14-ck-one.jpg",
-        "texto": "BE inspirado en CK One de Calvin Klein · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en CK One de Calvin Klein · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/15-one-million-lucky.jpg",
-        "texto": "BE inspirado en One Million Lucky de Paco Rabanne · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en One Million Lucky de Paco Rabanne · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/16-one-million.jpg",
-        "texto": "BE inspirado en One Million de Paco Rabanne · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en One Million de Paco Rabanne · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/17-one-million-intense.jpg",
-        "texto": "BE inspirado en One Million Intense de Paco Rabanne · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en One Million Intense de Paco Rabanne · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/18-one-million-prive.jpg",
-        "texto": "BE inspirado en One Million Privé de Paco Rabanne · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en One Million Privé de Paco Rabanne · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/19-polo-black.jpg",
-        "texto": "BE inspirado en Polo Black de Ralph Lauren · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Polo Black de Ralph Lauren · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/20-polo-blue.jpg",
-        "texto": "BE inspirado en Polo Blue de Ralph Lauren · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Polo Blue de Ralph Lauren · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/21-sauvage.jpg",
-        "texto": "BE inspirado en Sauvage de Dior · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Sauvage de Dior · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/22-phantom.jpg",
-        "texto": "BE inspirado en Phantom de Paco Rabanne · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Phantom de Paco Rabanne · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/23-asad.jpg",
-        "texto": "BE inspirado en Asad de Lattafa · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Asad de Lattafa · Eau de Parfum 60 ml $37.499 🖤"
       },
       {
         "archivo": "fotos/lineas/be-masculinas/24-al-noble-wazeer.jpg",
-        "texto": "BE inspirado en Al Noble Wazeer de Lattafa · Eau de Parfum 60 ml $35.999 🖤"
+        "texto": "BE inspirado en Al Noble Wazeer de Lattafa · Eau de Parfum 60 ml $37.499 🖤"
       }
     ]
   },
@@ -412,27 +412,27 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/be-femeninas/01-212.jpg",
-        "texto": "BE inspirado en 212 de Carolina Herrera · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en 212 de Carolina Herrera · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/02-212-sexy.jpg",
-        "texto": "BE inspirado en 212 Sexy de Carolina Herrera · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en 212 Sexy de Carolina Herrera · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/03-212-vip.jpg",
-        "texto": "BE inspirado en 212 VIP de Carolina Herrera · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en 212 VIP de Carolina Herrera · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/04-5th-avenue.jpg",
-        "texto": "BE inspirado en 5th Avenue de Elizabeth Arden · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en 5th Avenue de Elizabeth Arden · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/05-acqua-di-gioia.jpg",
-        "texto": "BE inspirado en Acqua di Gioia de Giorgio Armani · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Acqua di Gioia de Giorgio Armani · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/06-ange-ou-demon.jpg",
-        "texto": "BE inspirado en Ange ou Démon de Givenchy · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Ange ou Démon de Givenchy · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/07-anais-anais.jpg",
@@ -440,127 +440,127 @@ window.LINEAS = [
       },
       {
         "archivo": "fotos/lineas/be-femeninas/08-be-delicious.jpg",
-        "texto": "BE inspirado en Be Delicious de DKNY · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Be Delicious de DKNY · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/09-ch-woman.jpg",
-        "texto": "BE inspirado en CH Woman de Carolina Herrera · Eau de Parfum $28.999 (30% OFF) 🌸"
+        "texto": "BE inspirado en CH Woman de Carolina Herrera · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/10-ch.jpg",
-        "texto": "BE inspirado en CH de Carolina Herrera · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en CH de Carolina Herrera · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/11-chanel-n-5.jpg",
-        "texto": "BE inspirado en Chanel N° 5 · Eau de Parfum $28.999 (30% OFF) 🌸"
+        "texto": "BE inspirado en Chanel N° 5 · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/12-cool-water-woman.jpg",
-        "texto": "BE inspirado en Cool Water Woman de Davidoff · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Cool Water Woman de Davidoff · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/13-flower.jpg",
-        "texto": "BE inspirado en Flower de Kenzo · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Flower de Kenzo · Eau de Parfum $29.999 (30% OFF) 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/14-fame.jpg",
-        "texto": "BE inspirado en Fame de Paco Rabanne · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Fame de Paco Rabanne · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/15-good-girl.jpg",
-        "texto": "BE inspirado en Good Girl de Carolina Herrera · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Good Girl de Carolina Herrera · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/16-idole.jpg",
-        "texto": "BE inspirado en Idôle de Lancôme · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Idôle de Lancôme · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/17-j-adore.jpg",
-        "texto": "BE inspirado en J'adore de Dior · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en J'adore de Dior · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/18-la-vie-est-belle.jpg",
-        "texto": "BE inspirado en La Vie Est Belle de Lancôme · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en La Vie Est Belle de Lancôme · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/19-la-vie-est-belle-intensement.jpg",
-        "texto": "BE inspirado en La Vie Est Belle Intensément de Lancôme · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en La Vie Est Belle Intensément de Lancôme · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/20-lady-million.jpg",
-        "texto": "BE inspirado en Lady Million de Paco Rabanne · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Lady Million de Paco Rabanne · Eau de Parfum $29.999 (30% OFF) 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/21-l-elixir.jpg",
-        "texto": "BE inspirado en L'Elixir de Kenzo · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en L'Elixir de Kenzo · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/22-light-blue.jpg",
-        "texto": "BE inspirado en Light Blue de Dolce & Gabbana · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Light Blue de Dolce & Gabbana · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/23-libre.jpg",
-        "texto": "BE inspirado en Libre de YSL · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Libre de YSL · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/24-l-interdit.jpg",
-        "texto": "BE inspirado en L'Interdit de Givenchy · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en L'Interdit de Givenchy · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/25-my-way.jpg",
-        "texto": "BE inspirado en My Way de Giorgio Armani · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en My Way de Giorgio Armani · Eau de Parfum $29.999 (30% OFF) 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/26-nina.jpg",
-        "texto": "BE inspirado en Nina de Nina Ricci · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Nina de Nina Ricci · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/27-nina-l-extase.jpg",
-        "texto": "BE inspirado en Nina L'Extase de Nina Ricci · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Nina L'Extase de Nina Ricci · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/28-olympea.jpg",
-        "texto": "BE inspirado en Olympéa de Paco Rabanne · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Olympéa de Paco Rabanne · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/29-olympea-intense.jpg",
-        "texto": "BE inspirado en Olympéa Intense de Paco Rabanne · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Olympéa Intense de Paco Rabanne · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/30-poison-girl.jpg",
-        "texto": "BE inspirado en Poison Girl de Dior · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Poison Girl de Dior · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/31-ralph.jpg",
-        "texto": "BE inspirado en Ralph de Ralph Lauren · Eau de Parfum $28.999 (30% OFF) 🌸"
+        "texto": "BE inspirado en Ralph de Ralph Lauren · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/32-si.jpg",
-        "texto": "BE inspirado en Sì de Giorgio Armani · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Sì de Giorgio Armani · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/33-tommy-girl.jpg",
-        "texto": "BE inspirado en Tommy Girl de Tommy Hilfiger · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Tommy Girl de Tommy Hilfiger · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/34-tresor.jpg",
-        "texto": "BE inspirado en Trésor de Lancôme · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Trésor de Lancôme · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/35-very-irresistible.jpg",
-        "texto": "BE inspirado en Very Irrésistible de Givenchy · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Very Irrésistible de Givenchy · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/36-the-scent-elixir.jpg",
-        "texto": "BE inspirado en The Scent Elixir de Boss · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en The Scent Elixir de Boss · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/37-yara.jpg",
-        "texto": "BE inspirado en Yara de Lattafa · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en Yara de Lattafa · Eau de Parfum $37.499 🌸"
       },
       {
         "archivo": "fotos/lineas/be-femeninas/38-la-bomba.jpg",
-        "texto": "BE inspirado en La Bomba de Carolina Herrera · Eau de Parfum $35.999 🌸"
+        "texto": "BE inspirado en La Bomba de Carolina Herrera · Eau de Parfum $37.499 🌸"
       }
     ]
   },
@@ -569,27 +569,27 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/inspira/creo.jpg",
-        "texto": "Inspira Creo · cítrica amaderada · Eau de Parfum 100 ml $54.499 ✨"
+        "texto": "Inspira Creo · cítrica amaderada · Eau de Parfum 100 ml $56.599 ✨"
       },
       {
         "archivo": "fotos/lineas/inspira/descubro.jpg",
-        "texto": "Inspira Descubro · gourmand · Eau de Parfum 100 ml $54.499 ✨"
+        "texto": "Inspira Descubro · gourmand · Eau de Parfum 100 ml $56.599 ✨"
       },
       {
         "archivo": "fotos/lineas/inspira/siento.jpg",
-        "texto": "Inspira Siento · floral especiada · Eau de Parfum 100 ml $54.499 ✨"
+        "texto": "Inspira Siento · floral especiada · Eau de Parfum 100 ml $56.599 ✨"
       },
       {
         "archivo": "fotos/lineas/inspira/conecto.jpg",
-        "texto": "Inspira Conecto · amaderada especiada · Eau de Parfum 100 ml $54.499 ✨"
+        "texto": "Inspira Conecto · amaderada especiada · Eau de Parfum 100 ml $56.599 ✨"
       },
       {
         "archivo": "fotos/lineas/inspira/vibro.jpg",
-        "texto": "Inspira Vibro · amaderada especiada · Eau de Parfum 100 ml $54.499 ✨"
+        "texto": "Inspira Vibro · amaderada especiada · Eau de Parfum 100 ml $56.599 ✨"
       },
       {
         "archivo": "fotos/lineas/inspira/amo.jpg",
-        "texto": "¡Nuevo! Inspira AMO · floral acuático · Eau de Parfum 100 ml $43.599 promo ✨",
+        "texto": "¡Nuevo! Inspira AMO · floral acuático · Eau de Parfum 100 ml $56.599 ✨",
         "alta": "2026-12-06"
       }
     ]
@@ -599,47 +599,47 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/alma-botanica/maracuya.jpg",
-        "texto": "Alma Botánica Maracuyá · Repuesto 330 ml $19.499 · Difusor 250 ml $39.299 🍃"
+        "texto": "Alma Botánica Maracuyá · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/arbol-de-higo.jpg",
-        "texto": "Alma Botánica Árbol de Higo · Repuesto 330 ml $15.699 (30% OFF) · Difusor 250 ml $31.599 (30% OFF) · Hornillo 10 ml $11.499 🍃"
+        "texto": "Alma Botánica Árbol de Higo · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 · Hornillo 10 ml $11.999 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/flor-de-cerezo.jpg",
-        "texto": "Alma Botánica Flor de Cerezo · Repuesto 330 ml $19.499 · Difusor 250 ml $39.299 🍃"
+        "texto": "Alma Botánica Flor de Cerezo · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/flor-de-nispero.jpg",
-        "texto": "Alma Botánica Flor de Níspero · Repuesto 330 ml $19.499 · Difusor 250 ml $39.299 🍃"
+        "texto": "Alma Botánica Flor de Níspero · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/tangerina.jpg",
-        "texto": "Alma Botánica Tangerina · Repuesto 330 ml $19.499 · Difusor 250 ml $39.299 · Hornillo 10 ml $11.499 🍃"
+        "texto": "Alma Botánica Tangerina · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 · Hornillo 10 ml $11.999 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/jazmin-del-cabo.jpg",
-        "texto": "Alma Botánica Jazmín del Cabo · Repuesto 330 ml $19.499 · Difusor 250 ml $39.299 · Hornillo 10 ml $11.499 🍃"
+        "texto": "Alma Botánica Jazmín del Cabo · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 · Hornillo 10 ml $11.999 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/rosa-bulgara.jpg",
-        "texto": "Alma Botánica Rosa Búlgara · Repuesto 330 ml $19.499 · Difusor 250 ml $39.299 · Hornillo 10 ml $11.499 🍃"
+        "texto": "Alma Botánica Rosa Búlgara · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 · Hornillo 10 ml $11.999 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/lemongrass.jpg",
-        "texto": "Alma Botánica Lemongrass · Repuesto 330 ml $19.499 · Difusor 250 ml $39.299 🍃"
+        "texto": "Alma Botánica Lemongrass · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/canela-de-ceylan.jpg",
-        "texto": "Alma Botánica Canela de Ceylán · Repuesto 330 ml $19.499 · Difusor 250 ml $39.299 🍃"
+        "texto": "Alma Botánica Canela de Ceylán · Repuesto 330 ml $20.199 · Difusor 250 ml $40.899 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/sandalo.jpg",
-        "texto": "Alma Botánica Sándalo · Repuesto 330 ml $19.499 · Hornillo 10 ml $11.499 🍃"
+        "texto": "Alma Botánica Sándalo · Repuesto 330 ml $20.199 · Hornillo 10 ml $11.999 🍃"
       },
       {
         "archivo": "fotos/lineas/alma-botanica/haba-tonka.jpg",
-        "texto": "Alma Botánica Haba Tonka · Repuesto 330 ml $19.499 · Hornillo 10 ml $11.499 🍃"
+        "texto": "Alma Botánica Haba Tonka · Repuesto 330 ml $20.199 · Hornillo 10 ml $11.999 🍃"
       }
     ]
   },
@@ -648,32 +648,32 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/hornillos/hornillo.jpg",
-        "texto": "Hornillo para Esencias · $38.999 promo 🕯️",
+        "texto": "Hornillo para Esencias · $40.599 🕯️",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/hornillos/alegria.jpg",
-        "texto": "Aromatizante para Hornillo Alegría · naranja & neroli · 10 ml $10.999 🕯️",
+        "texto": "Aromatizante para Hornillo Alegría · naranja & neroli · 10 ml $11.399 🕯️",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/hornillos/relax.jpg",
-        "texto": "Aromatizante para Hornillo Relax · lavanda & camomila · 10 ml $10.999 🕯️",
+        "texto": "Aromatizante para Hornillo Relax · lavanda & camomila · 10 ml $11.399 🕯️",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/hornillos/serenidad.jpg",
-        "texto": "Aromatizante para Hornillo Serenidad · tilo & miel · 10 ml $10.999 🕯️",
+        "texto": "Aromatizante para Hornillo Serenidad · tilo & miel · 10 ml $11.399 🕯️",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/hornillos/calidez.jpg",
-        "texto": "Aromatizante para Hornillo Calidez · palo santo & flores · 10 ml $10.999 🕯️",
+        "texto": "Aromatizante para Hornillo Calidez · palo santo & flores · 10 ml $11.399 🕯️",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/hornillos/equilibrio.jpg",
-        "texto": "Aromatizante para Hornillo Equilibrio · maderas & notas verdes · 10 ml $10.999 🕯️",
+        "texto": "Aromatizante para Hornillo Equilibrio · maderas & notas verdes · 10 ml $11.399 🕯️",
         "alta": "2026-12-06"
       }
     ]
@@ -683,12 +683,12 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/hamsa/hamsa-flowers.jpg",
-        "texto": "Hamsa Flowers · Aromatizante 330 ml $19.299 · Difusor 200 ml $36.499 · Hornillo 10 ml $11.499 🌹",
+        "texto": "Hamsa Flowers · Aromatizante 330 ml $19.999 · Difusor 200 ml $37.999 · Hornillo 10 ml $11.999 🌹",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/hamsa/hamsa-spices.jpg",
-        "texto": "Hamsa Spices · Aromatizante 330 ml $15.499 promo 🧡",
+        "texto": "Hamsa Spices · Aromatizante 330 ml $19.999 🧡",
         "alta": "2026-12-06"
       }
     ]
@@ -698,22 +698,22 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/la-patisserie/cookies.jpg",
-        "texto": "La Pâtisserie Cookies · Difusor 250 ml $39.299 🧁",
+        "texto": "La Pâtisserie Cookies · Difusor 250 ml $40.899 🧁",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/la-patisserie/lemon-pie.jpg",
-        "texto": "La Pâtisserie Lemon Pie · Difusor 250 ml $39.299 🧁",
+        "texto": "La Pâtisserie Lemon Pie · Difusor 250 ml $40.899 🧁",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/la-patisserie/apple-crumble.jpg",
-        "texto": "La Pâtisserie Apple Crumble · Difusor 250 ml $39.299 🧁",
+        "texto": "La Pâtisserie Apple Crumble · Difusor 250 ml $40.899 🧁",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/la-patisserie/creme-brulee.jpg",
-        "texto": "La Pâtisserie Crème Brûlée · Difusor 250 ml $39.299 🧁",
+        "texto": "La Pâtisserie Crème Brûlée · Difusor 250 ml $40.899 🧁",
         "alta": "2026-12-06"
       }
     ]
@@ -723,19 +723,19 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/armonia-textil/algodon.jpg",
-        "texto": "Armonía Textil Algodón · Textil 250 ml $15.999 · Difusor 250 ml $39.299 🤍"
+        "texto": "Armonía Textil Algodón · Textil 250 ml $16.499 · Difusor 250 ml $40.899 🤍"
       },
       {
         "archivo": "fotos/lineas/armonia-textil/organza.jpg",
-        "texto": "Armonía Textil Organza · Textil 250 ml $15.999 · Piedras 65 g $16.499 · Difusor 250 ml $39.299 🤍"
+        "texto": "Armonía Textil Organza · Textil 250 ml $16.499 · Piedras 65 g $16.999 · Difusor 250 ml $40.899 🤍"
       },
       {
         "archivo": "fotos/lineas/armonia-textil/lino.jpg",
-        "texto": "Armonía Textil Lino · Textil 250 ml $15.999 · Piedras 65 g $13.299 (30% OFF) · Difusor 250 ml $39.299 🤍"
+        "texto": "Armonía Textil Lino · Textil 250 ml $16.499 · Piedras 65 g $16.999 · Difusor 250 ml $40.899 🤍"
       },
       {
         "archivo": "fotos/lineas/armonia-textil/seda.jpg",
-        "texto": "Armonía Textil Seda · Textil 250 ml $15.999 · Piedras 65 g $16.499 · Difusor 250 ml $39.299 🤍"
+        "texto": "Armonía Textil Seda · Textil 250 ml $16.499 · Piedras 65 g $16.999 · Difusor 250 ml $40.899 🤍"
       }
     ]
   },
@@ -744,27 +744,27 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/agua-de-ropa/caricias-de-algodon.jpg",
-        "texto": "Agua para Ropa Caricias de Algodón · 500 ml $22.199 👕"
+        "texto": "Agua para Ropa Caricias de Algodón · 500 ml $22.999 👕"
       },
       {
         "archivo": "fotos/lineas/agua-de-ropa/toque-de-sol.jpg",
-        "texto": "Agua para Ropa Toque de Sol · 500 ml $22.199 👕"
+        "texto": "Agua para Ropa Toque de Sol · 500 ml $22.999 👕"
       },
       {
         "archivo": "fotos/lineas/agua-de-ropa/brisa-pura.jpg",
-        "texto": "Agua para Ropa Brisa Pura · 500 ml $22.199 👕"
+        "texto": "Agua para Ropa Brisa Pura · 500 ml $22.999 👕"
       },
       {
         "archivo": "fotos/lineas/agua-de-ropa/frescura-matinal.jpg",
-        "texto": "Agua para Ropa Frescura Matinal · 500 ml $22.199 👕"
+        "texto": "Agua para Ropa Frescura Matinal · 500 ml $22.999 👕"
       },
       {
         "archivo": "fotos/lineas/agua-de-ropa/pompas-de-jabon.jpg",
-        "texto": "Agua para Ropa Pompas de Jabón · 500 ml $22.199 👕"
+        "texto": "Agua para Ropa Pompas de Jabón · 500 ml $22.999 👕"
       },
       {
         "archivo": "fotos/lineas/agua-de-ropa/abrazo-de-suavidad.jpg",
-        "texto": "Agua para Ropa Abrazo de Suavidad · 500 ml $22.199 👕"
+        "texto": "Agua para Ropa Abrazo de Suavidad · 500 ml $22.999 👕"
       }
     ]
   },
@@ -773,27 +773,22 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/brumas/suenos-de-amor.jpg",
-        "texto": "Bruma para Almohada Sueños de Amor · 100 ml · con estuche $12.299 · repuesto $10.299 🌙",
+        "texto": "Bruma para Almohada Sueños de Amor · 100 ml · con estuche $12.799 · repuesto $10.699 🌙",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/brumas/suenos-de-alegria.jpg",
-        "texto": "Bruma para Almohada Sueños de Alegría · 100 ml · con estuche $12.299 · repuesto $10.299 🌙",
+        "texto": "Bruma para Almohada Sueños de Alegría · 100 ml · con estuche $12.799 · repuesto $10.699 🌙",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/brumas/suenos-de-calma.jpg",
-        "texto": "Bruma para Almohada Sueños de Calma · 100 ml · con estuche $12.299 · repuesto $10.299 🌙",
+        "texto": "Bruma para Almohada Sueños de Calma · 100 ml · con estuche $12.799 · repuesto $10.699 🌙",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/brumas/suenos-de-abundancia.jpg",
-        "texto": "Bruma para Almohada Sueños de Abundancia · 100 ml · con estuche $9.899 promo · repuesto $10.299 🌙",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/brumas/estuche-suenos.jpg",
-        "texto": "Estuche Sueños · 4 brumas para almohada (Amor, Alegría, Calma y Abundancia) · $39.599 promo 🎁",
+        "texto": "Bruma para Almohada Sueños de Abundancia · 100 ml · con estuche $12.799 · repuesto $10.699 🌙",
         "alta": "2026-12-07"
       }
     ]
@@ -803,17 +798,17 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/piedras/capullos-de-lino.jpg",
-        "texto": "Piedras Aromáticas Capullos de Lino · perfuman cajones y placares · 65 g $16.499 🤍",
+        "texto": "Piedras Aromáticas Capullos de Lino · perfuman cajones y placares · 65 g $16.999 🤍",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/piedras/frescura-matinal.jpg",
-        "texto": "Piedras Aromáticas Frescura Matinal · perfuman cajones y placares · 65 g $16.499 🤍",
+        "texto": "Piedras Aromáticas Frescura Matinal · perfuman cajones y placares · 65 g $16.999 🤍",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/piedras/brisa-pura.jpg",
-        "texto": "Piedras Aromáticas Brisa Pura · perfuman cajones y placares · 65 g $16.499 🤍",
+        "texto": "Piedras Aromáticas Brisa Pura · perfuman cajones y placares · 65 g $16.999 🤍",
         "alta": "2026-12-08"
       }
     ]
@@ -823,35 +818,35 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/premium/arabia.jpg",
-        "texto": "Línea Premium Arabia · $18.499 🌍"
+        "texto": "Línea Premium Arabia · $19.199 🌍"
       },
       {
         "archivo": "fotos/lineas/premium/toscana.jpg",
-        "texto": "Línea Premium Toscana · $14.899 (30% OFF) 🌍"
+        "texto": "Línea Premium Toscana · $19.199 🌍"
       },
       {
         "archivo": "fotos/lineas/premium/serrana.jpg",
-        "texto": "Línea Premium Serrana · $18.499 🌍"
+        "texto": "Línea Premium Serrana · $19.199 🌍"
       },
       {
         "archivo": "fotos/lineas/premium/alerces.jpg",
-        "texto": "Línea Premium Alerces · $18.499 🌍"
+        "texto": "Línea Premium Alerces · $19.199 🌍"
       },
       {
         "archivo": "fotos/lineas/premium/ipanema.jpg",
-        "texto": "Línea Premium Ipanema · $18.499 🌍"
+        "texto": "Línea Premium Ipanema · $19.199 🌍"
       },
       {
         "archivo": "fotos/lineas/premium/indonesia.jpg",
-        "texto": "Línea Premium Indonesia · $18.499 🌍"
+        "texto": "Línea Premium Indonesia · $19.199 🌍"
       },
       {
         "archivo": "fotos/lineas/premium/andalucia.jpg",
-        "texto": "Línea Premium Andalucía · $18.499 🌍"
+        "texto": "Línea Premium Andalucía · $19.199 🌍"
       },
       {
         "archivo": "fotos/lineas/premium/parisina.jpg",
-        "texto": "Línea Premium Parisina · $18.499 🌍"
+        "texto": "Línea Premium Parisina · $19.199 🌍"
       }
     ]
   },
@@ -860,56 +855,56 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/union.jpg",
-        "texto": "Esencia de Armonización Unión · aromatizante 300 ml $29.499 🌙"
+        "texto": "Esencia de Armonización Unión · aromatizante 300 ml $29.999 🌙"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/prosperidad.jpg",
-        "texto": "Esencia de Armonización Prosperidad · aromatizante 300 ml $29.499 🌙"
+        "texto": "Esencia de Armonización Prosperidad · aromatizante 300 ml $29.999 🌙"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/energia.jpg",
-        "texto": "Esencia de Armonización Energía · aromatizante 300 ml $29.499 🌙"
+        "texto": "Esencia de Armonización Energía · aromatizante 300 ml $29.999 🌙"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/proteccion.jpg",
-        "texto": "Esencia de Armonización Protección · aromatizante 300 ml $29.499 🌙"
+        "texto": "Esencia de Armonización Protección · aromatizante 300 ml $29.999 🌙"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/purificacion.jpg",
-        "texto": "Esencia de Armonización Purificación · aromatizante 300 ml $29.499 🌙"
+        "texto": "Esencia de Armonización Purificación · aromatizante 300 ml $29.999 🌙"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/equilibrio.jpg",
-        "texto": "Esencia de Armonización Equilibrio · aromatizante 300 ml $29.499 🌙"
+        "texto": "Esencia de Armonización Equilibrio · aromatizante 300 ml $29.999 🌙"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-union.jpg",
-        "texto": "Esencia de Armonización Unión · difusor 150 ml $47.999 🌙",
+        "texto": "Esencia de Armonización Unión · difusor 150 ml $49.499 🌙",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-prosperidad.jpg",
-        "texto": "Esencia de Armonización Prosperidad · difusor 150 ml $47.999 🌙",
+        "texto": "Esencia de Armonización Prosperidad · difusor 150 ml $49.499 🌙",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-energia.jpg",
-        "texto": "Esencia de Armonización Energía · difusor 150 ml $47.999 🌙",
+        "texto": "Esencia de Armonización Energía · difusor 150 ml $49.499 🌙",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-proteccion.jpg",
-        "texto": "Esencia de Armonización Protección · difusor 150 ml $47.999 🌙",
+        "texto": "Esencia de Armonización Protección · difusor 150 ml $49.499 🌙",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-purificacion.jpg",
-        "texto": "Esencia de Armonización Purificación · difusor 150 ml $47.999 🌙",
+        "texto": "Esencia de Armonización Purificación · difusor 150 ml $49.499 🌙",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/esencias-de-armonizacion/difusor-equilibrio.jpg",
-        "texto": "Esencia de Armonización Equilibrio · difusor 150 ml $47.999 🌙",
+        "texto": "Esencia de Armonización Equilibrio · difusor 150 ml $49.499 🌙",
         "alta": "2026-12-06"
       }
     ]
@@ -919,45 +914,45 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/hogar/limpiador-multiuso.jpg",
-        "texto": "Limpiador Multiuso · 800 ml $29.499 · 300 ml $14.499 · colaborás con TECHO 🏠"
+        "texto": "Limpiador Multiuso · 800 ml $30.699 · 300 ml $14.999 · colaborás con TECHO 🏠"
       },
       {
         "archivo": "fotos/lineas/hogar/limpiador-electronicos.jpg",
-        "texto": "Limpiador para Electrónicos 100 ml · $10.399 (30% OFF) · incluye paño 📱"
+        "texto": "Limpiador para Electrónicos 100 ml · $13.499 · incluye paño 📱"
       },
       {
         "archivo": "fotos/lineas/hogar/liquido-lavado-ropa.jpg",
-        "texto": "Líquido para Lavado de Ropa 800 ml · $36.499 · rinde 26 lavados 👕"
+        "texto": "Líquido para Lavado de Ropa 800 ml · $37.999 · rinde 26 lavados 👕"
       },
       {
         "archivo": "fotos/lineas/hogar/limpiador-automovil.jpg",
-        "texto": "Limpiador para Automóvil · 800 ml $29.799 · 300 ml $14.999 🚗"
+        "texto": "Limpiador para Automóvil · 800 ml $30.999 · 300 ml $15.599 🚗"
       },
       {
         "archivo": "fotos/lineas/hogar/limpiador-vidrios.jpg",
-        "texto": "Limpiador para Vidrios, Alfombras y Tapizados · 800 ml $24.999 · 300 ml $12.999 ✨"
+        "texto": "Limpiador para Vidrios, Alfombras y Tapizados · 800 ml $25.999 · 300 ml $13.499 ✨"
       },
       {
         "archivo": "fotos/lineas/hogar/lavavajillas.jpg",
-        "texto": "Líquido Lavavajillas Limón o Menta · 800 ml $29.499 · 300 ml $14.499 🍋"
+        "texto": "Líquido Lavavajillas Limón o Menta · 800 ml $30.699 · 300 ml $14.999 🍋"
       },
       {
         "archivo": "fotos/lineas/hogar/pano-multiuso.jpg",
-        "texto": "Paño Multiuso · $11.499 🧽"
+        "texto": "Paño Multiuso · $11.999 🧽"
       },
       {
         "archivo": "fotos/lineas/hogar/desinfectante.jpg",
-        "texto": "Desinfectante para Superficies · alcohol al 70% · elimina el 99,9% de gérmenes · repuesto 500 ml sin fragancia $11.499 🧴",
+        "texto": "Desinfectante para Superficies · alcohol al 70% · elimina el 99,9% de gérmenes · repuesto 500 ml sin fragancia $11.999 🧴",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/hogar/sanitizante-familiar.jpg",
-        "texto": "Sanitizante Uso Familiar · elimina el 99,9% de los gérmenes · humectante · fragancia Toque de Sol 330 ml $8.699 🧴",
+        "texto": "Sanitizante Uso Familiar · elimina el 99,9% de los gérmenes · humectante · fragancia Toque de Sol 330 ml $8.999 🧴",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/hogar/sanitizante-natureza.jpg",
-        "texto": "Sanitizante Natureza · alcohol 70% y glicerina · notas de lima, té verde y pepino · 100 ml $6.499 🌿",
+        "texto": "Sanitizante Natureza · alcohol 70% y glicerina · notas de lima, té verde y pepino · 100 ml $6.799 🌿",
         "alta": "2026-12-08"
       }
     ]
@@ -967,27 +962,27 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/auto/aqua-y-brisa.jpg",
-        "texto": "Aromatizante para Auto Aqua & Brisa · 100 ml $9.699 🚗",
+        "texto": "Aromatizante para Auto Aqua & Brisa · 100 ml $9.999 🚗",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/auto/citrus-y-maderas.jpg",
-        "texto": "Aromatizante para Auto Citrus & Maderas · 100 ml $9.699 🚗",
+        "texto": "Aromatizante para Auto Citrus & Maderas · 100 ml $9.999 🚗",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/auto/coco-y-lima.jpg",
-        "texto": "Aromatizante para Auto Coco & Lima · 100 ml $9.699 🚗",
+        "texto": "Aromatizante para Auto Coco & Lima · 100 ml $9.999 🚗",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/auto/magnolias-y-osmanthus.jpg",
-        "texto": "Aromatizante para Auto Magnolias & Osmanthus · 100 ml $9.699 🚗",
+        "texto": "Aromatizante para Auto Magnolias & Osmanthus · 100 ml $9.999 🚗",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/auto/pomelo-y-neroli.jpg",
-        "texto": "Aromatizante para Auto Pomelo & Neroli · 100 ml $9.699 🚗",
+        "texto": "Aromatizante para Auto Pomelo & Neroli · 100 ml $9.999 🚗",
         "alta": "2026-12-07"
       }
     ]
@@ -997,27 +992,27 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/bidones/energia.jpg",
-        "texto": "Esencia de Armonización Energía · Repuesto Bidón 900 ml $66.999 · rinde 3 recargas 🌙"
+        "texto": "Esencia de Armonización Energía · Repuesto Bidón 900 ml $69.699 · rinde 3 recargas 🌙"
       },
       {
         "archivo": "fotos/lineas/bidones/union.jpg",
-        "texto": "Esencia de Armonización Unión · Repuesto Bidón 900 ml $66.999 · rinde 3 recargas 🌙"
+        "texto": "Esencia de Armonización Unión · Repuesto Bidón 900 ml $69.699 · rinde 3 recargas 🌙"
       },
       {
         "archivo": "fotos/lineas/bidones/equilibrio.jpg",
-        "texto": "Esencia de Armonización Equilibrio · Repuesto Bidón 900 ml $66.999 · rinde 3 recargas 🌙"
+        "texto": "Esencia de Armonización Equilibrio · Repuesto Bidón 900 ml $69.699 · rinde 3 recargas 🌙"
       },
       {
         "archivo": "fotos/lineas/bidones/prosperidad.jpg",
-        "texto": "Esencia de Armonización Prosperidad · Repuesto Bidón 900 ml $66.999 · rinde 3 recargas 🌙"
+        "texto": "Esencia de Armonización Prosperidad · Repuesto Bidón 900 ml $69.699 · rinde 3 recargas 🌙"
       },
       {
         "archivo": "fotos/lineas/bidones/purificacion.jpg",
-        "texto": "Esencia de Armonización Purificación · Repuesto Bidón 900 ml $66.999 · rinde 3 recargas 🌙"
+        "texto": "Esencia de Armonización Purificación · Repuesto Bidón 900 ml $69.699 · rinde 3 recargas 🌙"
       },
       {
         "archivo": "fotos/lineas/bidones/proteccion.jpg",
-        "texto": "Esencia de Armonización Protección · Repuesto Bidón 900 ml $66.999 · rinde 3 recargas 🌙"
+        "texto": "Esencia de Armonización Protección · Repuesto Bidón 900 ml $69.699 · rinde 3 recargas 🌙"
       },
       {
         "archivo": "fotos/lineas/bidones/rosa-bulgara.jpg",
@@ -1090,19 +1085,19 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/body-splash/loving-dream.jpg",
-        "texto": "Body Splash Loving Dream · 150 ml $17.999 💗"
+        "texto": "Body Splash Loving Dream · 150 ml $18.699 💗"
       },
       {
         "archivo": "fotos/lineas/body-splash/addicted-to-love.jpg",
-        "texto": "Body Splash Addicted to Love · 150 ml $17.999 💗"
+        "texto": "Body Splash Addicted to Love · 150 ml $18.699 💗"
       },
       {
         "archivo": "fotos/lineas/body-splash/coconut-bliss.jpg",
-        "texto": "Body Splash Coconut Bliss · 150 ml $17.999 💗"
+        "texto": "Body Splash Coconut Bliss · 150 ml $18.699 💗"
       },
       {
         "archivo": "fotos/lineas/body-splash/best-celebration.jpg",
-        "texto": "Body Splash Best Celebration · 150 ml $17.999 💗"
+        "texto": "Body Splash Best Celebration · 150 ml $18.699 💗"
       },
       {
         "archivo": "fotos/lineas/body-splash/sparkling-star.jpg",
@@ -1110,11 +1105,11 @@ window.LINEAS = [
       },
       {
         "archivo": "fotos/lineas/body-splash/blue-ocean.jpg",
-        "texto": "Body Splash Blue Ocean · 150 ml $17.999 💗"
+        "texto": "Body Splash Blue Ocean · 150 ml $18.699 💗"
       },
       {
         "archivo": "fotos/lineas/body-splash/midnight-seduction.jpg",
-        "texto": "Body Splash Midnight Seduction · 150 ml $17.999 💗"
+        "texto": "Body Splash Midnight Seduction · 150 ml $18.699 💗"
       }
     ]
   },
@@ -1123,47 +1118,42 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/bebe/agua-de-colonia.jpg",
-        "texto": "Agua de Colonia Bebé · hipoalergénica · 115 ml $26.999 🍼",
+        "texto": "Agua de Colonia Bebé · hipoalergénica · 115 ml $27.999 🍼",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/bebe/bano-liquido.jpg",
-        "texto": "Baño Líquido Bebé de pies a cabeza · 190 g $25.899 🍼",
+        "texto": "Baño Líquido Bebé de pies a cabeza · 190 g $26.899 🍼",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/bebe/aromatizante-textil.jpg",
-        "texto": "Aromatizante Textil y de Ambientes Bebé · 190 ml $15.299 🍼",
+        "texto": "Aromatizante Textil y de Ambientes Bebé · 190 ml $15.899 🍼",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/bebe/difusor.jpg",
-        "texto": "Difusor de Aromas Bebé · 190 ml $36.299 🍼",
+        "texto": "Difusor de Aromas Bebé · 190 ml $37.699 🍼",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/bebe/piedras-aromaticas.jpg",
-        "texto": "Piedras Aromáticas Bebé · perfuman cajones y placares · 65 g $17.299 🍼",
+        "texto": "Piedras Aromáticas Bebé · perfuman cajones y placares · 65 g $17.999 🍼",
         "alta": "2026-12-06"
       },
       {
         "archivo": "fotos/lineas/bebe/aromatizante-infantil-oso.jpg",
-        "texto": "Aromatizante Infantil Oso · 200 ml $14.499 promo 🧸",
+        "texto": "Aromatizante Infantil Oso · 200 ml $14.999 🧸",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/bebe/colonia-infantil-conejo.jpg",
-        "texto": "Colonia Infantil Conejo · hipoalergénica · 100 ml $12.999 promo 🐰",
+        "texto": "Colonia Infantil Conejo · hipoalergénica · 100 ml $13.499 🐰",
         "alta": "2026-12-07"
       },
       {
         "archivo": "fotos/lineas/bebe/difusor-infantil-jirafa.jpg",
-        "texto": "Difusor Infantil Jirafa · 200 ml $36.999 promo 🦒",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/bebe/set-regalable.jpg",
-        "texto": "Set Regalable Bebé · Agua de Colonia, Baño Líquido y Aromatizante Textil · el regalo ideal para Navidad · $58.999 promo 🎁",
+        "texto": "Difusor Infantil Jirafa · 200 ml $38.499 🦒",
         "alta": "2026-12-07"
       }
     ]
@@ -1173,77 +1163,77 @@ window.LINEAS = [
     "fotos": [
       {
         "archivo": "fotos/lineas/labiales/rose-petal.jpg",
-        "texto": "Labial Líquido Gloss Rose Petal · $20.799 💋",
+        "texto": "Labial Líquido Gloss Rose Petal · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/rose-petal-2.jpg",
-        "texto": "Labial Líquido Gloss Rose Petal · $20.799 💋",
+        "texto": "Labial Líquido Gloss Rose Petal · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/toffee-glow.jpg",
-        "texto": "Labial Líquido Gloss Toffee Glow · $20.799 💋",
+        "texto": "Labial Líquido Gloss Toffee Glow · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/toffee-glow-2.jpg",
-        "texto": "Labial Líquido Gloss Toffee Glow · $20.799 💋",
+        "texto": "Labial Líquido Gloss Toffee Glow · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/toasted-coffee.jpg",
-        "texto": "Labial Líquido Gloss Toasted Coffee · $20.799 💋",
+        "texto": "Labial Líquido Gloss Toasted Coffee · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/toasted-coffee-2.jpg",
-        "texto": "Labial Líquido Gloss Toasted Coffee · $20.799 💋",
+        "texto": "Labial Líquido Gloss Toasted Coffee · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/red-wine.jpg",
-        "texto": "Labial Líquido Gloss Red Wine · $20.799 💋",
+        "texto": "Labial Líquido Gloss Red Wine · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/apple-candy.jpg",
-        "texto": "Labial Líquido Gloss Apple Candy · $16.599 promo 💋",
+        "texto": "Labial Líquido Gloss Apple Candy · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/apple-candy-2.jpg",
-        "texto": "Labial Líquido Gloss Apple Candy · $16.599 promo 💋",
+        "texto": "Labial Líquido Gloss Apple Candy · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/pink-bomb.jpg",
-        "texto": "Labial Líquido Gloss Pink Bomb · $16.599 promo 💋",
+        "texto": "Labial Líquido Gloss Pink Bomb · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/pink-bomb-2.jpg",
-        "texto": "Labial Líquido Gloss Pink Bomb · $16.599 promo 💋",
+        "texto": "Labial Líquido Gloss Pink Bomb · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/soft-caramel.jpg",
-        "texto": "Labial Líquido Gloss Soft Caramel · $16.599 promo 💋",
+        "texto": "Labial Líquido Gloss Soft Caramel · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/soft-caramel-2.jpg",
-        "texto": "Labial Líquido Gloss Soft Caramel · $16.599 promo 💋",
+        "texto": "Labial Líquido Gloss Soft Caramel · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/sparkling-stars.jpg",
-        "texto": "Labial Líquido Gloss Sparkling Stars · $16.599 promo 💋",
+        "texto": "Labial Líquido Gloss Sparkling Stars · $21.499 💋",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/labiales/sparkling-stars-2.jpg",
-        "texto": "Labial Líquido Gloss Sparkling Stars · $16.599 promo 💋",
+        "texto": "Labial Líquido Gloss Sparkling Stars · $21.499 💋",
         "alta": "2026-12-08"
       }
     ]
@@ -1263,52 +1253,52 @@ window.LINEAS = [
       },
       {
         "archivo": "fotos/lineas/esmaltes/soft-olive.jpg",
-        "texto": "Esmalte en Gel Soft Olive · alta cobertura y secado rápido · $14.499 💅",
+        "texto": "Esmalte en Gel Soft Olive · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/redvolution.jpg",
-        "texto": "Esmalte en Gel Redvolution · alta cobertura y secado rápido · $14.499 💅",
+        "texto": "Esmalte en Gel Redvolution · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/gray-storm.jpg",
-        "texto": "Esmalte en Gel Gray Storm · alta cobertura y secado rápido · $14.499 💅",
+        "texto": "Esmalte en Gel Gray Storm · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/red-tomato.jpg",
-        "texto": "Esmalte en Gel Red Tomato · alta cobertura y secado rápido · $11.599 promo 💅",
+        "texto": "Esmalte en Gel Red Tomato · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/passion-pink.jpg",
-        "texto": "Esmalte en Gel Passion Pink · alta cobertura y secado rápido · $11.599 promo 💅",
+        "texto": "Esmalte en Gel Passion Pink · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/pink-silk.jpg",
-        "texto": "Esmalte en Gel Pink Silk · alta cobertura y secado rápido · $11.599 promo 💅",
+        "texto": "Esmalte en Gel Pink Silk · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/buttercream.jpg",
-        "texto": "Esmalte en Gel Buttercream · alta cobertura y secado rápido · $11.599 promo 💅",
+        "texto": "Esmalte en Gel Buttercream · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/green-mood.jpg",
-        "texto": "Esmalte en Gel Green Mood · alta cobertura y secado rápido · $11.599 promo 💅",
+        "texto": "Esmalte en Gel Green Mood · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/light-blue.jpg",
-        "texto": "Esmalte en Gel Light Blue · alta cobertura y secado rápido · $11.599 promo 💅",
+        "texto": "Esmalte en Gel Light Blue · alta cobertura y secado rápido · $14.999 💅",
         "alta": "2026-12-08"
       },
       {
         "archivo": "fotos/lineas/esmaltes/base-hidratante.jpg",
-        "texto": "Base para Uñas Hidratante · magnesio, aloe vera y aceite de coco · hipoalergénica y vegana · 10 ml $14.299 💅",
+        "texto": "Base para Uñas Hidratante · magnesio, aloe vera y aceite de coco · hipoalergénica y vegana · 10 ml $14.899 💅",
         "alta": "2026-12-08"
       }
     ]
@@ -1386,16 +1376,8 @@ window.LINEAS = [
         "texto": "¿Te gustaría tener un ingreso extra sin descuidar tu casa ni tu familia? Sí, contame / Quiero saber más 🏡"
       },
       {
-        "archivo": "fotos/incorporaciones/diciembre-mes-que-mas-se-regala.jpg",
-        "texto": "Diciembre es el mes en que más se regala. Sumate ahora y aprovechalo. Escribime QUIERO 🎁"
-      },
-      {
         "archivo": "fotos/incorporaciones/nunca-es-tarde.jpg",
         "texto": "Nunca es tarde para empezar algo propio. Escribime y te cuento cómo 🌿"
-      },
-      {
-        "archivo": "fotos/incorporaciones/se-vienen-las-fiestas.jpg",
-        "texto": "Se vienen las fiestas: el momento ideal para empezar. Sumate ahora y llegá con stock 🎄"
       },
       {
         "archivo": "fotos/incorporaciones/fragancia-favorita-tu-negocio.jpg",
@@ -1408,10 +1390,6 @@ window.LINEAS = [
       {
         "archivo": "fotos/incorporaciones/productos-que-cuidan-el-planeta.jpg",
         "texto": "Vendé productos que cuidan tu casa y el planeta. Escribime y te cuento 🌿"
-      },
-      {
-        "archivo": "fotos/incorporaciones/estas-fiestas-regala-biogreen.jpg",
-        "texto": "Estas fiestas, regalá Biogreen y armá tu propio emprendimiento. Escribime QUIERO 🎁"
       },
       {
         "archivo": "fotos/incorporaciones/emprende-desde-casa.jpg",
@@ -1531,106 +1509,6 @@ window.LINEAS = [
     ]
   },
   {
-    "nombre": "Green Week · Especial Navidad",
-    "hasta": "2026-12-17T00:00",
-    "fotos": [
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-banner.jpg",
-        "texto": "Green Week Especial Navidad · 35% OFF en aromatizantes y difusores seleccionados · los aromatizantes no incluyen gatillo 🎄",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-video-clientas.mp4",
-        "texto": "Para compartir en tu estado y con tus clientas: presenta la Green Week Especial Navidad con 35% OFF 🎄",
-        "poster": "fotos/greenweek/2026-12-05-navidad-video-clientas.jpg",
-        "para": "🛍️ Video para clientas",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-video-vendedoras.mp4",
-        "texto": "Para tu equipo de vendedoras: les cuenta que arrancó la Green Week Especial Navidad 🎄",
-        "poster": "fotos/greenweek/2026-12-05-navidad-video-vendedoras.jpg",
-        "para": "💼 Video para vendedoras",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-ipanema.jpg",
-        "texto": "Green Week Especial Navidad · Ipanema aromatizante de ambientes 330 ml · $13.899 (antes $21.299) · 35% OFF · no incluye gatillo 🌴",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-flor-de-cerezo.jpg",
-        "texto": "Green Week Especial Navidad · Flor de Cerezo Ilusión, Alma Botánica · aromatizante 330 ml $14.599 (antes $22.399, no incluye gatillo) · difusor 250 ml $29.399 (antes $45.199) · 35% OFF 🌸",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-organza.jpg",
-        "texto": "Green Week Especial Navidad · Organza, Armonía Textil · aromatizante textil 250 ml $11.999 (antes $18.399, no incluye gatillo) · difusor 250 ml $29.399 (antes $45.199) · 35% OFF 🛏️",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-hamsa-flowers.jpg",
-        "texto": "Green Week Especial Navidad · Hamsa Flowers · aromatizante 330 ml $14.499 (antes $22.199, no incluye gatillo) · difusor 200 ml $27.299 (antes $41.999) · 35% OFF 🌹",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-30-anos.jpg",
-        "texto": "Green Week Especial Navidad · Línea 30 años · aromatizante 330 ml $16.999 (antes $26.299, no incluye gatillo) · difusor 120 ml $29.599 (antes $45.399) · 35% OFF ✨",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-mango-anana.jpg",
-        "texto": "Green Week Especial Navidad · Mango & Ananá · difusor 100 ml $23.199 (antes $35.599) · aromatizante 240 ml $9.399 (antes $14.399) · aromatizante 500 ml $15.799 (antes $24.199) · no incluyen gatillo · 35% OFF 🍍",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-costos-aromatizantes.jpg",
-        "texto": "Green Week Especial Navidad · Costos de aromatizantes: códigos, puntos y precio por nivel (DBRO, DPLA, LIP) · los aromatizantes no incluyen gatillo",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/greenweek/2026-12-05-navidad-costos-difusores.jpg",
-        "texto": "Green Week Especial Navidad · Costos de difusores: códigos, puntos y precio por nivel (DBRO, DPLA, LIP)",
-        "alta": "2026-12-05"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-especial-navidad/un-pedacito-de-brasil-en-casa-96t0.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-especial-navidad/hamsa-flowers-en-un-rincon-flo-d9t4.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-especial-navidad/organza-en-dormitorio-intimo-c-1c9i.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-especial-navidad/mango-y-anana-entre-hojas-trop-wx8z.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-especial-navidad/edicion-30-anos-navidad-elegan-72pi.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-especial-navidad/oferta-green-week-pedi-el-tuyo-i5ua.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-especial-navidad/oferta-green-week-pedi-el-tuyo-4v5k.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      }
-    ]
-  },
-  {
     "nombre": "Green Week · Esenciales 240 ml",
     "hasta": "2026-12-30T00:00",
     "fotos": [
@@ -1719,82 +1597,6 @@ window.LINEAS = [
     ]
   },
   {
-    "nombre": "Regalos de Navidad 🎄",
-    "hasta": "2026-12-26T00:00",
-    "fotos": [
-      {
-        "archivo": "fotos/lineas/regalos-navidad/arbol-regalos-biogreen-v2.jpg",
-        "texto": "Esta Navidad, regalá Biogreen 🎄 Regalos con aroma para todos los gustos. ¡Pedime el tuyo! 🎁",
-        "alta": "2026-12-17"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/difusor-ultrasonico.jpg",
-        "texto": "Regalo de Navidad · Difusor Ultrasónico + 2 aromatizantes para hornillo (Equilibrio y Energía) · $88.999 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/auto-hornillo-sandalo.jpg",
-        "texto": "Regalo de Navidad · Aromatizante para auto + hornillo Sándalo · $32.499 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/auto-hornillo-rosa-bulgara.jpg",
-        "texto": "Regalo de Navidad · Aromatizante para auto + hornillo Rosa Búlgara · $32.499 promo 🎄",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/brumas/estuche-suenos.jpg",
-        "texto": "Estuche Sueños · 4 brumas para almohada (Amor, Alegría, Calma y Abundancia) · $39.599 promo 🎁",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/bebe/set-regalable.jpg",
-        "texto": "Set Regalable Bebé · Agua de Colonia, Baño Líquido y Aromatizante Textil · el regalo ideal para Navidad · $58.999 promo 🎁",
-        "alta": "2026-12-07"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/kit-purificacion.jpg",
-        "texto": "Regalo de Navidad · Kit Purificación · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
-        "alta": "2026-12-08"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/kit-equilibrio.jpg",
-        "texto": "Regalo de Navidad · Kit Equilibrio · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
-        "alta": "2026-12-08"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/kit-union.jpg",
-        "texto": "Regalo de Navidad · Kit Unión · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
-        "alta": "2026-12-08"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/kit-proteccion.jpg",
-        "texto": "Regalo de Navidad · Kit Protección · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
-        "alta": "2026-12-08"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/kit-energia.jpg",
-        "texto": "Regalo de Navidad · Kit Energía · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
-        "alta": "2026-12-08"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/kit-prosperidad.jpg",
-        "texto": "Regalo de Navidad · Kit Prosperidad · Esencia de Armonización 300 ml + Difusor 150 ml · $61.999 promo 🎄",
-        "alta": "2026-12-08"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/difusor-infantil.jpg",
-        "texto": "Regalo de Navidad · Kit Difusor Ultrasónico Infantil + Aromatizante para Hornillo Infantil · $81.499 promo 🐧🎄",
-        "alta": "2026-12-08"
-      },
-      {
-        "archivo": "fotos/lineas/regalos-navidad/regalable-premium.jpg",
-        "texto": "Regalo de Navidad · Regalable Premium «Un viaje aromático» · 4 aromatizantes x 60 ml · $22.999 promo 🎄",
-        "alta": "2026-12-08"
-      }
-    ]
-  },
-  {
     "nombre": "Green Week - Body Splash",
     "hasta": "2026-12-17T00:00",
     "fotos": [
@@ -1860,92 +1662,6 @@ window.LINEAS = [
       {
         "archivo": "fotos/lineas/green-week-body-splash/coconut-bliss-frescura-de-vera-4x0w.jpg",
         "texto": ""
-      }
-    ]
-  },
-  {
-    "nombre": "Green Week Navidad EXTENDIDA",
-    "hasta": "2026-12-17T00:00",
-    "fotos": [
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/un-pedacito-de-brasil-en-casa-euk3.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/hamsa-flowers-en-un-rincon-flo-b1u3.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/organza-en-dormitorio-intimo-c-wq3c.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/mango-y-anana-entre-hojas-trop-prgv.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/edicion-30-anos-navidad-elegan-zoe6.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/oferta-green-week-pedi-el-tuyo-83yy.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/oferta-green-week-pedi-el-tuyo-k1ep.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-v4k8.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-vo56.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-04em.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-4538.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-581b.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-abfl.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-qspz.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-q4rk.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
-      },
-      {
-        "archivo": "fotos/lineas/green-week-navidad-extendida/whatsapp-image-2026-12-04-at-1-bnr5.jpg",
-        "texto": "",
-        "alta": "2026-12-11"
       }
     ]
   }

@@ -7,17 +7,31 @@ window.CALENDARIO = [
     "fecha": "2027-01-04",
     "titulo": "Bioencuentro Nacional",
     "hora": "14:00",
-    "detalle": "¡Un encuentro para compartir y crecer! Con Maxi.\nEncuentro virtual por Google Meet.",
+    "detalle": "¡Un encuentro para compartir y crecer!\nEncuentro virtual por Google Meet.",
     "para": "Todas",
     "imagen": "fotos/calendario/bioencuentro-nacional-enero.jpg"
   },
   {
     "fecha": "2027-01-04",
+    "titulo": "Bioencuentro",
+    "hora": "14:00",
+    "detalle": "Con Maxi.",
+    "para": "Todas"
+  },
+  {
+    "fecha": "2027-01-04",
     "titulo": "Bioportunidad Nacional",
     "hora": "16:00",
-    "detalle": "Vení a conocer todo lo que Biogreen tiene para ofrecerte y descubrí cómo iniciar tu propio negocio. Con Maxi.\nEncuentro virtual por Google Meet.",
+    "detalle": "Vení a conocer todo lo que Biogreen tiene para ofrecerte y descubrí cómo iniciar tu propio negocio.\nEncuentro virtual por Google Meet.",
     "para": "Todas",
     "imagen": "fotos/calendario/bioportunidad-nacional-enero.jpg"
+  },
+  {
+    "fecha": "2027-01-04",
+    "titulo": "Bioencuentro LP",
+    "hora": "16:00",
+    "detalle": "Con Maxi.",
+    "para": "Todas"
   },
   {
     "fecha": "2027-01-12",
@@ -30,17 +44,31 @@ window.CALENDARIO = [
     "fecha": "2027-01-25",
     "titulo": "Bioencuentro Nacional",
     "hora": "14:00",
-    "detalle": "¡Un encuentro para compartir y crecer! Con Maxi.\nEncuentro virtual por Google Meet.",
+    "detalle": "¡Un encuentro para compartir y crecer!\nEncuentro virtual por Google Meet.",
     "para": "Todas",
     "imagen": "fotos/calendario/bioencuentro-nacional-enero.jpg"
   },
   {
     "fecha": "2027-01-25",
+    "titulo": "Bioencuentro",
+    "hora": "14:00",
+    "detalle": "Con Maxi.",
+    "para": "Todas"
+  },
+  {
+    "fecha": "2027-01-25",
     "titulo": "Bioportunidad Nacional",
     "hora": "16:00",
-    "detalle": "Vení a conocer todo lo que Biogreen tiene para ofrecerte y descubrí cómo iniciar tu propio negocio. Con Maxi.\nEncuentro virtual por Google Meet.",
+    "detalle": "Vení a conocer todo lo que Biogreen tiene para ofrecerte y descubrí cómo iniciar tu propio negocio.\nEncuentro virtual por Google Meet.",
     "para": "Todas",
     "imagen": "fotos/calendario/bioportunidad-nacional-enero.jpg"
+  },
+  {
+    "fecha": "2027-01-25",
+    "titulo": "Bioencuentro LP",
+    "hora": "16:00",
+    "detalle": "Con Maxi.",
+    "para": "Todas"
   },
   {
     "fecha": "2027-01-28",
@@ -58,14 +86,14 @@ window.CALENDARIO = [
   },
   {
     "fecha": "2027-02-15",
-    "titulo": "Bioencuentro Nacional",
+    "titulo": "Bioencuentro",
     "hora": "14:00",
     "detalle": "Con Maxi.",
     "para": "Todas"
   },
   {
     "fecha": "2027-02-15",
-    "titulo": "Bioportunidad Nacional",
+    "titulo": "Bioencuentro LP",
     "hora": "16:00",
     "detalle": "Con Maxi.",
     "para": "Todas"

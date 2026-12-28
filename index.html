@@ -483,6 +483,54 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 .cal-acc a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid var(--leaf);color:var(--leaf-dark);background:var(--surface)}
 .cal-acc a.ir{background:var(--leaf);color:var(--leaf-ink)}
 .hay-evento{display:inline-block;width:max-content;max-width:100%;font-size:13px;font-weight:800;background:var(--soft);color:var(--leaf-dark);border-radius:999px;padding:2px 10px;margin:4px 0 2px}
+
+/* nota de pedido */
+.pe-tabs button{line-height:1.15;text-align:center}
+.np-intro{margin:0 0 4px;font-size:15px;color:var(--muted)}
+.np-2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.np-2 .buscador{font-size:17px;padding:0 10px}
+.np-traer{display:block;width:100%;margin:8px 0 0;padding:10px 12px;border-radius:12px;border:2px dashed var(--leaf);background:var(--soft);color:var(--leaf-dark);font:inherit;font-size:16px;font-weight:800;text-align:left;cursor:pointer}
+.np-traer[hidden]{display:none}
+.np-item{padding:12px 2px;border-bottom:1px solid var(--line)}
+.np-item:last-child{border-bottom:0}
+.np-item h3{font-size:18px;line-height:1.25;margin:0;flex:1;min-width:0}
+.np-precio{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:15px;color:var(--muted)}
+.np-precio input{width:110px;height:40px;padding:0 10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-size:17px;font-weight:700;font-family:inherit}
+.np-precio b{margin-left:auto;color:var(--ink);font-size:17px;white-space:nowrap}
+.np-precio .np-sin{color:#A3322D;font-weight:700}
+.np-vacia{color:var(--muted);font-size:16px;margin:10px 0 0}
+.np-quitar{display:block;margin:6px 0 0 auto;font-size:14px}
+.np-entrega .np-2 input{font-size:17px}
+.np-otros{margin-top:6px}
+.np-blanco h2{font-size:21px}
+#np-imprimir{display:none}
+@media print{
+  @page{size:A4;margin:10mm}
+  body.np-print{background:#fff!important;color:#000}
+  body.np-print > *:not(#np-imprimir){display:none!important}
+  body.np-print #np-imprimir{display:block}
+}
+#np-imprimir{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#00833E;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.npp{box-sizing:border-box;height:133mm;padding:4mm 6mm;display:flex;flex-direction:column;font-size:11pt;break-inside:avoid;page-break-inside:avoid}
+.npp.alta{height:auto;min-height:133mm}
+.npp-cab{display:flex;align-items:center;gap:4mm;border-bottom:.6mm solid #00833E;padding-bottom:2mm;margin-bottom:3mm}
+.npp-cab img{width:17mm;height:17mm;object-fit:contain}
+.npp-cab b{font-size:20pt;letter-spacing:1.5pt;font-weight:900}
+.npp-cab span{margin-left:auto;font-size:9pt;text-align:right}
+.npp-l{display:flex;align-items:flex-end;gap:2mm;margin:0 0 2.6mm;font-weight:700}
+.npp-l i{flex:1;font-style:normal;border-bottom:.3mm solid #00833E;min-height:5.5mm;color:#1A1A1A;font-weight:400;padding:0 1mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.npp-2{display:flex;gap:6mm}
+.npp-2 .npp-l{flex:1}
+.npp-2 .npp-l.corta{flex:0 0 46mm}
+.npp table{width:100%;border-collapse:collapse;margin:1mm 0 3mm}
+.npp th{font-size:9.5pt;letter-spacing:.5pt;border:.3mm solid #00833E;background:#E2F1E7;padding:1.2mm 2mm}
+.npp td{border:.3mm solid #00833E;height:7mm;padding:0 2mm;color:#1A1A1A;font-size:10.5pt}
+.npp td.c,.npp th.c{width:15mm;text-align:center}
+.npp td.m,.npp th.m{width:32mm;text-align:right}
+.npp-pie{margin-top:auto}
+.npp-pie .npp-l{margin-bottom:2.2mm}
+.npp-corte{border-top:.4mm dashed #9BBFA9;margin:2mm 0;position:relative}
+.npp-corte::after{content:"✂";position:absolute;left:0;top:-3.2mm;font-size:10pt;background:#fff;padding-right:1mm;color:#9BBFA9}
 </style>
 </head>
 <body>
@@ -987,6 +1035,7 @@ Los pedidos de este ciclo cierran el domingo 27 a las 22 hs. ¿Te ayudo a armar 
     <div class="pe-tabs" role="tablist" aria-label="Planilla de venta">
       <button type="button" role="tab" id="tab-pedido" aria-controls="pe-tab-pedido" aria-selected="true">🧾 Mi pedido</button>
       <button type="button" role="tab" id="tab-clientas" aria-controls="pe-tab-clientas" aria-selected="false">👥 Mis clientas <span class="pe-tab-n" id="pe-tab-n" hidden></span></button>
+      <button type="button" role="tab" id="tab-nota" aria-controls="pe-tab-nota" aria-selected="false">📝 Nota de pedido</button>
     </div>
     <div id="pe-tab-pedido" role="tabpanel" aria-labelledby="tab-pedido">
     <a class="pe-ir-clientas" id="pe-ir-clientas" href="#pedido" hidden></a>
@@ -1034,6 +1083,50 @@ Los pedidos de este ciclo cierran el domingo 27 a las 22 hs. ¿Te ayudo a armar 
         <p class="nota">Tus clientas se guardan solo en este celular. Si cambiás de celular o borrás los datos del navegador, se pierden: guardá una copia de vez en cuando.</p>
         <p><button type="button" class="cl-link" id="cl-exportar">Guardar una copia</button> · <label class="cl-link">Recuperar una copia<input type="file" id="cl-importar" accept="application/json,.json" hidden></label></p>
       </details>
+    </section>
+    </div>
+    <div id="pe-tab-nota" role="tabpanel" aria-labelledby="tab-nota" hidden>
+    <section class="tarjeta">
+      <h2>Nota de pedido</h2>
+      <p class="np-intro">Como tu talonario: la completás, la página calcula el total, el 50% de anticipo y el saldo, y se la mandás a tu clienta por WhatsApp.</p>
+      <label class="campo" for="np-nombre">Nombre</label>
+      <input class="buscador" id="np-nombre" list="pe-clientas" placeholder="Nombre de tu clienta" autocomplete="off">
+      <button class="np-traer" id="np-traer" type="button" hidden></button>
+      <label class="campo" for="np-dir">Dirección</label>
+      <input class="buscador" id="np-dir" type="text" placeholder="Calle, número, localidad" autocomplete="off">
+      <div class="np-2">
+        <div><label class="campo" for="np-tel">Tel.</label>
+        <input class="buscador" id="np-tel" type="tel" inputmode="tel" placeholder="11 2345 6789" autocomplete="off"></div>
+        <div><label class="campo" for="np-fecha">Fecha</label>
+        <input class="buscador" id="np-fecha" type="date"></div>
+      </div>
+    </section>
+    <section class="tarjeta">
+      <h2>Productos</h2>
+      <input class="buscador" id="np-buscar" type="search" placeholder="🔎 Buscá por nombre o código" autocomplete="off" aria-label="Buscar producto para la nota">
+      <div id="np-resultados"></div>
+      <div id="np-lista"></div>
+    </section>
+    <div id="np-cuentas" role="status"></div>
+    <section class="tarjeta np-entrega">
+      <div class="np-2">
+        <div><label class="campo" for="np-entrega">Fecha de entrega</label>
+        <input class="buscador" id="np-entrega" type="date"></div>
+        <div><label class="campo" for="np-hora">Hora</label>
+        <input class="buscador" id="np-hora" type="text" placeholder="Ej.: 18 hs" autocomplete="off"></div>
+      </div>
+    </section>
+    <div class="pe-botones">
+      <button class="boton-grande" id="np-wa" type="button">📲 MANDAR POR WHATSAPP</button>
+      <div class="aviso" id="np-aviso" role="status"></div>
+      <button class="boton-grande secundario" id="np-imprimir-esta" type="button">🖨️ IMPRIMIR ESTA NOTA</button>
+      <p class="nota np-otros">Salen 2 copias en una hoja: una para vos y otra para tu clienta. Desde el celular podés elegir «Guardar como PDF». · <button type="button" class="cl-link" id="np-nueva">Empezar una nota nueva</button></p>
+    </div>
+    <section class="tarjeta np-blanco">
+      <h2>🖨️ Talonario para imprimir</h2>
+      <p>Notas de pedido en blanco, 2 por hoja, para completar a mano.</p>
+      <a class="boton-grande secundario" href="guias/nota-de-pedido.pdf" download="nota-de-pedido-biogreen.pdf">DESCARGAR EN PDF</a>
+      <p class="nota" style="margin-top:10px">O <button type="button" class="cl-link" id="np-imprimir-blanco">imprimilas directo desde acá</button>.</p>
     </section>
     </div>
     <p class="nota" id="pe-instructivo" hidden><a target="_blank" rel="noopener">📘 ¿Cómo cargo mi pedido en Bionet? Mirá el instructivo ›</a></p>
@@ -1411,7 +1504,7 @@ const SECCIONES = [
   {v: "fotos", grupo: "Para vender todos los días", ico: "📸", nombre: "Fotos para estados", desc: "Novedades y fotos listas para tu WhatsApp."},
   {v: "posteos", ico: "📲", nombre: "Posteos para redes sociales", corto: "Posteos", desc: "Posteos de Biogreen listos para tus redes."},
   {v: "catalogo", ico: "📖", nombre: "Catálogo", desc: "Mirá los precios y mandáselo a tus clientas."},
-  {v: "pedido", grupo: "Tu negocio en cada ciclo", ico: "🧾", nombre: "Planilla de venta", desc: "Anotá lo que vendiste: tus puntos, cuánto pagás y cuánto ganás. Y guardá a tus clientas para volver a venderles."},
+  {v: "pedido", grupo: "Tu negocio en cada ciclo", ico: "🧾", nombre: "Planilla de venta", desc: "Anotá lo que vendiste: tus puntos, cuánto pagás y cuánto ganás. Y guardá a tus clientas y armales la nota de pedido."},
   {v: "precios", ico: "🏷️", nombre: "Tus precios", desc: "Tu costo, el precio de venta y tu ganancia en cada producto."},
   {v: "desafios", ico: "🏆", nombre: "Desafíos", desc: "Los premios vigentes por tu venta del ciclo."},
   {v: "estrategias", ico: "🎯", nombre: "Estrategias de ventas - incorporaciones", corto: "Estrategias", desc: "Qué hacer para vender más y sumar gente nueva en este ciclo."},
@@ -1853,12 +1946,13 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     }
   });
   const verTab = t => {
-    for(const x of ["pedido", "clientas"]){ $("#tab-" + x).setAttribute("aria-selected", x === t); $("#pe-tab-" + x).hidden = x !== t; }
+    for(const x of ["pedido", "clientas", "nota"]){ $("#tab-" + x).setAttribute("aria-selected", x === t); $("#pe-tab-" + x).hidden = x !== t; }
     try{ sessionStorage.setItem("pe-tab", t); }catch(e){}
   };
   $("#tab-pedido").onclick = () => verTab("pedido");
   $("#tab-clientas").onclick = () => verTab("clientas");
-  try{ if(sessionStorage.getItem("pe-tab") === "clientas") verTab("clientas"); }catch(e){}
+  $("#tab-nota").onclick = () => verTab("nota");
+  try{ const t = sessionStorage.getItem("pe-tab"); if(t === "clientas" || t === "nota") verTab(t); }catch(e){}
   pe("ir-clientas").onclick = e => { e.preventDefault(); verTab("clientas"); $(".pe-tabs").scrollIntoView({behavior: "smooth", block: "start"}); };
   $("#cl-guardar").onclick = () => {
     const n = $("#cl-nombre").value.trim(); if(!n){ $("#cl-nombre").focus(); return; }
@@ -1978,6 +2072,146 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     ped = {items: [], clienta: ""}; pe("clienta").value = ""; pe("ciclo").value = ""; miCategoria(); pe("aviso").classList.remove("ver"); pintar();
   };
   if(INSTRUCTIVO_BIONET){ pe("instructivo").querySelector("a").href = INSTRUCTIVO_BIONET; pe("instructivo").hidden = false; }
+
+  // nota de pedido: como el talonario (nombre, dirección, tel., fecha, productos, 50% de anticipo, saldo, total, entrega y hora). Se manda por WhatsApp o se imprime. Queda guardada solo en este celular
+  const npVacia = () => ({nombre: "", dir: "", tel: "", fecha: hoyISO(), entrega: "", hora: "", items: []}); // items: {cod, n, cant, precio}
+  let np = npVacia();
+  try{ np = Object.assign(np, JSON.parse(localStorage.getItem("nota-pedido") || "{}")); }catch(e){}
+  const guardarNp = () => { try{ localStorage.setItem("nota-pedido", JSON.stringify(np)); }catch(e){} };
+  const npId = id => $("#np-" + id), NP_CAMPOS = ["nombre", "dir", "tel", "fecha", "entrega", "hora"];
+  const npNum = v => Math.max(0, Math.round(+String(v).replace(/[^\d,]/g, "").replace(",", ".") || 0));
+  const npCuentas = () => { const total = np.items.reduce((s, i) => s + i.precio * i.cant, 0), anticipo = Math.round(total / 2); return {total, anticipo, saldo: total - anticipo}; };
+  const fechaCorta = f => f ? f.slice(8, 10) + "/" + f.slice(5, 7) + "/" + f.slice(2, 4) : "";
+  const fechaEntrega = f => f ? new Date(f + "T00:00").toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "numeric"}) : "";
+  const npSub = i => i.precio ? pesos(i.precio * i.cant) : `<span class="np-sin">Poné el precio</span>`;
+  const npAviso = t => { npId("aviso").textContent = t; npId("aviso").classList.add("ver"); };
+  NP_CAMPOS.forEach(k => npId(k).value = np[k] || "");
+
+  function npLista(){
+    npId("lista").innerHTML = np.items.length ? np.items.map((i, n) => `<div class="np-item" data-np="${n}">
+        <div class="pr-fila"><h3>${esc(i.n)}</h3>
+          <div class="pe-cant"><button type="button" data-np-menos aria-label="Uno menos">−</button><b>${i.cant}</b><button type="button" data-np-mas aria-label="Uno más">+</button></div></div>
+        <div class="np-precio"><span>$</span><input type="text" inputmode="numeric" data-np-precio value="${i.precio ? Math.round(i.precio).toLocaleString("es-AR") : ""}" placeholder="Precio" aria-label="Precio de ${esc(i.n)}"><span>c/u</span><b data-np-sub>${npSub(i)}</b></div>
+      </div>`).join("")
+      : `<p class="np-vacia">Buscá arriba los productos que te pidió y sumalos.</p>`;
+  }
+  function npPintarCuentas(){
+    const c = npCuentas();
+    npId("cuentas").innerHTML = `<div class="resultado"><div class="grande">Total ${pesos(c.total)}</div>
+      <p class="pe-res-fila"><span>Anticipo (50%)</span><b>${pesos(c.anticipo)}</b></p>
+      <p class="pe-res-fila"><span>Saldo</span><b>${pesos(c.saldo)}</b></p></div>`;
+  }
+  function npResultados(){
+    const t = npId("buscar").value.trim(), busca = sinTilde(t);
+    if(busca.length < 2){ npId("resultados").innerHTML = ""; return; }
+    const ps = prods.filter(p => sinTilde(nombre(p) + " " + p.linea + " " + p.cod).includes(busca)).slice(0, 15);
+    npId("resultados").innerHTML = ps.map(p => `<article class="pr-item"><div class="pr-fila"><div class="txt">
+        <h3>${esc(p.nombre)}${p.pres ? ` <small>${esc(p.pres)}</small>` : ""}${p.promo ? `<span class="etq">Promo</span>` : ""}</h3>
+        <span class="pr-sub">cód. ${esc(p.cod)} · ${pesos(p.pub)}</span></div>
+        <button class="pe-agregar" type="button" data-np-agregar="${esc(p.cod)}">+ Agregar</button></div></article>`).join("")
+      + (ps.length ? "" : `<p class="nota">No encontramos ese producto en la lista.</p>`)
+      + `<p class="nota"><button type="button" class="cl-link" data-np-mano>+ Agregar «${esc(t)}» y escribir el precio</button></p>`;
+  }
+  // si en Mi pedido cargó productos para esta clienta, se pueden traer a la nota
+  const npDeMiPedido = () => { const n = npId("nombre").value.trim(); return n ? ped.items.filter(i => i.cant > 0 && i.clienta && sinTilde(i.clienta) === sinTilde(n) && porCod[i.cod]) : []; };
+  function npTraer(){
+    const its = npDeMiPedido(), b = npId("traer");
+    b.hidden = !its.length;
+    if(its.length){ const c = its.reduce((s, i) => s + i.cant, 0); b.textContent = `↓ Traer lo que le cargaste a ${npId("nombre").value.trim()} en Mi pedido (${c} ${c === 1 ? "producto" : "productos"})`; }
+  }
+  const npPintar = () => { npLista(); npPintarCuentas(); guardarNp(); };
+
+  NP_CAMPOS.forEach(k => npId(k).addEventListener("input", () => { np[k] = npId(k).value.trim(); guardarNp(); npId("aviso").classList.remove("ver"); }));
+  npId("nombre").addEventListener("input", () => {
+    const k = Object.keys(cl.lista).find(x => sinTilde(x) === sinTilde(np.nombre));
+    if(k && cl.lista[k].tel && !npId("tel").value.trim()){ npId("tel").value = np.tel = cl.lista[k].tel; guardarNp(); }
+    npTraer();
+  });
+  $("#tab-nota").addEventListener("click", npTraer);
+  npId("traer").onclick = () => {
+    npDeMiPedido().forEach(i => { const p = porCod[i.cod], ya = np.items.find(x => x.cod === i.cod); if(ya) ya.cant = i.cant; else np.items.push({cod: i.cod, n: nombre(p), cant: i.cant, precio: p.pub}); });
+    npPintar();
+  };
+  npId("buscar").oninput = npResultados;
+  $("#pe-tab-nota").addEventListener("click", e => {
+    const b = e.target.closest("[data-np-agregar],[data-np-mano],[data-np-mas],[data-np-menos]");
+    if(!b) return;
+    if(b.dataset.npAgregar){
+      const p = porCod[b.dataset.npAgregar], ya = np.items.find(i => i.cod === p.cod);
+      if(ya) ya.cant++; else np.items.push({cod: p.cod, n: nombre(p), cant: 1, precio: p.pub});
+      b.textContent = "✓ Sumado"; setTimeout(() => b.textContent = "+ Agregar", 1200);
+    }else if(b.dataset.npMano !== undefined){
+      np.items.push({cod: "", n: npId("buscar").value.trim(), cant: 1, precio: 0});
+      npId("buscar").value = ""; npResultados(); npPintar();
+      const ins = npId("lista").querySelectorAll("[data-np-precio]"); ins[ins.length - 1].focus();
+      return;
+    }else{
+      const it = np.items[+b.closest("[data-np]").dataset.np];
+      it.cant += b.dataset.npMas !== undefined ? 1 : -1;
+      np.items = np.items.filter(i => i.cant > 0);
+    }
+    npId("aviso").classList.remove("ver");
+    npPintar();
+  });
+  npId("lista").addEventListener("input", e => {
+    if(!e.target.matches("[data-np-precio]")) return;
+    const fila = e.target.closest("[data-np]"), it = np.items[+fila.dataset.np];
+    it.precio = npNum(e.target.value); fila.querySelector("[data-np-sub]").innerHTML = npSub(it);
+    npPintarCuentas(); guardarNp();
+  });
+  npId("lista").addEventListener("change", e => { if(e.target.matches("[data-np-precio]")){ const v = npNum(e.target.value); e.target.value = v ? v.toLocaleString("es-AR") : ""; } });
+
+  function npMensaje(){
+    const c = npCuentas(), l = ["🌿 *Nota de pedido Biogreen*"];
+    if(np.fecha) l.push(`Fecha: ${fechaCorta(np.fecha)}`);
+    if(np.nombre) l.push(`Nombre: ${np.nombre}`);
+    if(np.dir) l.push(`Dirección: ${np.dir}`);
+    if(np.tel) l.push(`Tel.: ${np.tel}`);
+    l.push("", "*Tu pedido*", ...np.items.map(i => `• ${i.cant} ${i.n}: ${pesos(i.precio * i.cant)}`));
+    l.push("", `*Total: ${pesos(c.total)}*`, `Anticipo (50%): ${pesos(c.anticipo)}`, `Saldo: ${pesos(c.saldo)}`);
+    if(np.entrega || np.hora) l.push("", `Entrega: ${[fechaEntrega(np.entrega), np.hora].filter(Boolean).join(", ")}`);
+    l.push("", "¡Gracias por tu pedido! 😊");
+    return l.join("\n");
+  }
+  const npFalta = () => !np.items.length ? "Primero sumá los productos que te pidió." : np.items.some(i => !i.precio) ? "Falta poner el precio de algún producto." : "";
+  npId("wa").onclick = () => {
+    const f = npFalta(); if(f){ npAviso(f); return; }
+    const t = telWa(np.tel);
+    window.open((t ? "https://wa.me/" + t : "https://wa.me/") + "?text=" + encodeURIComponent(npMensaje()), "_blank");
+  };
+
+  // para imprimir: 2 notas por hoja A4, en verde como el talonario. d = null: en blanco
+  function npPapel(d){
+    const l = (a, b, cls) => `<div class="npp-l${cls ? " " + cls : ""}"><span>${a}</span><i>${b ? esc(b) : "&nbsp;"}</i></div>`;
+    const its = d ? d.items : [], filas = Math.max(6, its.length), c = d ? npCuentas() : null;
+    const tr = [...Array(filas)].map((_, n) => { const i = its[n];
+      return `<tr><td class="c">${i ? i.cant : ""}</td><td>${i ? esc(i.n) : ""}</td>${d ? `<td class="m">${i ? pesos(i.precio * i.cant) : ""}</td>` : ""}<td class="m">${i ? pesos(i.precio * i.cant / 2) : ""}</td></tr>`; }).join("");
+    return `<div class="npp${filas > 9 ? " alta" : ""}">
+      <div class="npp-cab"><img src="img/icono.png" alt=""><b>NOTA DE PEDIDO</b></div>
+      ${l("Nombre:", d && d.nombre)}${l("Dirección:", d && d.dir)}
+      <div class="npp-2">${l("Tel.:", d && d.tel)}${l("Fecha:", d ? fechaCorta(d.fecha) : "", "corta")}</div>
+      <table><thead><tr><th class="c">CANT.</th><th>PRODUCTO</th>${d ? `<th class="m">PRECIO</th>` : ""}<th class="m">50% ANTICIPO</th></tr></thead><tbody>${tr}</tbody></table>
+      <div class="npp-pie">
+        <div class="npp-2">${d ? l("Total $", pesos(c.total).slice(1)) + l("Anticipo $", pesos(c.anticipo).slice(1)) + l("Saldo $", pesos(c.saldo).slice(1)) : l("Saldo $", "") + l("Total $", "")}</div>
+        <div class="npp-2">${l("Fecha entrega:", d && fechaCorta(d.entrega))}${l("Hora:", d && d.hora, "corta")}</div>
+      </div></div>`;
+  }
+  function npImprimir(d){
+    const papel = npPapel(d);
+    $("#np-imprimir").innerHTML = papel + `<div class="npp-corte"></div>` + papel;
+    document.body.classList.add("np-print");
+    const img = $("#np-imprimir img"), ir = () => setTimeout(() => window.print(), 60);
+    img.complete ? ir() : (img.onload = img.onerror = ir);
+  }
+  window.addEventListener("afterprint", () => document.body.classList.remove("np-print"));
+  npId("imprimir-esta").onclick = () => { const f = npFalta(); if(f){ npAviso(f); return; } npImprimir(np); };
+  npId("imprimir-blanco").onclick = () => npImprimir(null);
+  npId("nueva").onclick = () => {
+    if((np.items.length || np.nombre) && !confirm("¿Empezar una nota nueva? Se borra la que tenés cargada.")) return;
+    np = npVacia(); NP_CAMPOS.forEach(k => npId(k).value = np[k] || ""); npId("buscar").value = ""; npResultados(); npId("aviso").classList.remove("ver"); npTraer(); npPintar();
+  };
+  npTraer(); npPintar();
+
   pe("pie").textContent = `Cuentas con la lista de precios vigente desde ${vig ? new Date(vig + "T00:00").toLocaleDateString("es-AR", {day: "numeric", month: "long", year: "numeric"}) : "el último cambio"}. Lo que cargás y tus clientas quedan guardados solo en tu celular. Ante cualquier duda, consultá a tu líder.`;
   pintar();
 })();
@@ -2203,5 +2437,6 @@ tarjetaPDF(window.PLAN_CICLO, $("#plan-ciclo"), "🗓️", "Plan");
   window.addEventListener("pageshow", e => { if(e.persisted) revisar(); });
 })();
 </script>
+<div id="np-imprimir" aria-hidden="true"></div>
 </body>
 </html>

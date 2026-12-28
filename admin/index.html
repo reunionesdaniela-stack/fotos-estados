@@ -831,6 +831,7 @@ function pintarCalendario(){
       <label class="campo" for="ca-d${i}">Detalle (opcional)</label><textarea id="ca-d${i}" data-k="detalle" rows="2" placeholder="De qué se trata, quién la da, qué hay que llevar…">${esc(e.detalle || "")}</textarea>
       <label class="campo" for="ca-l${i}">Link de Zoom, Meet o más info (opcional)</label><input type="text" id="ca-l${i}" data-k="link" inputmode="url" autocapitalize="none" value="${esc(e.link || "")}" placeholder="https://…">
       <label class="campo" for="ca-p${i}">Para</label><select id="ca-p${i}" data-k="para">${PARA.map(p => `<option ${p === (e.para || "Todas") ? "selected" : ""}>${p}</option>`).join("")}</select>
+      ${e.imagen ? `<p class="sub" style="margin:10px 0 4px">Placa para compartir:</p><img src="../${esc(e.imagen)}" alt="" style="width:120px;border-radius:10px;border:1px solid #ddd">` : ""}
       <div class="acciones"><button type="button" class="quitar" data-quitar>Quitar</button></div>
     </article>`).join("") : `<p class="vacio">Todavía no hay fechas. Tocá «+ Agregar una fecha».</p>`;
   $("#ca-limpiar").hidden = !calendario.some(pasada);

@@ -482,6 +482,8 @@ video.tutorial{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin
 .cal-acc{display:flex;flex-wrap:wrap;gap:8px}
 .cal-acc a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid var(--leaf);color:var(--leaf-dark);background:var(--surface)}
 .cal-acc a.ir{background:var(--leaf);color:var(--leaf-ink)}
+.cal-placa{margin-top:12px}
+.cal-placa img{display:block;width:100%;max-width:360px;height:auto;border-radius:14px;border:1px solid var(--line);margin:0 0 10px}
 .hay-evento{display:inline-block;width:max-content;max-width:100%;font-size:13px;font-weight:800;background:var(--soft);color:var(--leaf-dark);border-radius:999px;padding:2px 10px;margin:4px 0 2px}
 
 /* nota de pedido */
@@ -1416,7 +1418,7 @@ const PROXIMO = EVENTOS[0] ? `${cuandoCorto(EVENTOS[0])}${EVENTOS[0].hora ? " " 
     return "https://calendar.google.com/calendar/render?" + new URLSearchParams({action: "TEMPLATE", text: e.titulo || "Biogreen", dates: fechas, ctz: "America/Argentina/Buenos_Aires", details: [e.detalle, e.link].filter(Boolean).join("\n\n")});
   };
   let mes = "";
-  $("#calendario").innerHTML = EVENTOS.length ? EVENTOS.map(e => {
+  $("#calendario").innerHTML = EVENTOS.length ? EVENTOS.map((e, i) => {
     const d = diaDe(e), m = d.toLocaleDateString("es-AR", {month: "long", year: "numeric"}), dif = Math.round((d - HOY0) / 864e5);
     const cab = m !== mes ? `<h2 class="cal-mes">${esc(m)}</h2>` : ""; mes = m;
     return cab + `<article class="cal-ev${dif === 0 ? " hoy" : ""}">
@@ -1427,6 +1429,8 @@ const PROXIMO = EVENTOS[0] ? `${cuandoCorto(EVENTOS[0])}${EVENTOS[0].hora ? " " 
         <p class="cal-cuando">${esc(d.toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long"}))}${e.hora ? ` · ${esc(e.hora)} h` : ""}</p>
         ${e.detalle ? `<p class="cal-det">${esc(e.detalle)}</p>` : ""}
         <div class="cal-acc">${e.link ? `<a class="ir" href="${esc(e.link)}" target="_blank" rel="noopener">${/zoom|meet\.google/i.test(e.link) ? "Entrar a la reunión ›" : "Ver más ›"}</a>` : ""}<a href="${esc(gcal(e))}" target="_blank" rel="noopener">📅 Agendar</a></div>
+        ${e.imagen ? `<div class="cal-placa"><img src="${esc(e.imagen)}" alt="Placa: ${esc(e.titulo)}" loading="lazy">
+          <button class="compartir" type="button" data-src="${esc(e.imagen)}" data-aviso="cal-${i}">COMPARTIR PLACA</button><div class="aviso" id="aviso-cal-${i}" role="status"></div></div>` : ""}
       </div>
     </article>`;
   }).join("") : `<p class="vacio">Por ahora no hay fechas cargadas. Volvé a mirar más adelante 🌿</p>`;

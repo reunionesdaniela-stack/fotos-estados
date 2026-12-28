@@ -33,8 +33,8 @@ const CAB_AVISO = `/* Aviso destacado: aparece como ventana al abrir la página 
    También se puede editar desde el panel de administradoras (/admin/). */
 `;
 const CAB_CALENDARIO = `/* Calendario: reuniones, capacitaciones y fechas importantes. Los eventos que ya pasaron se ocultan solos.
-   Cada evento: fecha (AAAA-MM-DD), hora (HH:MM, opcional), titulo, detalle, link (Zoom, Meet o más info) y para
-   (para quién es: "Todas", "Líderes" o "Directoras").
+   Cada evento: fecha (AAAA-MM-DD), hora (HH:MM, opcional), titulo, detalle, link (Zoom, Meet o más info),
+   para (para quién es: "Todas", "Líderes" o "Directoras") e imagen (placa para compartir, opcional, en fotos/).
    También se puede editar desde el panel de administradoras (/admin/). */
 `;
 
@@ -131,6 +131,7 @@ function limpiarCalendario(c){
     if(e.detalle) o.detalle = txt(e.detalle, 600);
     if(e.link) o.link = txt(e.link, 500);
     o.para = ["Todas", "Líderes", "Directoras"].includes(e.para) ? e.para : "Todas";
+    if(typeof e.imagen === "string" && ARCHIVO.test(e.imagen)) o.imagen = e.imagen;
     return o;
   }).sort((a, b) => (a.fecha + (a.hora || "")).localeCompare(b.fecha + (b.hora || "")));
 }

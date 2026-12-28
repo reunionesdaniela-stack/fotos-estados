@@ -3,7 +3,7 @@
    boton: {texto, ir: "#seccion", abrir: "id de la parte a desplegar"} → en lugar de COMPARTIR, lleva a esa sección.
    Para sacarlo: mostrar: false. Se oculta solo después de la fecha «hasta» (vacía = sin fecha de fin). */
 window.AVISO = {
-  mostrar: true,
+  mostrar: false,
   etiqueta: "Combos navideños",
   titulo: "¿Ya viste los combos navideños?",
   texto: "Regalos listos para compartir en tu estado 🎁",
@@ -31,7 +31,7 @@ window.OFERTA = {
 /* Guía de regalos: tarjeta en el inicio con «Ver guía» (abre el PDF) y «Compartir guía» (manda el PDF por WhatsApp).
    hasta: después de esa fecha deja de mostrarse sola. */
 window.GUIA = {
-  mostrar: true,
+  mostrar: false,
   etiqueta: "Navidad",
   titulo: "Guía de regalos navideños",
   texto: "Ideas de regalo con aromas, combos y precios. Mandásela a tus clientas 🎁",

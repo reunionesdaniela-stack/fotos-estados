@@ -242,20 +242,6 @@ window.POSTEOS = {
             "formato": "historia"
           }
         ]
-      },
-      {
-        "nombre": "Bolsas de Navidad 🎄",
-        "posteos": [
-          {
-            "archivo": "fotos/posteos/feed-bolsas-navidad.jpg",
-            "formato": "feed",
-            "texto": "¡NUEVAS! Bolsas de Navidad 🎄\nRegalá bienestar, regalá Biogreen.\n\nIdeales para tus regalos de fin de año. Pedímelas 🎁\n\n#Biogreen #Navidad #Regalos #RegalaBienestar"
-          },
-          {
-            "archivo": "fotos/posteos/historia-bolsas-navidad.jpg",
-            "formato": "historia"
-          }
-        ]
       }
     ]
   },
@@ -297,46 +283,6 @@ window.POSTEOS = {
           "archivo": "fotos/incorporaciones/consumo-consciente.jpg",
           "formato": "historia",
           "texto": "Tu consumo consciente, convertido en tu emprendimiento 🌿\nLos productos de limpieza y hogar que ya usás, ahora a precio de distribuidora para usar y vender.\n\nEscribime QUIERO y te cuento 💚\n\n#Biogreen #ConsumoConsciente #Emprendimiento #IngresosExtra"
-        }
-      ]
-    },
-    {
-      "nombre": "Navidad 🎄",
-      "posteos": [
-        {
-          "archivo": "fotos/posteos/lineas/navidad-esta-navidad.jpg",
-          "formato": "feed",
-          "texto": "Esta Navidad… que tu casa huela a encuentro 🎄\n\n#Biogreen #Navidad"
-        },
-        {
-          "archivo": "fotos/posteos/lineas/navidad-aromas-bienestar.jpg",
-          "formato": "feed",
-          "texto": "Los aromas traen bienestar a tu vida 🎄✨\nEsta Navidad, regalá Biogreen.\n\n#Biogreen #Navidad #RegalosConPropósito"
-        },
-        {
-          "archivo": "fotos/posteos/lineas/navidad-regalo.jpg",
-          "formato": "feed",
-          "texto": "Regalos que se eligen con el corazón 🎁\nEscribime y armamos el tuyo.\n\n#Biogreen #Navidad #RegalosConPropósito"
-        },
-        {
-          "archivo": "fotos/posteos/lineas/navidad-arbol.jpg",
-          "formato": "feed",
-          "texto": "Biogreen en tu arbolito 🎄💚\n\n#Biogreen #Navidad"
-        },
-        {
-          "archivo": "fotos/posteos/lineas/nochebuena-en-el-aire.jpg",
-          "formato": "historia",
-          "texto": "La Nochebuena también se empieza a sentir en el aire ✨\nUn aroma puede cambiar por completo la energía de esta noche especial. ¿Qué tan lista está tu casa?\n\n#Biogreen #Nochebuena"
-        },
-        {
-          "archivo": "fotos/posteos/lineas/nochebuena-que-elegis.jpg",
-          "formato": "historia",
-          "texto": "Cada aroma crea una sensación distinta para esta noche única.\nPara esta Nochebuena, ¿qué elegís: cálido y envolvente o fresco y liviano? 👇\n\n#Biogreen #Nochebuena"
-        },
-        {
-          "archivo": "fotos/posteos/lineas/nochebuena-feliz.jpg",
-          "formato": "historia",
-          "texto": "Que esta noche tu casa huela a calma, encuentro y bienestar 🤍\nRespirá profundo. Lo importante está ahí.\n\n¡Feliz Nochebuena! 🎄\n\n#Biogreen #Nochebuena"
         }
       ]
     },

@@ -1426,7 +1426,7 @@ $("#semana-fotos").innerHTML = S.fotos.length ? S.fotos.map((f, i) => fotoHTML(f
       try{ await navigator.share({title: "Tu negocio Biogreen", text: msj, url}); return; }
       catch(e){ if(e.name === "AbortError") return; }
     }
-    location.href = "https://wa.me/?text=" + encodeURIComponent(msj + " " + url);
+    location.href = "https://api.whatsapp.com/send?text=" + encodeURIComponent(msj + " " + url);
   };
 }
 
@@ -2204,7 +2204,7 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
 $("#compCat").onclick = async () => {
   const url = "https://catalogo.biogreen.com.ar/biogreen/cat/cat-arg/page/1", texto = "Mirá el catálogo de Biogreen con los precios 🌿";
   try{ if(navigator.share){ await navigator.share({title: "Catálogo Biogreen", text: texto, url}); return; } }catch(e){ if(e && e.name === "AbortError") return; }
-  location.href = "https://wa.me/?text=" + encodeURIComponent(texto + " " + url);
+  location.href = "https://api.whatsapp.com/send?text=" + encodeURIComponent(texto + " " + url);
 };
 // comparte una o varias fotos juntas; si el celular no deja, las guarda
 async function compartir(archivos, aviso){
@@ -2314,7 +2314,7 @@ const tarjetaPDF = (G, d, ico, palabra) => {
       // el celular no deja mandar archivos: se comparte el link al PDF
       const texto = (G.titulo || palabra) + " de Biogreen " + ico;
       if(navigator.share){ await navigator.share({title: G.titulo, text: texto, url}); return; }
-      location.href = "https://wa.me/?text=" + encodeURIComponent(texto + " " + url);
+      location.href = "https://api.whatsapp.com/send?text=" + encodeURIComponent(texto + " " + url);
     }catch(e){
       if(e && e.name === "AbortError") return;
       aviso.textContent = `No se pudo compartir. Tocá «Ver ${palabra.toLowerCase()}» y compartilo desde ahí.`;

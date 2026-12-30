@@ -2161,7 +2161,8 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
   npId("wa").onclick = () => {
     const f = npFalta(); if(f){ npAviso(f); return; }
     const t = telWa(np.tel);
-    window.open((t ? "https://wa.me/" + t : "https://wa.me/") + "?text=" + encodeURIComponent(npMensaje()), "_blank");
+    // api.whatsapp.com y no wa.me: wa.me rompe los emojis al redirigir y la clienta ve un rombo con "?"
+    window.open("https://api.whatsapp.com/send?" + (t ? "phone=" + t + "&" : "") + "text=" + encodeURIComponent(npMensaje()), "_blank");
   };
 
   // para imprimir: 2 notas por hoja A4, en verde como el talonario. d = null: en blanco

@@ -1254,7 +1254,7 @@ Los pedidos de este ciclo cierran el domingo 27 a las 22 hs. ¿Te ayudo a armar 
       <p class="cuenta"></p>
       <label><input type="checkbox" data-tarea="bienvenida"><span><b>Felicitala y dale la bienvenida.</b> Que se sienta acompañada desde el primer minuto.</span></label>
       <label><input type="checkbox" data-tarea="link"><span><b>Pasale tu link de patrocinio</b> para que se registre en Bionet. Así queda en tu equipo y tiene su usuario.</span></label>
-      <label><input type="checkbox" data-tarea="pagina"><span><b>Pasale el link de Tu negocio Biogreen</b> para que empiece a compartir fotos en sus estados y redes sociales. <a href="https://wa.me/?text=%C2%A1Bienvenida%20al%20equipo%21%20%F0%9F%8C%BF%20Te%20paso%20Tu%20negocio%20Biogreen%2C%20la%20p%C3%A1gina%20con%20fotos%20para%20tus%20estados%2C%20posteos%20para%20tus%20redes%20y%20todo%20para%20empezar%20a%20vender%3A%20https%3A//recursos-biogreen.pages.dev/" target="_blank" rel="noopener">Mandárselo por WhatsApp ›</a></span></label>
+      <label><input type="checkbox" data-tarea="pagina"><span><b>Pasale el link de Tu negocio Biogreen</b> para que empiece a compartir fotos en sus estados y redes sociales. <a href="https://api.whatsapp.com/send?text=%C2%A1Bienvenida%20al%20equipo%21%20%F0%9F%8C%BF%20Te%20paso%20Tu%20negocio%20Biogreen%2C%20la%20p%C3%A1gina%20con%20fotos%20para%20tus%20estados%2C%20posteos%20para%20tus%20redes%20y%20todo%20para%20empezar%20a%20vender%3A%20https%3A//recursos-biogreen.pages.dev/" target="_blank" rel="noopener">Mandárselo por WhatsApp ›</a></span></label>
       <label><input type="checkbox" data-tarea="impulsa"><span><b>Si va a pedir directo con Biogreen,</b> ayudala a completar el formulario de Biogreen Te Impulsa en el menú de Bionet, con su dirección. Sin ese formulario solo puede comprar a través tuyo.</span></label>
       <label><input type="checkbox" data-tarea="pago"><span><b>Coordiná el pago del kit.</b> Directo: con el botón de Mercado Pago en Bionet, dentro de las 48 h. A través tuyo: pago anticipado, como lo arreglen.</span></label>
       <label><input type="checkbox" data-tarea="llegada"><span><b>Avisale cuándo llega.</b> Directo: el despacho se avisa por mail. A través tuyo: se entrega martes y miércoles.</span></label>
@@ -1288,7 +1288,7 @@ Los pedidos de este ciclo cierran el domingo 27 a las 22 hs. ¿Te ayudo a armar 
 
     <section class="tarjeta">
       <h2>Herramientas</h2>
-      <a class="boton-grande" id="mandar-catalogo" href="https://wa.me/?text=" target="_blank" rel="noopener">MANDALE EL CATÁLOGO POR WHATSAPP</a>
+      <a class="boton-grande" id="mandar-catalogo" href="https://api.whatsapp.com/send?text=" target="_blank" rel="noopener">MANDALE EL CATÁLOGO POR WHATSAPP</a>
       <div class="herrs" style="margin-top:12px">
         <a class="herra" href="#desafios" data-ir-tab="incorporacion"><span class="e">🏆</span><b>Desafío Biogreen +1</b>Por tus incorporaciones de los ciclos 2, 3 y 4 te llevás kits de verano.<span class="ir">Ver ›</span></a>
         <a class="herra" href="https://docs.google.com/presentation/d/1cott8zfiU3FYZ6FclP10KlLmQbEDQ_Dt/edit" target="_blank" rel="noopener"><span class="e">👥</span><b>Bioportunidad</b>Presentación para mostrar el negocio y sumar personas.<span class="ir">Ver ›</span></a>
@@ -1595,7 +1595,7 @@ document.querySelectorAll("[data-copiar]").forEach(b => b.onclick = async () => 
     lista[i] = lista[i] || {}; if(e.target.type === "checkbox") lista[i].escribi = e.target.checked; else lista[i].nombre = e.target.value;
     try{ localStorage.setItem("lista-10", JSON.stringify(lista)); }catch(e2){} });
 
-  $("#mandar-catalogo").href = "https://wa.me/?text=" + encodeURIComponent("¡Hola! 🌿 Te paso el catálogo de Biogreen para que veas los productos: " + CAT);
+  $("#mandar-catalogo").href = "https://api.whatsapp.com/send?text=" + encodeURIComponent("¡Hola! 🌿 Te paso el catálogo de Biogreen para que veas los productos: " + CAT);
 }
 
 // calculadora
@@ -1922,7 +1922,7 @@ ${d.placa && !d.placaArriba ? placaHTML(d) : ""}
     if(e.target.closest("[data-cl-wa]")){
       e.preventDefault();
       const c = fichaCl(n), t = telWa(c.tel);
-      window.open((t ? "https://wa.me/" + t : "https://wa.me/") + "?text=" + encodeURIComponent(mensaje(n, c)), "_blank");
+      window.open("https://api.whatsapp.com/send?" + (t ? "phone=" + t + "&" : "") + "text=" + encodeURIComponent(mensaje(n, c)), "_blank");
       c.avisada = hoyISO(); guardarCl(); pintarClientas();
     }else if(e.target.closest("[data-cl-quitar]")){
       if(!confirm(`¿Quitar a ${n} de tus clientas? Se borra lo que tenía guardado.`)) return;

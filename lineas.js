@@ -1307,24 +1307,19 @@ window.LINEAS = [
     "nombre": "Incorporaciones 🤝",
     "fotos": [
       {
-        "archivo": "fotos/lineas/incorporaciones/kit-inicio-paso-1.jpg",
-        "texto": "Kit Inicio Perfecto · Paso 1 «Conectar con la esencia» · recuperás $80.996 en productos · suma 4 puntos 🌿",
-        "alta": "2026-12-08"
+        "archivo": "fotos/lineas/incorporaciones/kit-inicio-perfecto-paso-1.jpg",
+        "texto": "¡Nuevo! Kit Inicio Perfecto · Paso 1, con tu primer pedido · 4 demostradores de 100 ml, 10 perfumeros, bolsa de lienzo, kit reposición y tarjetón con QR · $16.999 · suma 0,78 puntos 🌿",
+        "alta": "2026-12-30"
       },
       {
-        "archivo": "fotos/lineas/incorporaciones/kit-inicio-paso-2.jpg",
-        "texto": "Kit Inicio Perfecto · Paso 2 «Inspirar con tu mejor versión» · recuperás $71.998 en productos · suma 4 puntos 🌿",
-        "alta": "2026-12-08"
+        "archivo": "fotos/lineas/incorporaciones/kit-inicio-perfecto-paso-2.jpg",
+        "texto": "¡Nuevo! Kit Inicio Perfecto · Paso 2, con tu segundo pedido · muestrario de fragancias ambientales: 48 perfumeros en carpeta de tela Biogreen · $22.899 · suma 1,05 puntos 🌿",
+        "alta": "2026-12-30"
       },
       {
-        "archivo": "fotos/lineas/incorporaciones/kit-inicio-paso-3.jpg",
-        "texto": "Kit Inicio Perfecto · Paso 3 «Crecer con la experiencia» · recuperás $53.998 en productos · suma 2 puntos 🌿",
-        "alta": "2026-12-08"
-      },
-      {
-        "archivo": "fotos/lineas/incorporaciones/kit-inicio-paso-4.jpg",
-        "texto": "Kit Inicio Perfecto · Paso 4 «Expandir el ser Biogreen» · recuperás $30.998 en productos · suma 2 puntos 🌿",
-        "alta": "2026-12-08"
+        "archivo": "fotos/lineas/incorporaciones/kit-inicio-perfecto-paso-3.jpg",
+        "texto": "¡Nuevo! Kit Inicio Perfecto · Paso 3, con tu tercer pedido · muestrario de fragancias personales: 48 plumines en carpeta de tela Biogreen · $18.599 · suma 0,85 puntos 🌸",
+        "alta": "2026-12-30"
       },
       {
         "archivo": "fotos/lineas/incorporaciones/kit-incorporacion.jpg",
@@ -1332,14 +1327,14 @@ window.LINEAS = [
         "alta": "2026-12-08"
       },
       {
-        "archivo": "fotos/lineas/incorporaciones/muestrario-ambientales.jpg",
-        "texto": "Emprendé con Biogreen · Muestrario Ambientales · $46.999 · suma 2,24 puntos 🌿",
-        "alta": "2026-12-08"
+        "archivo": "fotos/lineas/incorporaciones/muestrario-fragancias-argentina.jpg",
+        "texto": "Muestrario Fragancias Argentina · muestrario de tela, Inspiración Boss The Scent Elixir 60 ml, Body Splash Coconut Bliss 150 ml y 50 tiras olfativas · $67.999 · suma 3,12 puntos 🌸",
+        "alta": "2026-12-30"
       },
       {
-        "archivo": "fotos/lineas/incorporaciones/muestrario-fragancias.jpg",
-        "texto": "Emprendé con Biogreen · Muestrario Fragancias · $65.499 · suma 3,12 puntos 🌸",
-        "alta": "2026-12-08"
+        "archivo": "fotos/lineas/incorporaciones/muestrario-ambientales-argentina.jpg",
+        "texto": "Muestrario Ambientales Argentina · muestrario de tela, Glicinas & Violetas 240 ml y Premium Arabia 330 ml con gatillo, y 50 tiras olfativas · $48.899 · suma 2,24 puntos 🌿",
+        "alta": "2026-12-30"
       },
       {
         "archivo": "fotos/lineas/incorporaciones/kit-reposicion.jpg",

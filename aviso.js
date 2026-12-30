@@ -45,8 +45,8 @@ window.GUIA = {
    Se oculta solo después de «hasta». */
 window.ANUNCIO = {
   mostrar: true,
-  texto: "Estamos en Ciclo 4. Particularidad: último ciclo del catálogo actual. Cierre oficial: 29/12. Consultar cierre con cada director.",
-  hasta: "2026-12-31T00:00"
+  texto: "Arranca CICLO 5, nuevo ciclo, nuevo año. Fecha de cierre: 21/1/27",
+  hasta: "2027-01-22T00:00"
 };
 
 /* Video debajo del cartel del ciclo, al comienzo del inicio, con botón para compartirlo.

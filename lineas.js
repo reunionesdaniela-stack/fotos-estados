@@ -1360,8 +1360,8 @@ window.LINEAS = [
         "texto": "Después de enseñar tanto, llegó tu momento de empezar algo nuevo. Me encantaría conversar con vos 🌿"
       },
       {
-        "archivo": "fotos/incorporaciones/tu-forma-de-acompanar.jpg",
-        "texto": "Tu forma de acompañar a otras puede ser tu camino. Si algo de esto te identifica, escribime 🌷"
+        "archivo": "fotos/incorporaciones/tu-forma-de-ayudar.jpg",
+        "texto": "Tu forma de ayudar a otras personas puede ser tu camino. Si algo de esto te identifica, escribime 🌷"
       },
       {
         "archivo": "fotos/incorporaciones/te-jubilaste-del-aula.jpg",
@@ -1372,8 +1372,8 @@ window.LINEAS = [
         "texto": "Construí lo tuyo sin perderte los momentos que importan. Escribime y te cuento 🌷"
       },
       {
-        "archivo": "fotos/incorporaciones/ingreso-extra.jpg",
-        "texto": "¿Te gustaría tener un ingreso extra sin descuidar tu casa ni tu familia? Sí, contame / Quiero saber más 🏡"
+        "archivo": "fotos/incorporaciones/tener-ingresos.jpg",
+        "texto": "¿Te gustaría tener ingresos sin descuidar tu casa ni tu familia? Sí, contame / Quiero saber más 🏡"
       },
       {
         "archivo": "fotos/incorporaciones/nunca-es-tarde.jpg",
